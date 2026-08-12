@@ -8,7 +8,12 @@ import { faqs } from "@/data/faq";
 import { localSeoPages } from "@/data/local-seo";
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
+import {
+  Accordion,
+  AccordionItem,
+  AccordionTrigger,
+  AccordionContent,
+} from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { formatPrice } from "@/lib/utils";
@@ -30,12 +35,11 @@ const SERVICE_FAQ_CATEGORY: Record<string, string> = {
   "advanced-lymphatic-package": "Advanced Lymphatic Package",
   "osteopathic-therapy": "Osteopathic Therapy",
   "head-massage": "Head Massage",
-   "aromatherapy-massage": "Aromatherapy Massage",
-   "shiatsu-massage": "Shiatsu massage ( Japanese Acupressure )",
-   "tuina-massage-gua-sha": "Tuina Massage & Gua Sha",
-   "cupping-therapy": "Cupping Therapy",
-   "thai-oil-massage": "Thai Oil Massage",
-
+  "aromatherapy-massage": "Aromatherapy Massage",
+  "shiatsu-massage": "Shiatsu massage ( Japanese Acupressure )",
+  "tuina-massage-gua-sha": "Tuina Massage & Gua Sha",
+  "cupping-therapy": "Cupping Therapy",
+  "thai-oil-massage": "Thai Oil Massage",
 };
 
 // Maps a service to the local-SEO location pages that cover the same
@@ -61,7 +65,11 @@ export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
   if (!service) return {};
@@ -73,7 +81,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   });
 }
 
-export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function ServiceDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
   if (!service) notFound();
@@ -99,52 +111,77 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
       />
       <Container className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-start">
         <div className="relative aspect-[4/5] overflow-hidden rounded-2xl lg:sticky lg:top-28">
-          <Image src={service.image} alt={service.title} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" priority />
+          <Image
+            src={service.image}
+            alt={service.title}
+            fill
+            className="object-cover"
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            priority
+          />
         </div>
 
         <div>
           <Badge variant="wine">{service.category}</Badge>
           <h1 className="mt-5 font-display text-display-md text-charcoal">
-  {(() => {
-    const [line1, line2] = service.title.split("|");
-    return line2 ? (
-      <>
-        {line1}
-        <br />
-        {line2}
-      </>
-    ) : (
-      line1
-    );
-  })()}
-</h1>
-          <p className="mt-5 leading-relaxed text-stone">{service.description}</p>
+            {(() => {
+              const [line1, line2] = service.title.split("|");
+              return line2 ? (
+                <>
+                  {line1}
+                  <br />
+                  {line2}
+                </>
+              ) : (
+                line1
+              );
+            })()}
+          </h1>
+          <p className="mt-5 leading-relaxed text-stone">
+            {service.description}
+          </p>
 
           {service.priceTiers ? (
             <div className="mt-8 space-y-3 border-y border-charcoal/10 py-6">
               {service.priceTiers.map((tier) => (
-                <div key={tier.label} className="flex items-center justify-between">
+                <div
+                  key={tier.label}
+                  className="flex items-center justify-between"
+                >
                   <p className="text-charcoal">{tier.label}</p>
-                  <p className="font-display text-lg text-wine-dark">{formatPrice(tier.price)}</p>
+                  <p className="font-display text-lg text-wine-dark">
+                    {formatPrice(tier.price)}
+                  </p>
                 </div>
               ))}
             </div>
           ) : (
             <div className="mt-8 flex flex-wrap gap-8 border-y border-charcoal/10 py-6">
               <div>
-                <p className="text-eyebrow uppercase tracking-wide text-stone">Duration</p>
-                <p className="mt-1 font-display text-lg text-charcoal">{service.duration}</p>
+                <p className="text-eyebrow uppercase tracking-wide text-stone">
+                  Duration
+                </p>
+                <p className="mt-1 font-display text-lg text-charcoal">
+                  {service.duration}
+                </p>
               </div>
               <div>
-                <p className="text-eyebrow uppercase tracking-wide text-stone">Starting At</p>
-                <p className="mt-1 font-display text-lg text-charcoal">{formatPrice(service.priceFrom)}</p>
+                <p className="text-eyebrow uppercase tracking-wide text-stone">
+                  Starting At
+                </p>
+                <p className="mt-1 font-display text-lg text-charcoal">
+                  {formatPrice(service.priceFrom)}
+                </p>
               </div>
             </div>
           )}
 
           <ul className="mt-8 space-y-3">
             {service.benefits.map((benefit) => (
-              <li key={benefit} className="flex items-center gap-3 text-sm text-charcoal">
+              <li
+                key={benefit}
+                className="flex items-center gap-3 text-sm text-charcoal"
+              >
                 <Check className="h-4 w-4 shrink-0 text-wine" />
                 {benefit}
               </li>
@@ -153,8 +190,17 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
 
           <div className="mt-10 flex flex-wrap gap-4">
             <Button asChild variant="wine" size="lg">
-              <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer">
-                Book This Treatment <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <a
+                href={
+                  service?.title?.toLowerCase().includes("tuina")
+                    ? "https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book#/staff_member/1"
+                    : SITE.bookingUrl
+                }
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Book This Treatment{" "}
+                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
               </a>
             </Button>
             <Button asChild variant="outline" size="lg">
@@ -189,7 +235,10 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
 
       {locationPages.length > 0 && (
         <Container className="mt-16 max-w-3xl md:mt-24">
-          <SectionHeading eyebrow="Service Areas" title={`${service.title} Near You`} />
+          <SectionHeading
+            eyebrow="Service Areas"
+            title={`${service.title} Near You`}
+          />
           <div className="mt-6 flex flex-wrap gap-3">
             {locationPages.map((p) => (
               <Link
