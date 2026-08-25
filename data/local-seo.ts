@@ -22,7 +22,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "acupuncture-east-toronto",
     serviceLabel: "Acupuncture",
     area: "East Toronto",
-    seoTitle: "Acupuncture East Toronto | Acupuncture Clinic Near You | Relief Plus Wellness",
+    seoTitle:
+      "Acupuncture East Toronto | Acupuncture Clinic Near You | Relief Plus Wellness",
     metaDescription:
       "Professional acupuncture in East Toronto at Relief Plus Wellness, 1403 Gerrard St E — serving Leslieville, The Beaches & East York. Book online today.",
     h1: "Acupuncture in East Toronto",
@@ -52,22 +53,59 @@ export const localSeoPages: LocalSeoPage[] = [
     ],
     practitionerSlugs: ["mohammed-ghaleb", "canyon-lee", "sangeeta-kumar"],
     commonReasons: [
-      "Back Pain", "Neck Pain", "Sciatica", "Shoulder Tension", "Headaches & Migraines",
-      "Stress Management", "Muscle Tightness", "Mobility Concerns", "Sports Recovery", "General Wellness",
+      "Back Pain",
+      "Neck Pain",
+      "Sciatica",
+      "Shoulder Tension",
+      "Headaches & Migraines",
+      "Stress Management",
+      "Muscle Tightness",
+      "Mobility Concerns",
+      "Sports Recovery",
+      "General Wellness",
     ],
     faqs: [
-      { question: "How far is Relief Plus Wellness from East Toronto?", answer: "Relief Plus Wellness is located directly in East Toronto at 1403 Gerrard St E, conveniently accessible from Leslieville, The Beaches, East York, Riverdale, and surrounding communities." },
-      { question: "Do I need a referral for acupuncture?", answer: "Most patients do not require a referral to book an acupuncture appointment at Relief Plus Wellness. Some insurance providers may request a doctor's note for reimbursement, so we recommend checking with your provider." },
-      { question: "Can I book my acupuncture appointment online?", answer: "Yes. Online booking is available at any time through our website, or you can call our clinic directly to schedule your appointment." },
-      { question: "Is direct billing available for acupuncture in East Toronto?", answer: "Direct billing may be available for eligible acupuncture services with participating insurance providers. Coverage depends on your individual plan." },
+      {
+        question: "How far is Relief Plus Wellness from East Toronto?",
+        answer:
+          "Relief Plus Wellness is located directly in East Toronto at 1403 Gerrard St E, conveniently accessible from Leslieville, The Beaches, East York, Riverdale, and surrounding communities.",
+      },
+      {
+        question: "Do I need a referral for acupuncture?",
+        answer:
+          "Most patients do not require a referral to book an acupuncture appointment at Relief Plus Wellness. Some insurance providers may request a doctor's note for reimbursement, so we recommend checking with your provider.",
+      },
+      {
+        question: "Can I book my acupuncture appointment online?",
+        answer:
+          "Yes. Online booking is available at any time through our website, or you can call our clinic directly to schedule your appointment.",
+      },
+      {
+        question:
+          "Is direct billing available for acupuncture in East Toronto?",
+        answer:
+          "Direct billing may be available for eligible acupuncture services with participating insurance providers. Coverage depends on your individual plan.",
+      },
     ],
-    serving: ["Leslieville", "The Beaches", "East York", "Riverdale", "Danforth", "Greenwood-Coxwell", "Upper Beaches", "East End Toronto"],
+    serving: [
+      "Leslieville",
+      "The Beaches",
+      "East York",
+      "Riverdale",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "East End Toronto",
+    ],
     relatedServices: [
       { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
       { label: "Osteopathic Therapy", href: "/services/osteopathic-therapy" },
       { label: "Cosmetic Acupuncture", href: "/services/cosmetic-acupuncture" },
-      { label: "Tuina Massage & Gua Sha", href: "/services/tuina-massage-gua-sha" },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
     ],
     bookingHeading: "Book Your East Toronto Acupuncture Appointment",
   },
@@ -75,7 +113,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "acupuncture-leslieville",
     serviceLabel: "Acupuncture",
     area: "Leslieville",
-    seoTitle: "Acupuncture Leslieville | Acupuncture Near Leslieville Toronto | Relief Plus Wellness",
+    seoTitle:
+      "Acupuncture Leslieville | Acupuncture Near Leslieville Toronto | Relief Plus Wellness",
     metaDescription:
       "Looking for Acupuncture near Leslieville? Relief Plus Wellness provides professional acupuncture services minutes from Leslieville. Book your appointment today.",
     h1: "Acupuncture Near Leslieville, Toronto",
@@ -102,17 +141,45 @@ export const localSeoPages: LocalSeoPage[] = [
     ],
     practitionerSlugs: ["mohammed-ghaleb", "canyon-lee", "sangeeta-kumar"],
     faqs: [
-      { question: "How far is your clinic from Leslieville?", answer: "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from Leslieville." },
-      { question: "Do I need a referral?", answer: "Most patients do not require a referral to book an appointment at Relief Plus Wellness." },
-      { question: "Can I book online?", answer: "Yes. Online booking is available at any time through our website." },
-      { question: "Do you offer same-day appointments?", answer: "Same-day appointments may be available based on practitioner availability. We recommend calling ahead to confirm." },
+      {
+        question: "How far is your clinic from Leslieville?",
+        answer:
+          "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from Leslieville.",
+      },
+      {
+        question: "Do I need a referral?",
+        answer:
+          "Most patients do not require a referral to book an appointment at Relief Plus Wellness.",
+      },
+      {
+        question: "Can I book online?",
+        answer:
+          "Yes. Online booking is available at any time through our website.",
+      },
+      {
+        question: "Do you offer same-day appointments?",
+        answer:
+          "Same-day appointments may be available based on practitioner availability. We recommend calling ahead to confirm.",
+      },
     ],
-    serving: ["Leslieville", "The Beaches", "East York", "Riverdale", "Danforth", "Greenwood-Coxwell", "Upper Beaches", "East End Toronto"],
+    serving: [
+      "Leslieville",
+      "The Beaches",
+      "East York",
+      "Riverdale",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "East End Toronto",
+    ],
     relatedServices: [
       { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
       { label: "Cosmetic Acupuncture", href: "/services/cosmetic-acupuncture" },
-      { label: "Tuina Massage & Gua Sha", href: "/services/tuina-massage-gua-sha" },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
     ],
     bookingHeading: "Book Your Acupuncture Appointment",
   },
@@ -120,7 +187,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "acupuncture-east-york",
     serviceLabel: "Acupuncture",
     area: "East York",
-    seoTitle: "Acupuncture East York | Acupuncture Clinic Near East York Toronto | Relief Plus Wellness",
+    seoTitle:
+      "Acupuncture East York | Acupuncture Clinic Near East York Toronto | Relief Plus Wellness",
     metaDescription:
       "Professional acupuncture near East York, Toronto. Relief Plus Wellness offers acupuncture, cosmetic acupuncture & Chinese Medicine. Book online today.",
     h1: "Acupuncture Near East York, Toronto",
@@ -139,24 +207,89 @@ export const localSeoPages: LocalSeoPage[] = [
       "Professional Clinical Environment",
     ],
     servicesAvailable: [
-      { title: "General Acupuncture", description: "Personalized acupuncture treatments tailored to your wellness goals." },
-      { title: "Traditional Chinese Medicine Acupuncture", description: "Acupuncture treatments guided by Traditional Chinese Medicine principles." },
-      { title: "Cosmetic Acupuncture", description: "Wellness-focused facial acupuncture services." },
-      { title: "Sports Acupuncture", description: "Acupuncture treatments designed for active individuals and athletes." },
-      { title: "Acupuncture + Cupping", description: "Combined acupuncture and cupping treatments." },
-      { title: "Acupuncture + Gua Sha", description: "Acupuncture combined with traditional Gua Sha techniques." },
-      { title: "Auricular Acupuncture", description: "Ear acupuncture services available through selected practitioners." },
+      {
+        title: "General Acupuncture",
+        description:
+          "Personalized acupuncture treatments tailored to your wellness goals.",
+      },
+      {
+        title: "Traditional Chinese Medicine Acupuncture",
+        description:
+          "Acupuncture treatments guided by Traditional Chinese Medicine principles.",
+      },
+      {
+        title: "Cosmetic Acupuncture",
+        description: "Wellness-focused facial acupuncture services.",
+      },
+      {
+        title: "Sports Acupuncture",
+        description:
+          "Acupuncture treatments designed for active individuals and athletes.",
+      },
+      {
+        title: "Acupuncture + Cupping",
+        description: "Combined acupuncture and cupping treatments.",
+      },
+      {
+        title: "Acupuncture + Gua Sha",
+        description:
+          "Acupuncture combined with traditional Gua Sha techniques.",
+      },
+      {
+        title: "Auricular Acupuncture",
+        description:
+          "Ear acupuncture services available through selected practitioners.",
+      },
     ],
     practitionerSlugs: ["mohammed-ghaleb", "canyon-lee", "sangeeta-kumar"],
-    commonReasons: ["Back Pain", "Neck Pain", "Shoulder Tension", "Headaches", "Migraines", "Stress Management", "Recovery Support", "Mobility Concerns", "Wellness Maintenance", "General Well-Being"],
-    faqs: [
-      { question: "How far is Relief Plus Wellness from East York?", answer: "Our clinic is conveniently located at 1403 Gerrard St E, just minutes from East York." },
-      { question: "Do I need a referral?", answer: "Most patients do not require a referral to book an appointment." },
-      { question: "Can I book online?", answer: "Yes. Online booking is available at any time." },
-      { question: "Is direct billing available?", answer: "Direct billing may be available for eligible services and participating insurance providers." },
-      { question: "Are same-day appointments available?", answer: "Same-day appointments may be available depending on practitioner availability." },
+    commonReasons: [
+      "Back Pain",
+      "Neck Pain",
+      "Shoulder Tension",
+      "Headaches",
+      "Migraines",
+      "Stress Management",
+      "Recovery Support",
+      "Mobility Concerns",
+      "Wellness Maintenance",
+      "General Well-Being",
     ],
-    serving: ["East York", "Leslieville", "Riverdale", "Danforth", "Greenwood-Coxwell", "Upper Beaches", "The Beaches", "East End Toronto"],
+    faqs: [
+      {
+        question: "How far is Relief Plus Wellness from East York?",
+        answer:
+          "Our clinic is conveniently located at 1403 Gerrard St E, just minutes from East York.",
+      },
+      {
+        question: "Do I need a referral?",
+        answer:
+          "Most patients do not require a referral to book an appointment.",
+      },
+      {
+        question: "Can I book online?",
+        answer: "Yes. Online booking is available at any time.",
+      },
+      {
+        question: "Is direct billing available?",
+        answer:
+          "Direct billing may be available for eligible services and participating insurance providers.",
+      },
+      {
+        question: "Are same-day appointments available?",
+        answer:
+          "Same-day appointments may be available depending on practitioner availability.",
+      },
+    ],
+    serving: [
+      "East York",
+      "Leslieville",
+      "Riverdale",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "The Beaches",
+      "East End Toronto",
+    ],
     relatedServices: [
       { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
@@ -168,7 +301,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "acupuncture-the-beaches",
     serviceLabel: "Acupuncture",
     area: "The Beaches",
-    seoTitle: "Acupuncture The Beaches | Acupuncture Clinic Near The Beaches Toronto | Relief Plus Wellness",
+    seoTitle:
+      "Acupuncture The Beaches | Acupuncture Clinic Near The Beaches Toronto | Relief Plus Wellness",
     metaDescription:
       "Looking for acupuncture near The Beaches, Toronto? Relief Plus Wellness offers acupuncture, Chinese Medicine & cosmetic acupuncture nearby. Book today.",
     h1: "Acupuncture Near The Beaches, Toronto",
@@ -187,29 +321,101 @@ export const localSeoPages: LocalSeoPage[] = [
       "TTC Accessible",
     ],
     servicesAvailable: [
-      { title: "General Acupuncture", description: "Personalized acupuncture treatments based on your individual goals and preferences." },
-      { title: "Traditional Chinese Medicine Acupuncture", description: "Acupuncture treatments guided by Traditional Chinese Medicine principles." },
-      { title: "Cosmetic Acupuncture", description: "Wellness-focused facial acupuncture services." },
-      { title: "Sports Acupuncture", description: "Acupuncture services for active individuals and athletes." },
-      { title: "Acupuncture + Cupping", description: "Combined acupuncture and cupping therapy treatments." },
-      { title: "Acupuncture + Gua Sha", description: "Acupuncture treatments integrated with Gua Sha techniques." },
-      { title: "Auricular Acupuncture", description: "Ear acupuncture services available through selected practitioners." },
+      {
+        title: "General Acupuncture",
+        description:
+          "Personalized acupuncture treatments based on your individual goals and preferences.",
+      },
+      {
+        title: "Traditional Chinese Medicine Acupuncture",
+        description:
+          "Acupuncture treatments guided by Traditional Chinese Medicine principles.",
+      },
+      {
+        title: "Cosmetic Acupuncture",
+        description: "Wellness-focused facial acupuncture services.",
+      },
+      {
+        title: "Sports Acupuncture",
+        description:
+          "Acupuncture services for active individuals and athletes.",
+      },
+      {
+        title: "Acupuncture + Cupping",
+        description: "Combined acupuncture and cupping therapy treatments.",
+      },
+      {
+        title: "Acupuncture + Gua Sha",
+        description:
+          "Acupuncture treatments integrated with Gua Sha techniques.",
+      },
+      {
+        title: "Auricular Acupuncture",
+        description:
+          "Ear acupuncture services available through selected practitioners.",
+      },
     ],
     practitionerSlugs: ["mohammed-ghaleb", "canyon-lee", "sangeeta-kumar"],
-    commonReasons: ["Back Pain", "Neck Pain", "Shoulder Tension", "Headaches", "Migraines", "Stress Management", "Mobility Support", "Recovery Support", "Wellness Maintenance", "General Well-Being"],
-    faqs: [
-      { question: "How far is your clinic from The Beaches?", answer: "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from The Beaches." },
-      { question: "Do I need a referral?", answer: "Most patients do not require a referral to book an appointment." },
-      { question: "Can I book online?", answer: "Yes. Online booking is available at any time." },
-      { question: "Is direct billing available?", answer: "Direct billing may be available for eligible services and participating insurance providers." },
-      { question: "Are same-day appointments available?", answer: "Same-day appointments may be available depending on practitioner availability." },
-      { question: "Do you offer Cosmetic Acupuncture?", answer: "Yes. Cosmetic Acupuncture services are available at our clinic." },
+    commonReasons: [
+      "Back Pain",
+      "Neck Pain",
+      "Shoulder Tension",
+      "Headaches",
+      "Migraines",
+      "Stress Management",
+      "Mobility Support",
+      "Recovery Support",
+      "Wellness Maintenance",
+      "General Well-Being",
     ],
-    serving: ["The Beaches", "Upper Beaches", "Leslieville", "East York", "Riverdale", "Danforth", "Greenwood-Coxwell", "East End Toronto"],
+    faqs: [
+      {
+        question: "How far is your clinic from The Beaches?",
+        answer:
+          "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from The Beaches.",
+      },
+      {
+        question: "Do I need a referral?",
+        answer:
+          "Most patients do not require a referral to book an appointment.",
+      },
+      {
+        question: "Can I book online?",
+        answer: "Yes. Online booking is available at any time.",
+      },
+      {
+        question: "Is direct billing available?",
+        answer:
+          "Direct billing may be available for eligible services and participating insurance providers.",
+      },
+      {
+        question: "Are same-day appointments available?",
+        answer:
+          "Same-day appointments may be available depending on practitioner availability.",
+      },
+      {
+        question: "Do you offer Cosmetic Acupuncture?",
+        answer:
+          "Yes. Cosmetic Acupuncture services are available at our clinic.",
+      },
+    ],
+    serving: [
+      "The Beaches",
+      "Upper Beaches",
+      "Leslieville",
+      "East York",
+      "Riverdale",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "East End Toronto",
+    ],
     relatedServices: [
       { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
       { label: "Cosmetic Acupuncture", href: "/services/cosmetic-acupuncture" },
-      { label: "Tuina Massage & Gua Sha", href: "/services/tuina-massage-gua-sha" },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
     ],
     bookingHeading: "Book Your Acupuncture Appointment",
   },
@@ -217,7 +423,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "acupuncture-riverdale",
     serviceLabel: "Acupuncture",
     area: "Riverdale",
-    seoTitle: "Acupuncture Riverdale | Acupuncture Clinic Near Riverdale Toronto | Relief Plus Wellness",
+    seoTitle:
+      "Acupuncture Riverdale | Acupuncture Clinic Near Riverdale Toronto | Relief Plus Wellness",
     metaDescription:
       "Professional acupuncture near Riverdale, Toronto. Relief Plus Wellness offers acupuncture, Chinese Medicine & cosmetic acupuncture nearby. Book today.",
     h1: "Acupuncture Near Riverdale, Toronto",
@@ -236,29 +443,101 @@ export const localSeoPages: LocalSeoPage[] = [
       "TTC Accessible",
     ],
     servicesAvailable: [
-      { title: "General Acupuncture", description: "Personalized acupuncture treatments tailored to your wellness goals." },
-      { title: "Traditional Chinese Medicine Acupuncture", description: "Acupuncture treatments guided by Traditional Chinese Medicine principles." },
-      { title: "Cosmetic Acupuncture", description: "Wellness-focused facial acupuncture services." },
-      { title: "Sports Acupuncture", description: "Acupuncture services designed for active individuals and athletes." },
-      { title: "Acupuncture + Cupping", description: "Combined acupuncture and cupping therapy treatments." },
-      { title: "Acupuncture + Gua Sha", description: "Acupuncture integrated with traditional Gua Sha techniques." },
-      { title: "Auricular Acupuncture", description: "Ear acupuncture services available through selected practitioners." },
+      {
+        title: "General Acupuncture",
+        description:
+          "Personalized acupuncture treatments tailored to your wellness goals.",
+      },
+      {
+        title: "Traditional Chinese Medicine Acupuncture",
+        description:
+          "Acupuncture treatments guided by Traditional Chinese Medicine principles.",
+      },
+      {
+        title: "Cosmetic Acupuncture",
+        description: "Wellness-focused facial acupuncture services.",
+      },
+      {
+        title: "Sports Acupuncture",
+        description:
+          "Acupuncture services designed for active individuals and athletes.",
+      },
+      {
+        title: "Acupuncture + Cupping",
+        description: "Combined acupuncture and cupping therapy treatments.",
+      },
+      {
+        title: "Acupuncture + Gua Sha",
+        description:
+          "Acupuncture integrated with traditional Gua Sha techniques.",
+      },
+      {
+        title: "Auricular Acupuncture",
+        description:
+          "Ear acupuncture services available through selected practitioners.",
+      },
     ],
     practitionerSlugs: ["mohammed-ghaleb", "canyon-lee", "sangeeta-kumar"],
-    commonReasons: ["Back Pain", "Neck Pain", "Shoulder Tension", "Headaches", "Migraines", "Stress Management", "Recovery Support", "Mobility Concerns", "Wellness Maintenance", "General Well-Being"],
-    faqs: [
-      { question: "How far is your clinic from Riverdale?", answer: "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from Riverdale." },
-      { question: "Do I need a referral?", answer: "Most patients do not require a referral to book an appointment." },
-      { question: "Can I book online?", answer: "Yes. Online booking is available at any time." },
-      { question: "Is direct billing available?", answer: "Direct billing may be available for eligible services and participating insurance providers." },
-      { question: "Are same-day appointments available?", answer: "Same-day appointments may be available depending on practitioner availability." },
-      { question: "Do you offer Sports Acupuncture?", answer: "Yes. Sports Acupuncture services are available through selected practitioners." },
+    commonReasons: [
+      "Back Pain",
+      "Neck Pain",
+      "Shoulder Tension",
+      "Headaches",
+      "Migraines",
+      "Stress Management",
+      "Recovery Support",
+      "Mobility Concerns",
+      "Wellness Maintenance",
+      "General Well-Being",
     ],
-    serving: ["Riverdale", "Leslieville", "East York", "The Beaches", "Danforth", "Greenwood-Coxwell", "Upper Beaches", "East End Toronto"],
+    faqs: [
+      {
+        question: "How far is your clinic from Riverdale?",
+        answer:
+          "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from Riverdale.",
+      },
+      {
+        question: "Do I need a referral?",
+        answer:
+          "Most patients do not require a referral to book an appointment.",
+      },
+      {
+        question: "Can I book online?",
+        answer: "Yes. Online booking is available at any time.",
+      },
+      {
+        question: "Is direct billing available?",
+        answer:
+          "Direct billing may be available for eligible services and participating insurance providers.",
+      },
+      {
+        question: "Are same-day appointments available?",
+        answer:
+          "Same-day appointments may be available depending on practitioner availability.",
+      },
+      {
+        question: "Do you offer Sports Acupuncture?",
+        answer:
+          "Yes. Sports Acupuncture services are available through selected practitioners.",
+      },
+    ],
+    serving: [
+      "Riverdale",
+      "Leslieville",
+      "East York",
+      "The Beaches",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "East End Toronto",
+    ],
     relatedServices: [
       { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
       { label: "Cosmetic Acupuncture", href: "/services/cosmetic-acupuncture" },
-      { label: "Tuina Massage & Gua Sha", href: "/services/tuina-massage-gua-sha" },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
     ],
     bookingHeading: "Book Your Acupuncture Appointment",
   },
@@ -266,7 +545,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "hijama-east-toronto",
     serviceLabel: "Hijama (Wet Cupping)",
     area: "East Toronto",
-    seoTitle: "Hijama East Toronto | Wet Cupping Near Leslieville & The Beaches | Relief Plus Wellness",
+    seoTitle:
+      "Hijama East Toronto | Wet Cupping Near Leslieville & The Beaches | Relief Plus Wellness",
     metaDescription:
       "Professional Hijama (Wet Cupping) in East Toronto at Relief Plus Wellness, 1403 Gerrard St E. Serving Leslieville, The Beaches & East York. Book online.",
     h1: "Hijama (Wet Cupping) in East Toronto",
@@ -294,17 +574,44 @@ export const localSeoPages: LocalSeoPage[] = [
     ],
     practitionerSlugs: ["mohammed-ghaleb"],
     faqs: [
-      { question: "What is Hijama (Wet Cupping)?", answer: "Hijama is a traditional therapy using specialized cups to create suction on the skin. Traditional Wet Cupping may include additional techniques performed by a trained practitioner." },
-      { question: "Is Hijama available in East Toronto?", answer: "Yes. Relief Plus Wellness provides Hijama services at 1403 Gerrard St E in East Toronto." },
-      { question: "Do I need a referral for Hijama?", answer: "Most patients do not require a referral to book a Hijama appointment." },
-      { question: "Can I book Hijama online?", answer: "Yes. Online booking is available at any time." },
+      {
+        question: "What is Hijama (Wet Cupping)?",
+        answer:
+          "Hijama is a traditional therapy using specialized cups to create suction on the skin. Traditional Wet Cupping may include additional techniques performed by a trained practitioner.",
+      },
+      {
+        question: "Is Hijama available in East Toronto?",
+        answer:
+          "Yes. Relief Plus Wellness provides Hijama services at 1403 Gerrard St E in East Toronto.",
+      },
+      {
+        question: "Do I need a referral for Hijama?",
+        answer:
+          "Most patients do not require a referral to book a Hijama appointment.",
+      },
+      {
+        question: "Can I book Hijama online?",
+        answer: "Yes. Online booking is available at any time.",
+      },
     ],
-    serving: ["Leslieville", "The Beaches", "East York", "Riverdale", "Danforth", "Greenwood-Coxwell", "Upper Beaches", "East End Toronto"],
+    serving: [
+      "Leslieville",
+      "The Beaches",
+      "East York",
+      "Riverdale",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "East End Toronto",
+    ],
     relatedServices: [
       { label: "Acupuncture", href: "/services/acupuncture" },
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
       { label: "Osteopathic Therapy", href: "/services/osteopathic-therapy" },
-      { label: "Tuina Massage & Gua Sha", href: "/services/tuina-massage-gua-sha" },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
     ],
     bookingHeading: "Book Your Hijama Appointment in East Toronto",
   },
@@ -312,7 +619,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "hijama-toronto",
     serviceLabel: "Hijama (Wet Cupping)",
     area: "Toronto",
-    seoTitle: "Hijama Toronto | Wet Cupping Therapy in Toronto | Relief Plus Wellness",
+    seoTitle:
+      "Hijama Toronto | Wet Cupping Therapy in Toronto | Relief Plus Wellness",
     metaDescription:
       "Professional Hijama (Wet Cupping) in Toronto at Relief Plus Wellness. Traditional Wet Cupping in a clean, professional setting. Book your appointment today.",
     h1: "Hijama in Toronto",
@@ -341,20 +649,65 @@ export const localSeoPages: LocalSeoPage[] = [
       { title: "Acupuncture + Gua Sha" },
     ],
     practitionerSlugs: ["mohammed-ghaleb"],
-    commonReasons: ["General Wellness", "Self-Care", "Traditional Wellness Practices", "Recovery Support", "Relaxation", "Wellness Maintenance", "Lifestyle Balance"],
-    faqs: [
-      { question: "What is Hijama?", answer: "Hijama, also known as Wet Cupping, is a traditional therapy involving specialized cups and traditional cupping techniques." },
-      { question: "What is the difference between Hijama and Cupping Therapy?", answer: "Dry Cupping involves suction only, while Hijama (Wet Cupping) includes additional traditional techniques." },
-      { question: "How long does a Hijama appointment take?", answer: "Appointment times vary depending on the selected service. Your practitioner can confirm the expected duration during booking." },
-      { question: "Can I book online?", answer: "Yes. Online booking is available at any time." },
-      { question: "Do I need a referral?", answer: "Most patients do not require a referral to book an appointment." },
-      { question: "Are same-day appointments available?", answer: "Same-day appointments may be available depending on practitioner availability." },
+    commonReasons: [
+      "General Wellness",
+      "Self-Care",
+      "Traditional Wellness Practices",
+      "Recovery Support",
+      "Relaxation",
+      "Wellness Maintenance",
+      "Lifestyle Balance",
     ],
-    serving: ["East Toronto", "Leslieville", "Riverdale", "The Beaches", "East York", "Danforth", "Scarborough", "North York", "Midtown Toronto", "Downtown Toronto"],
+    faqs: [
+      {
+        question: "What is Hijama?",
+        answer:
+          "Hijama, also known as Wet Cupping, is a traditional therapy involving specialized cups and traditional cupping techniques.",
+      },
+      {
+        question: "What is the difference between Hijama and Cupping Therapy?",
+        answer:
+          "Dry Cupping involves suction only, while Hijama (Wet Cupping) includes additional traditional techniques.",
+      },
+      {
+        question: "How long does a Hijama appointment take?",
+        answer:
+          "Appointment times vary depending on the selected service. Your practitioner can confirm the expected duration during booking.",
+      },
+      {
+        question: "Can I book online?",
+        answer: "Yes. Online booking is available at any time.",
+      },
+      {
+        question: "Do I need a referral?",
+        answer:
+          "Most patients do not require a referral to book an appointment.",
+      },
+      {
+        question: "Are same-day appointments available?",
+        answer:
+          "Same-day appointments may be available depending on practitioner availability.",
+      },
+    ],
+    serving: [
+      "East Toronto",
+      "Leslieville",
+      "Riverdale",
+      "The Beaches",
+      "East York",
+      "Danforth",
+      "Scarborough",
+      "North York",
+      "Midtown Toronto",
+      "Downtown Toronto",
+    ],
     relatedServices: [
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
       { label: "Acupuncture", href: "/services/acupuncture" },
-      { label: "Tuina Massage & Gua Sha", href: "/services/tuina-massage-gua-sha" },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
     ],
     bookingHeading: "Book Your Hijama Appointment",
   },
@@ -362,7 +715,8 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "osteopathic-therapy-east-toronto",
     serviceLabel: "Osteopathic Therapy",
     area: "East Toronto",
-    seoTitle: "Osteopathic Therapy East Toronto | Osteopathic Therapy | Relief Plus Wellness",
+    seoTitle:
+      "Osteopathic Therapy East Toronto | Osteopathic Therapy | Relief Plus Wellness",
     metaDescription:
       "Professional Osteopathic Therapy in East Toronto at Relief Plus Wellness. Personalized therapy serving Leslieville & The Beaches. Book online today.",
     h1: "Osteopathic Therapy in East Toronto",
@@ -391,234 +745,284 @@ export const localSeoPages: LocalSeoPage[] = [
       { title: "Postural Assessment" },
     ],
     practitionerSlugs: ["faheem-kayum"],
-    commonReasons: ["Mobility Support", "Movement Optimization", "Postural Awareness", "Recovery Support", "Wellness Maintenance", "Stress Management", "Self-Care", "General Well-Being"],
-    faqs: [
-      { question: "What is Osteopathic Therapy?", answer: "Osteopathic Therapy is a hands-on manual approach focused on movement, mobility, and body mechanics." },
-      { question: "Do I need a referral?", answer: "Most patients do not require a referral to book an appointment." },
-      { question: "Can I book online?", answer: "Yes. Online booking is available at any time." },
-      { question: "How long does an appointment take?", answer: "Appointment length varies depending on the selected service. Your practitioner can confirm the expected duration during booking." },
-      { question: "Is direct billing available?", answer: "Direct billing may be available for eligible services and participating insurance providers." },
-      { question: "Are same-day appointments available?", answer: "Same-day appointments may be available depending on practitioner availability." },
+    commonReasons: [
+      "Mobility Support",
+      "Movement Optimization",
+      "Postural Awareness",
+      "Recovery Support",
+      "Wellness Maintenance",
+      "Stress Management",
+      "Self-Care",
+      "General Well-Being",
     ],
-    serving: ["East York", "Leslieville", "Riverdale", "The Beaches", "Danforth", "Greenwood-Coxwell", "Upper Beaches", "Scarborough", "Toronto East End"],
+    faqs: [
+      {
+        question: "What is Osteopathic Therapy?",
+        answer:
+          "Osteopathic Therapy is a hands-on manual approach focused on movement, mobility, and body mechanics.",
+      },
+      {
+        question: "Do I need a referral?",
+        answer:
+          "Most patients do not require a referral to book an appointment.",
+      },
+      {
+        question: "Can I book online?",
+        answer: "Yes. Online booking is available at any time.",
+      },
+      {
+        question: "How long does an appointment take?",
+        answer:
+          "Appointment length varies depending on the selected service. Your practitioner can confirm the expected duration during booking.",
+      },
+      {
+        question: "Is direct billing available?",
+        answer:
+          "Direct billing may be available for eligible services and participating insurance providers.",
+      },
+      {
+        question: "Are same-day appointments available?",
+        answer:
+          "Same-day appointments may be available depending on practitioner availability.",
+      },
+    ],
+    serving: [
+      "East York",
+      "Leslieville",
+      "Riverdale",
+      "The Beaches",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "Scarborough",
+      "Toronto East End",
+    ],
     relatedServices: [
       { label: "Acupuncture", href: "/services/acupuncture" },
       { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
-      { label: "Tuina Massage & Gua Sha", href: "/services/tuina-massage-gua-sha" },
-      { label: "Brazilian Lymphatic Drainage", href: "/services/brazilian-lymphatic-drainage" },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
+      {
+        label: "Brazilian Lymphatic Drainage",
+        href: "/services/brazilian-lymphatic-drainage",
+      },
     ],
     bookingHeading: "Book Your Osteopathic Therapy Appointment",
   },
   {
-  slug: "brazilian-lymphatic-drainage-east-york",
-  serviceLabel: "Brazilian Lymphatic Drainage",
-  area: "East York",
-  seoTitle:
-    "Brazilian Lymphatic Drainage Near East York | Relief Plus Wellness Toronto",
-  metaDescription:
-    "Looking for Brazilian Lymphatic Drainage near East York? Relief Plus Wellness offers professional lymphatic drainage massage to reduce swelling, improve circulation, and support recovery. Book your appointment today.",
-  h1: "Brazilian Lymphatic Drainage in Toronto",
-  subheading:
-    "Relief Plus Wellness offers Brazilian Lymphatic Drainage in Toronto as a wellness-focused bodywork experience tailored to each individual's preferences, comfort level, and wellness goals. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
-  // subheading:
-  //   "Relief Plus Wellness provides professional Brazilian Lymphatic Drainage just minutes from East York at 1403 Gerrard St E, Toronto. Our gentle lymphatic massage treatments are designed to reduce water retention, improve circulation, minimize bloating, and promote your body's natural detoxification process. Whether you're seeking post-surgical support, body contouring maintenance, or general wellness, our experienced practitioners provide personalized treatments tailored to your needs.",
+    slug: "brazilian-lymphatic-drainage-east-york",
+    serviceLabel: "Brazilian Lymphatic Drainage",
+    area: "East York",
+    seoTitle:
+      "Brazilian Lymphatic Drainage Near East York | Relief Plus Wellness Toronto",
+    metaDescription:
+      "Looking for Brazilian Lymphatic Drainage near East York? Relief Plus Wellness offers professional lymphatic drainage massage to reduce swelling, improve circulation, and support recovery. Book your appointment today.",
+    h1: "Brazilian Lymphatic Drainage in Toronto",
+    subheading:
+      "Relief Plus Wellness offers Brazilian Lymphatic Drainage in Toronto as a wellness-focused bodywork experience tailored to each individual's preferences, comfort level, and wellness goals. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
+    // subheading:
+    //   "Relief Plus Wellness provides professional Brazilian Lymphatic Drainage just minutes from East York at 1403 Gerrard St E, Toronto. Our gentle lymphatic massage treatments are designed to reduce water retention, improve circulation, minimize bloating, and promote your body's natural detoxification process. Whether you're seeking post-surgical support, body contouring maintenance, or general wellness, our experienced practitioners provide personalized treatments tailored to your needs.",
 
-  whyChoose: [
-    "Minutes From East York",
-    "Open 7 Days A Week",
-    "Same-Day Appointments Available*",
-    "Walk-In Appointments Welcome*",
-    "Online Booking Available",
-    "Experienced Massage Therapists",
-    "Personalized Treatment Plans",
-    "Relaxing & Professional Clinic Environment",
-  ],
+    whyChoose: [
+      "Minutes From East York",
+      "Open 7 Days A Week",
+      "Same-Day Appointments Available*",
+      "Walk-In Appointments Welcome*",
+      "Online Booking Available",
+      "Experienced Massage Therapists",
+      "Personalized Treatment Plans",
+      "Relaxing & Professional Clinic Environment",
+    ],
 
-  servicesAvailable: [
-    { title: "Brazilian Lymphatic Drainage Massage" },
-    { title: "Post-Surgical Lymphatic Drainage" },
-    { title: "Body Contouring Support Massage" },
-    { title: "Detox & Circulation Therapy" },
-    { title: "Swelling & Water Retention Relief" },
-    { title: "Wellness Lymphatic Massage" },
-    { title: "Relaxation Lymphatic Therapy" },
-  ],
+    servicesAvailable: [
+      { title: "Brazilian Lymphatic Drainage Massage" },
+      { title: "Post-Surgical Lymphatic Drainage" },
+      { title: "Body Contouring Support Massage" },
+      { title: "Detox & Circulation Therapy" },
+      { title: "Swelling & Water Retention Relief" },
+      { title: "Wellness Lymphatic Massage" },
+      { title: "Relaxation Lymphatic Therapy" },
+    ],
 
-  practitionerSlugs: [
-    "mohammed-ghaleb",
-    "canyon-lee",
-    "sangeeta-kumar",
-  ],
+    practitionerSlugs: ["mohammed-ghaleb", "canyon-lee", "sangeeta-kumar"],
 
-  faqs: [
-    {
-      question: "How far is your clinic from East York?",
-      answer:
-        "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from East York.",
-    },
-    {
-      question: "What are the benefits of Brazilian Lymphatic Drainage?",
-      answer:
-        "This treatment helps reduce swelling, improve circulation, decrease water retention, promote detoxification, and support post-surgical recovery.",
-    },
-    {
-      question: "Can I book online?",
-      answer:
-        "Yes. Online booking is available anytime through our website.",
-    },
-    {
-      question: "Do you offer same-day appointments?",
-      answer:
-        "Same-day appointments may be available depending on practitioner availability. Please call ahead to confirm.",
-    },
-  ],
+    faqs: [
+      {
+        question: "How far is your clinic from East York?",
+        answer:
+          "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from East York.",
+      },
+      {
+        question: "What are the benefits of Brazilian Lymphatic Drainage?",
+        answer:
+          "This treatment helps reduce swelling, improve circulation, decrease water retention, promote detoxification, and support post-surgical recovery.",
+      },
+      {
+        question: "Can I book online?",
+        answer: "Yes. Online booking is available anytime through our website.",
+      },
+      {
+        question: "Do you offer same-day appointments?",
+        answer:
+          "Same-day appointments may be available depending on practitioner availability. Please call ahead to confirm.",
+      },
+    ],
 
-  serving: [
-    "East York",
-    "Leslieville",
-    "The Beaches",
-    "Riverdale",
-    "Danforth",
-    "Greenwood-Coxwell",
-    "Upper Beaches",
-    "East End Toronto",
-  ],
+    serving: [
+      "East York",
+      "Leslieville",
+      "The Beaches",
+      "Riverdale",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "East End Toronto",
+    ],
 
-  relatedServices: [
-    {
-      label: "Tuina Massage & Gua Sha",
-      href: "/services/tuina-massage-gua-sha",
-    },
-    {
-      label: "Registered Massage Therapy",
-      href: "/services/registered-massage-therapy",
-    },
-    {
-      label: "Cupping Therapy",
-      href: "/services/cupping-therapy",
-    },
-    {
-      label: "Osteopathic Therapy",
-      href: "/services/osteopathic-therapy",
-    },
-  ],
+    relatedServices: [
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
+      // {
+      //   label: "Registered Massage Therapy",
+      //   href: "/services/registered-massage-therapy",
+      // },
+      {
+        label: "Shiatsu Massage",
+        href: "/services/shiatsu-massage",
+      },
+      {
+        label: "Cupping Therapy",
+        href: "/services/cupping-therapy",
+      },
+      {
+        label: "Osteopathic Therapy",
+        href: "/services/osteopathic-therapy",
+      },
+    ],
 
-  bookingHeading: "Book Your Brazilian Lymphatic Drainage Appointment",
+    bookingHeading: "Book Your Brazilian Lymphatic Drainage Appointment",
   },
   {
-  slug: "shiatsu-massage-east-york",
-  serviceLabel: "Shiatsu Massage (Japanese Acupressure)",
-  area: "East York",
+    slug: "shiatsu-massage-east-york",
+    serviceLabel: "Shiatsu Massage (Japanese Acupressure)",
+    area: "East York",
 
-  seoTitle:
-    "Shiatsu Massage (Japanese Acupressure) Near East York | Relief Plus Wellness Toronto",
+    seoTitle:
+      "Shiatsu Massage (Japanese Acupressure) Near East York | Relief Plus Wellness Toronto",
 
-  metaDescription:
-    "Looking for Shiatsu Massage (Japanese Acupressure) near East York? Relief Plus Wellness offers traditional Japanese acupressure therapy to help relieve muscle tension, reduce stress, promote relaxation, and support overall well-being. Book your appointment today.",
+    metaDescription:
+      "Looking for Shiatsu Massage (Japanese Acupressure) near East York? Relief Plus Wellness offers traditional Japanese acupressure therapy to help relieve muscle tension, reduce stress, promote relaxation, and support overall well-being. Book your appointment today.",
 
-  h1: "Shiatsu Massage (Japanese Acupressure) in Toronto",
+    h1: "Shiatsu Massage (Japanese Acupressure) in Toronto",
 
-  subheading:
-    "Relief Plus Wellness offers Shiatsu Massage (Japanese Acupressure) in Toronto as a traditional Japanese hands-on therapy using comfortable finger pressure, palm techniques, stretching, and rhythmic movements to promote relaxation, relieve muscle tension, and support overall well-being. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve East York, Leslieville, The Beaches, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
+    subheading:
+      "Relief Plus Wellness offers Shiatsu Massage (Japanese Acupressure) in Toronto as a traditional Japanese hands-on therapy using comfortable finger pressure, palm techniques, stretching, and rhythmic movements to promote relaxation, relieve muscle tension, and support overall well-being. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve East York, Leslieville, The Beaches, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
 
-  whyChoose: [
-    "Minutes From East York",
-    "Open 7 Days A Week",
-    "Same-Day Appointments Available*",
-    "Walk-In Appointments Welcome*",
-    "Online Booking Available",
-    "Experienced Massage Therapists",
-    "Personalized Treatment Plans",
-    "Relaxing & Professional Clinic Environment",
-  ],
+    whyChoose: [
+      "Minutes From East York",
+      "Open 7 Days A Week",
+      "Same-Day Appointments Available*",
+      "Walk-In Appointments Welcome*",
+      "Online Booking Available",
+      "Experienced Massage Therapists",
+      "Personalized Treatment Plans",
+      "Relaxing & Professional Clinic Environment",
+    ],
 
-  servicesAvailable: [
-    { title: "Shiatsu Massage (Japanese Acupressure)" },
-    { title: "Stress Relief Therapy" },
-    { title: "Muscle Tension Relief" },
-    { title: "Traditional Japanese Acupressure" },
-    { title: "Relaxation Therapy" },
-    { title: "Wellness Massage" },
-    { title: "Personalized Shiatsu Treatment" },
-  ],
+    servicesAvailable: [
+      { title: "Shiatsu Massage (Japanese Acupressure)" },
+      { title: "Stress Relief Therapy" },
+      { title: "Muscle Tension Relief" },
+      { title: "Traditional Japanese Acupressure" },
+      { title: "Relaxation Therapy" },
+      { title: "Wellness Massage" },
+      { title: "Personalized Shiatsu Treatment" },
+    ],
 
-  practitionerSlugs: [
-    "mohammed-ghaleb",
-    "canyon-lee",
-    "sangeeta-kumar",
-  ],
+    practitionerSlugs: ["mohammed-ghaleb", "canyon-lee", "sangeeta-kumar"],
 
-  faqs: [
-    {
-      question: "How far is your clinic from East York?",
-      answer:
-        "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from East York.",
-    },
-    {
-      question: "What is Shiatsu Massage (Japanese Acupressure)?",
-      answer:
-        "Shiatsu Massage is a traditional Japanese hands-on therapy that uses finger pressure, palm techniques, stretching, and rhythmic movements to help promote relaxation, relieve muscle tension, and support overall well-being.",
-    },
-    {
-      question: "Does Shiatsu Massage (Japanese Acupressure) hurt?",
-      answer:
-        "Shiatsu is generally gentle and comfortable. Pressure is adjusted according to your comfort level and individual preferences.",
-    },
-    {
-      question: "Do I need to remove my clothing?",
-      answer:
-        "No. Shiatsu Massage is typically performed while you remain fully clothed in comfortable, loose-fitting clothing.",
-    },
-    {
-      question: "What should I wear?",
-      answer:
-        "Wear comfortable, loose-fitting clothing that allows easy movement during your treatment.",
-    },
-    {
-      question: "Who can benefit from Shiatsu Massage (Japanese Acupressure)?",
-      answer:
-        "Shiatsu may benefit people looking to reduce everyday stress, ease muscle tension, improve relaxation, and support their overall wellness.",
-    },
-    {
-      question: "Is Shiatsu Massage (Japanese Acupressure) covered by insurance?",
-      answer:
-        "Insurance coverage depends on your individual plan. Please contact your insurance provider or our clinic for more information.",
-    },
-  ],
+    faqs: [
+      {
+        question: "How far is your clinic from East York?",
+        answer:
+          "Relief Plus Wellness is conveniently located at 1403 Gerrard St E, only minutes from East York.",
+      },
+      {
+        question: "What is Shiatsu Massage (Japanese Acupressure)?",
+        answer:
+          "Shiatsu Massage is a traditional Japanese hands-on therapy that uses finger pressure, palm techniques, stretching, and rhythmic movements to help promote relaxation, relieve muscle tension, and support overall well-being.",
+      },
+      {
+        question: "Does Shiatsu Massage (Japanese Acupressure) hurt?",
+        answer:
+          "Shiatsu is generally gentle and comfortable. Pressure is adjusted according to your comfort level and individual preferences.",
+      },
+      {
+        question: "Do I need to remove my clothing?",
+        answer:
+          "No. Shiatsu Massage is typically performed while you remain fully clothed in comfortable, loose-fitting clothing.",
+      },
+      {
+        question: "What should I wear?",
+        answer:
+          "Wear comfortable, loose-fitting clothing that allows easy movement during your treatment.",
+      },
+      {
+        question:
+          "Who can benefit from Shiatsu Massage (Japanese Acupressure)?",
+        answer:
+          "Shiatsu may benefit people looking to reduce everyday stress, ease muscle tension, improve relaxation, and support their overall wellness.",
+      },
+      {
+        question:
+          "Is Shiatsu Massage (Japanese Acupressure) covered by insurance?",
+        answer:
+          "Insurance coverage depends on your individual plan. Please contact your insurance provider or our clinic for more information.",
+      },
+    ],
 
-  serving: [
-    "East York",
-    "Leslieville",
-    "The Beaches",
-    "Riverdale",
-    "Danforth",
-    "Greenwood-Coxwell",
-    "Upper Beaches",
-    "East End Toronto",
-  ],
+    serving: [
+      "East York",
+      "Leslieville",
+      "The Beaches",
+      "Riverdale",
+      "Danforth",
+      "Greenwood-Coxwell",
+      "Upper Beaches",
+      "East End Toronto",
+    ],
 
-  relatedServices: [
-    {
-      label: "Registered Massage Therapy",
-      href: "/services/registered-massage-therapy",
-    },
-    {
-      label: "Tuina Massage & Gua Sha",
-      href: "/services/tuina-massage-gua-sha",
-    },
-    {
-      label: "Acupuncture",
-      href: "/services/acupuncture",
-    },
-    {
-      label: "Cupping Therapy",
-      href: "/services/cupping-therapy",
-    },
-  ],
+    relatedServices: [
+      // {
+      //   label: "Registered Massage Therapy",
+      //   href: "/services/registered-massage-therapy",
+      // },
+      {
+        label: "Shiatsu Massage",
+        href: "/services/shiatsu-massage",
+      },
+      {
+        label: "Tuina Massage & Gua Sha",
+        href: "/services/tuina-massage-gua-sha",
+      },
+      {
+        label: "Acupuncture",
+        href: "/services/acupuncture",
+      },
+      {
+        label: "Cupping Therapy",
+        href: "/services/cupping-therapy",
+      },
+    ],
 
-  bookingHeading: "Book Your Shiatsu Massage (Japanese Acupressure) Appointment",
-},
+    bookingHeading:
+      "Book Your Shiatsu Massage (Japanese Acupressure) Appointment",
+  },
 ];
 
 export function getLocalSeoPageBySlug(slug: string) {
