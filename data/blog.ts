@@ -4702,7 +4702,7 @@ p(
     "Tuina Massage & Gua Sha for Neck and Shoulder Tightness: What Does the Research Say?",
   excerpt:
     "Learn how Tuina massage and Gua Sha are used for neck and shoulder tightness, what current research says, what to expect during treatment, and important safety considerations.",
-  category: "Massage Therapy",
+  category: "Acupuncture",
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "10 min read",
