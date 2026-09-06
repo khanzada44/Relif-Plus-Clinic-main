@@ -4047,7 +4047,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "9 min read",
-  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-image.jpg",
+  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-image.webp",
 
   content: [
     h2(
@@ -5682,7 +5682,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 5, 2026",
   readTime: "8 min read",
-  image: "/images/blog-images/hijama-wet-cupping-east-toronto-image.png",
+  image: "/images/blog-images/hijama-wet-cupping-east-toronto-image.webp",
 
   content: [
     h2("Hijama (Wet Cupping): What It Is, What to Expect & Safety"),
