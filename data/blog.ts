@@ -5904,7 +5904,7 @@ p(
   date: "September 5, 2026",
   readTime: "8 min read",
   image:
-    "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto-image.jpeg",
+    "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto-image.webp",
 
   content: [
     h2("Acupuncture for Knee Osteoarthritis: What Does the Research Say?"),
@@ -6087,7 +6087,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-neck-pain-east-toronto-image.jpeg",
+    "/images/blog-images/acupuncture-neck-pain-east-toronto-image.webp",
 
   content: [
     h2(
@@ -6277,7 +6277,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-plantar-fasciitis-heel-pain-east-toronto-image.png",
+    "/images/blog-images/acupuncture-plantar-fasciitis-heel-pain-east-toronto-image.webp",
 
   content: [
     h2(
@@ -6642,7 +6642,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-insomnia-sleep-east-toronto-image.webp",
+    "/images/blog-images/acupuncture-insomnia-sleep-east-toronto-image.png",
 
   content: [
     h2("Acupuncture and Sleep: Can It Help With Insomnia?"),
@@ -6756,7 +6756,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-tmj-jaw-tension-east-toronto-image.png",
+    "/images/blog-images/acupuncture-tmj-jaw-tension-east-toronto-image.webp",
 
   content: [
     h2("Acupuncture for TMJ and Jaw Tension: What Does the Research Say?"),
@@ -7004,7 +7004,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/tuina-vs-regular-massage-east-toronto-image.png",
+    "/images/blog-images/tuina-vs-regular-massage-east-toronto-image.webp",
 
   content: [
     h2("Tuina vs Regular Massage: What’s the Difference?"),
