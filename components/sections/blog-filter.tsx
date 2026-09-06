@@ -38,13 +38,13 @@ export function BlogFilter({ posts, categories }: { posts: BlogPost[]; categorie
         {filtered.map((post) => (
           <RevealItem key={post.slug}>
             <Link href={`/blog/${post.slug}`} className="group block hover-lift">
-             <div className="relative aspect-[4/4] overflow-hidden rounded-2xl">
+            <div className="relative w-full h-[400px] overflow-hidden rounded-2xl bg-neutral-100">
               <Image
                 src={post.image}
                 alt={post.title}
                 fill
                 className="object-cover transition-transform duration-700 ease-silk group-hover:scale-110"
-                sizes="(max-width: 768px) 100vw, 33vw"
+                sizes="(max-width: 778px) 100vw, 33vw"
               />
             </div>
               <Badge variant="wine" className="mt-4">
