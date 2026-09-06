@@ -2154,7 +2154,7 @@ export const blogPosts: BlogPost[] = [
   title: "Tuina Oil Massage & Gua Sha: What You Should Know Before Your First Session",
   excerpt:
     "Learn what Tuina Oil Massage and Gua Sha are, what to expect during your first treatment, potential benefits, safety considerations, and what current research says.",
-  category: "Wellness Treatments",
+  category: "Acupuncture",
   author: "Relief Plus Wellness Team",
   date: "July 31, 2026",
   readTime: "9 min read",
@@ -4706,7 +4706,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "10 min read",
-  image: "/images/blog-images/tuina-massage-gua-sha-neck-shoulder-east-toronto-image.png",
+  image: "/images/blog-images/tuina-massage-gua-sha-neck-shoulder-east-toronto-image.jpg",
 
   content: [
     h2(
@@ -5078,7 +5078,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "10 min read",
-  image: "/images/blog-images/brazilian-lymphatic-drainage-east-toronto-image.png",
+  image: "/images/blog-images/brazilian-lymphatic-drainage-east-toronto-image.jpg",
 
   content: [
     h2(
@@ -5678,7 +5678,7 @@ p(
     "Hijama (Wet Cupping) in East Toronto | Safety & What to Expect | Relief Plus Wellness",
   excerpt:
     "Learn what Hijama wet cupping is, how it differs from dry cupping, what research says, what to expect, and important safety considerations.",
-  category: "Wellness Treatments",
+  category: "Hijama",
   author: "Relief Plus Wellness Team",
   date: "September 5, 2026",
   readTime: "8 min read",
@@ -6873,7 +6873,7 @@ p(
     "Cupping Therapy for Muscle Tightness in East Toronto | Evidence & Safety",
   excerpt:
     "Learn how dry and moving cupping are used for muscular tightness, what current evidence says, possible skin marks, and important safety considerations.",
-  category: "Wellness Treatments",
+  category: "Cupping Therapy",
   author: "Relief Plus Wellness Team",
   date: "September 5, 2026",
   readTime: "7 min read",
@@ -6999,7 +6999,7 @@ p(
   title: "Tuina vs Regular Massage | What’s the Difference? | East Toronto",
   excerpt:
     "Learn how Tuina differs from general relaxation massage, what techniques may be used, what research says, and how to choose the right service.",
-  category: "Wellness Treatments",
+  category: "Acupuncture",
   author: "Relief Plus Wellness Team",
   date: "September 5, 2026",
   readTime: "7 min read",
@@ -7278,7 +7278,7 @@ p(
   title: "Dry Cupping vs Hijama | What’s the Difference? | East Toronto",
   excerpt:
     "Learn the difference between dry cupping and Hijama wet cupping, including how each procedure works, possible skin marks, safety risks, and what to expect.",
-  category: "Wellness Treatments",
+  category: "Cupping Therapy",
   author: "Relief Plus Wellness Team",
   date: "September 5, 2026",
   readTime: "8 min read",
