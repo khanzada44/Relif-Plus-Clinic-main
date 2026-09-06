@@ -97,10 +97,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           {post.author} · {post.date} · {post.readTime}
         </p>
 
-        <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-2xl">
-          <Image src={post.image} alt={post.title} fill className="object-cover" priority sizes="(max-width: 768px) 100vw, 768px" />
+        <div className="relative mt-10 overflow-hidden rounded-2xl flex justify-center">
+          <Image 
+            src={post.image} 
+            alt={post.title} 
+            width={800} 
+            height={1000} 
+            className="w-full h-auto object-contain" 
+            priority 
+            sizes="(max-width: 768px) 100vw, 768px" 
+          />
         </div>
-
         <div className="mt-10 space-y-5 text-base leading-relaxed text-charcoal">
           {post.content.map((block, i) => {
             if (block.type === "heading") {
