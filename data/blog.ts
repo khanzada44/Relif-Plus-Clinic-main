@@ -4047,7 +4047,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "9 min read",
-  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-image.webp",
+  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-image.jpg",
 
   content: [
     h2(
