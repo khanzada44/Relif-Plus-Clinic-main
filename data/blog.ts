@@ -4047,7 +4047,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "9 min read",
-  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-image.jpeg",
+  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-image.webp",
 
   content: [
     h2(
@@ -5904,7 +5904,7 @@ p(
   date: "September 5, 2026",
   readTime: "8 min read",
   image:
-    "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto-image.png",
+    "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto-image.jpeg",
 
   content: [
     h2("Acupuncture for Knee Osteoarthritis: What Does the Research Say?"),
@@ -6087,7 +6087,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-neck-pain-east-toronto-image.png",
+    "/images/blog-images/acupuncture-neck-pain-east-toronto-image.jpeg",
 
   content: [
     h2(
@@ -6642,7 +6642,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-insomnia-sleep-east-toronto-image.png",
+    "/images/blog-images/acupuncture-insomnia-sleep-east-toronto-image.webp",
 
   content: [
     h2("Acupuncture and Sleep: Can It Help With Insomnia?"),
@@ -7283,7 +7283,7 @@ p(
   date: "September 5, 2026",
   readTime: "8 min read",
   image:
-    "/images/blog-images/dry-cupping-vs-hijama-east-toronto-image.png",
+    "/images/blog-images/dry-cupping-vs-hijama-east-toronto-image.jpeg",
 
   content: [
     h2("Dry Cupping vs Hijama: What’s the Difference?"),
