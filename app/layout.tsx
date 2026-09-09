@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     googleBot: { index: isProductionDeployment, follow: isProductionDeployment },
   },
   verification: {
-    google: 'zqevJvKQDceb8jcURcmphY-aZ9bUdd5cQYREqaTpwNc',
+    google: 'RtEJj_O4ne9r__KAQ9nlv8Pw3klFL_S7e-q9W7_TskM',
     other: {
       "facebook-domain-verification": ["qtiebgh3q6hrkd6l63lxtwc7rib3qn"],
     },
