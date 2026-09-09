@@ -4047,7 +4047,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "9 min read",
-  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-image.webp",
+  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-two-image.jpeg",
 
   content: [
     h2(
@@ -6277,7 +6277,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-plantar-fasciitis-heel-pain-east-toronto-image.webp",
+    "/images/blog-images/acupuncture-plantar-fasciitis-heel-pain-east-toronto-image.png",
 
   content: [
     h2(
@@ -7004,7 +7004,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/tuina-vs-regular-massage-east-toronto-image.webp",
+    "/images/blog-images/tuina-vs-regular-massage-east-toronto-two.png",
 
   content: [
     h2("Tuina vs Regular Massage: What’s the Difference?"),
