@@ -146,7 +146,7 @@ export function BookingForm() {
       )}
 
       <Button type="submit" variant="wine" size="lg" disabled={isSubmitting} className="sm:col-span-2">
-        {isSubmitting ? "Sending Request…" : "Request Appointment"}
+        {isSubmitting ? "Sending Request…" : "SEND"}
       </Button>
     </form>
   );
