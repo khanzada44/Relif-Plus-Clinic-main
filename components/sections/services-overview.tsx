@@ -12,15 +12,18 @@ import React from "react";
 const GROUP_META: Record<string, { image: string; description: string }> = {
   "Traditional Chinese Medicine": {
     image: "/images/gallary/image6.jpg",
-    description: "Traditional therapies rooted in Chinese medicine, Acupuncture, cupping, and bodywork.",
+    description:
+      "Traditional therapies rooted in Chinese medicine, Acupuncture, cupping, and bodywork.",
   },
   "Osteopathic Therapy": {
     image: "/images/gallary/Osteopathic-Therapy.jpg",
-    description: "Hands-on osteopathic care focused on movement, mobility, and posture.",
+    description:
+      "Hands-on osteopathic care focused on movement, mobility, and posture.",
   },
   "Wellness & Body Care": {
     image: "/images/gallary/WellnessBodyCare.jpg",
-    description: "Relaxation and wellness-focused treatments for the body and mind.",
+    description:
+      "Relaxation and wellness-focused treatments for the body and mind.",
   },
 };
 
@@ -45,7 +48,8 @@ export function ServicesOverview() {
             return (
               <RevealItem key={category}>
                 <Card className="flex h-full flex-col overflow-hidden">
-                  <div className="relative aspect-[3/4]">
+                  {/* Image */}
+                  <div className="relative aspect-[3/4] w-full shrink-0">
                     <Image
                       src={meta.image}
                       alt={`${category} services`}
@@ -54,9 +58,17 @@ export function ServicesOverview() {
                       sizes="(max-width: 1024px) 100vw, 33vw"
                     />
                   </div>
-                  <div className="flex flex-1 flex-col p-8">
-                    <h3 className="font-display text-xl text-wine-dark">{category}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-stone">{meta.description}</p>
+
+                  {/* Content */}
+                  <div className="relative z-10 flex flex-1 flex-col bg-white p-8">
+                    <h3 className="font-display text-xl text-wine-dark">
+                      {category}
+                    </h3>
+
+                    <p className="mt-2 text-sm leading-relaxed text-stone">
+                      {meta.description}
+                    </p>
+
                     <ul className="mt-5 space-y-2.5">
                       {items.map((item) => (
                         <li key={item.slug}>
@@ -65,14 +77,17 @@ export function ServicesOverview() {
                             className="group flex items-center gap-1.5 text-sm text-charcoal transition-colors hover:text-wine"
                           >
                             <ChevronRight className="h-3.5 w-3.5 shrink-0 text-wine transition-transform duration-300 group-hover:translate-x-0.5" />
-                            <>
-                                {item.title.split("|").map((line, index) => (
-                                  <React.Fragment key={index}>
-                                    {line}
-                                    {index < item.title.split("|").length - 1 && <br />}
-                                  </React.Fragment>
-                                ))}
-                              </>
+
+                            <span>
+                              {item.title.split("|").map((line, index) => (
+                                <React.Fragment key={index}>
+                                  {line}
+                                  {index < item.title.split("|").length - 1 && (
+                                    <br />
+                                  )}
+                                </React.Fragment>
+                              ))}
+                            </span>
                           </Link>
                         </li>
                       ))}
