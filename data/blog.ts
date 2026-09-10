@@ -5078,7 +5078,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "10 min read",
-  image: "/images/blog-images/brazilian-lymphatic-drainage-east-toronto-image.jpg",
+  image: "/images/blog-images/brazilian-lymphatic-drainage-east-toronto-image.png",
 
   content: [
     h2(
