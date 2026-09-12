@@ -17,7 +17,7 @@ export const services: Service[] = [
       { label: "Initial 80 min", price: 148 },
       { label: "Follow-Up 60 min", price: 120 },
     ],
-    image: "/images/gallary/image6.jpg",
+    image: "/images/services/acupuncture.png",
     benefits: ["Registered practitioners", "Personalized point selection", "Supports pain relief & relaxation"],
     featured: true,
   },
@@ -74,7 +74,7 @@ export const services: Service[] = [
       { label: "Initial 60 min", price: 160 },
       { label: "Follow-Up 45 min", price: 135 },
     ],
-    image: "/images/gallary/image5.jpg",
+    image: "/images/services/cosmetic-acupuncture.png",
     benefits: ["Gentle, needle-based technique", "Complements a wellness routine", "Performed by registered practitioners"],
   },
   {
