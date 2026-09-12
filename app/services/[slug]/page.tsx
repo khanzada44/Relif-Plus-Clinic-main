@@ -40,6 +40,7 @@ const SERVICE_FAQ_CATEGORY: Record<string, string> = {
   "tuina-massage-gua-sha": "Tuina Massage & Gua Sha",
   "cupping-therapy": "Cupping Therapy",
   "thai-oil-massage": "Thai Oil Massage",
+  "premium-lymphatic-package":"Premium Lymphatic Package",
 };
 
 // Maps a service to the local-SEO location pages that cover the same

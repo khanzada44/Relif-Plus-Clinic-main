@@ -79,7 +79,7 @@ export const pricingTiers = [
       },
       {
         name: "Brazilian Lymphatic Drainage Full Body",
-        price: 235,
+        price: 220,
         unit: "90 min",
       },
 
@@ -96,24 +96,31 @@ export const pricingTiers = [
     items: [
       {
         name: "Signature Lymphatic Package (3 Sessions)",
-        price: 444,
+        price: 390,
         unit: "3 x 60 min",
         description:
           "Includes 1 complimentary 30-min relaxation massage. Most popular!",
       },
       {
         name: "Advanced Lymphatic Package (4 Sessions)",
-        price: 555,
+        price: 520,
         unit: "4 x 60 min",
         description:
           "Includes 1 complimentary 45-min relaxation massage. Best value!",
       },
       {
         name: "Ultimate Lymphatic Package (5 Sessions)",
-        price: 699,
+        price: 650,
         unit: "5 x 60 min",
         description:
           "Includes 1 complimentary 60-min relaxation massage. Full experience!",
+      },
+      {
+        name: "Premium Lymphatic Package (6 Sessions)",
+        price: 580,
+        unit: "3 x 90 min",
+        description:
+          "Includes 1 complimentary 90-min relaxation massage. Full experience!",
       },
     ],
   },

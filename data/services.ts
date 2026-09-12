@@ -245,7 +245,7 @@ export const services: Service[] = [
 },
 {
   slug: "advanced-lymphatic-package",
-  category: "Brazilian Lymphatic Drainage Packegs",
+  category: "Brazilian Lymphatic Drainage Packages",
   title: "Advanced Lymphatic Package",
   shortDescription:
     "4 lymphatic drainage sessions with a complimentary 45-minute relaxation massage.",
@@ -262,7 +262,7 @@ export const services: Service[] = [
 },
 {
   slug: "ultimate-lymphatic-package",
-  category: "Brazilian Lymphatic Drainage Packegs",
+  category: "Brazilian Lymphatic Drainage Packages",
   title: "Ultimate Lymphatic Package",
   shortDescription:
     "5 lymphatic drainage sessions with a complimentary 60-minute relaxation massage.",
@@ -275,6 +275,24 @@ export const services: Service[] = [
     "5 Brazilian Lymphatic Drainage sessions",
     "Complimentary 60-minute relaxation massage",
     "Promotes overall tissue health",
+  ],
+},
+{
+  slug: "premium-lymphatic-package",
+  category: "Brazilian Lymphatic Drainage Packages",
+  title: "Premium Lymphatic Package",
+  shortDescription:
+    "3 extended Brazilian Lymphatic Drainage sessions with a complimentary 40-minute relaxation massage.",
+  description:
+    "Enjoy three 90-minute Brazilian Lymphatic Drainage sessions designed to provide a personalized and relaxing wellness experience. The package also includes one complimentary 40-minute relaxation massage, added to one of the three scheduled sessions. Appointments are subject to availability. This package is intended for general wellness and relaxation. Treatments are tailored to individual needs and comfort. Non-RMT services are not eligible for insurance reimbursement. Services are provided within the practitioner's scope of practice. Individual experiences and results may vary.",
+  duration: "3 × 90 min",
+  priceFrom: 580,
+  image: "/images/services/Packages.png",
+  benefits: [
+    "3 Brazilian Lymphatic Drainage sessions",
+    "90 minutes per session",
+    "Complimentary 40-minute relaxation massage",
+    "Personalized treatment based on individual needs and comfort",
   ],
 },
 ];

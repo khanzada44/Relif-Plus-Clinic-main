@@ -1436,6 +1436,90 @@ export const faqs: FaqItem[] = [
   answer:
     "Some clients experience mild soreness for a day or two, especially if deep pressure is used. This is a normal response and usually resolves quickly.",
 },
+{
+  category: "Premium Lymphatic Package",
+  question: "What is the Premium Lymphatic Package?",
+  answer:
+    "The Premium Lymphatic Package includes three 90-minute Brazilian Lymphatic Drainage sessions plus one complimentary 40-minute Relaxation Massage, added to one of your three scheduled sessions. It is designed for clients who prefer longer appointments and a structured wellness experience.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "Who is the Premium Lymphatic Package best for?",
+  answer: "This package may be a good option for clients who prefer:",
+  bulletPoints: [
+    "Longer 90-minute sessions",
+    "A series of scheduled wellness appointments",
+    "A personalized Brazilian Lymphatic Drainage experience",
+    "Additional time for relaxation and self-care",
+  ],
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "Why does this package include three sessions?",
+  answer:
+    "The three-session format provides clients with a convenient way to schedule multiple Brazilian Lymphatic Drainage appointments while maintaining flexibility. Each appointment can be adapted to your individual comfort and wellness goals.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "What are the benefits of the Premium Lymphatic Package?",
+  answer:
+    "Brazilian Lymphatic Drainage uses gentle, rhythmic massage techniques as part of a wellness-focused bodywork session. Clients commonly choose this service for:",
+  bulletPoints: [
+    "Relaxation and self-care",
+    "A gentle massage experience",
+    "A lighter-feeling bodywork session",
+    "Ongoing wellness maintenance",
+    "A structured series of appointments",
+  ],
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "What is included in the complimentary Relaxation Massage?",
+  answer:
+    "The package includes one complimentary 40-minute Relaxation Massage, which is added to one of your three scheduled Brazilian Lymphatic Drainage sessions. The massage uses comfortable massage techniques intended to provide an additional relaxation experience.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "How often should I schedule my appointments?",
+  answer:
+    "There is no single schedule that is appropriate for everyone. Appointment frequency can be discussed with your practitioner based on your preferences, wellness goals, availability, and individual circumstances.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "Is this package suitable after cosmetic surgery?",
+  answer:
+    "Brazilian Lymphatic Drainage should not be presented as post-surgical treatment or recovery care without appropriate medical direction. If you recently had surgery or a cosmetic procedure, please consult your surgeon or other appropriate healthcare professional before booking. Let your practitioner know about any recent procedures before treatment.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "Is Brazilian Lymphatic Drainage painful?",
+  answer:
+    "Brazilian Lymphatic Drainage generally uses gentle, rhythmic techniques rather than deep-pressure massage. Comfort can vary from person to person. Please communicate with your practitioner during your appointment if you experience discomfort or would like the pressure adjusted.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "How long is each appointment?",
+  answer:
+    "Each Brazilian Lymphatic Drainage appointment in the Premium Package is 90 minutes. The complimentary 40-minute Relaxation Massage is added to one of the three scheduled sessions.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "How should I prepare for my appointment?",
+  answer:
+    "Wear comfortable clothing and arrive a few minutes before your scheduled appointment. Please tell your practitioner about any relevant health concerns, recent procedures, injuries, or changes in your health before your session.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "Can I purchase the Premium Lymphatic Package as a gift?",
+  answer:
+    "Yes. The Premium Lymphatic Package can be purchased as a gift for someone interested in relaxation and wellness services. The recipient should review any applicable booking and package terms before scheduling.",
+},
+{
+  category: "Premium Lymphatic Package",
+  question: "How long is the package valid?",
+  answer:
+    "Please contact Relief Plus Wellness for the current package validity, cancellation, transfer, and booking terms before purchasing. Appointments are subject to availability.",
+},
 ];
 
 export const faqCategories = [
