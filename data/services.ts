@@ -228,10 +228,10 @@ export const services: Service[] = [
   
 {
   slug: "signature-lymphatic-package",
-  category: "Brazilian Lymphatic Drainage Packegs",
+  category: "Brazilian Lymphatic Drainage Packages",
   title: "Signature Lymphatic Package",
   shortDescription:
-    "3 lymphatic drainage sessions with a complimentary 30-minute relaxation massage.",
+    "3 lymphatic drainage sessions with a complimentary 30-minute relaxation massage. (NON-RMT)",
   description:
     "Includes three 60-minute Brazilian Lymphatic Drainage sessions to support circulation, reduce fluid retention, and promote tissue health. Also includes one complimentary 30-minute relaxation massage. Appointments are subject to availability. Services are within scope of practice. Results may vary.",
   duration: "3 × 60 min",
@@ -248,7 +248,7 @@ export const services: Service[] = [
   category: "Brazilian Lymphatic Drainage Packages",
   title: "Advanced Lymphatic Package",
   shortDescription:
-    "4 lymphatic drainage sessions with a complimentary 45-minute relaxation massage.",
+    "4 lymphatic drainage sessions with a complimentary 45-minute relaxation massage. (NON-RMT)",
   description:
     "Includes four 60-minute Brazilian Lymphatic Drainage sessions to support circulation, reduce fluid retention, and promote tissue health. Also includes one complimentary 45-minute relaxation massage. Appointments are subject to availability. Services are within scope of practice. Results may vary.",
   duration: "4 × 60 min",
@@ -265,7 +265,7 @@ export const services: Service[] = [
   category: "Brazilian Lymphatic Drainage Packages",
   title: "Ultimate Lymphatic Package",
   shortDescription:
-    "5 lymphatic drainage sessions with a complimentary 60-minute relaxation massage.",
+    "5 lymphatic drainage sessions with a complimentary 60-minute relaxation massage. (NON-RMT)",
   description:
     "Includes five 60-minute Brazilian Lymphatic Drainage sessions to support circulation, reduce fluid retention, and promote overall tissue health. Also includes one complimentary 60-minute relaxation massage. Appointments are subject to availability. Services are within scope of practice. Results may vary.",
   duration: "5 × 60 min",
@@ -282,7 +282,7 @@ export const services: Service[] = [
   category: "Brazilian Lymphatic Drainage Packages",
   title: "Premium Lymphatic Package",
   shortDescription:
-    "3 extended Brazilian Lymphatic Drainage sessions with a complimentary 40-minute relaxation massage.",
+    "3 extended Brazilian Lymphatic Drainage sessions with a complimentary 40-minute relaxation massage. (NON-RMT)",
   description:
     "Enjoy three 90-minute Brazilian Lymphatic Drainage sessions designed to provide a personalized and relaxing wellness experience. The package also includes one complimentary 40-minute relaxation massage, added to one of the three scheduled sessions. Appointments are subject to availability. This package is intended for general wellness and relaxation. Treatments are tailored to individual needs and comfort. Non-RMT services are not eligible for insurance reimbursement. Services are provided within the practitioner's scope of practice. Individual experiences and results may vary.",
   duration: "3 × 90 min",
