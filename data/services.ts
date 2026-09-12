@@ -235,7 +235,7 @@ export const services: Service[] = [
   description:
     "Includes three 60-minute Brazilian Lymphatic Drainage sessions to support circulation, reduce fluid retention, and promote tissue health. Also includes one complimentary 30-minute relaxation massage. Appointments are subject to availability. Services are within scope of practice. Results may vary.",
   duration: "3 × 60 min",
-  priceFrom: 399,
+  priceFrom: 390,
   image: "/images/services/signature-lymphatic-package.png",
   benefits: [
     "3 Brazilian Lymphatic Drainage sessions",

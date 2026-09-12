@@ -46,6 +46,11 @@ export default function PricingPage() {
                       className="flex flex-col gap-2 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6"
                     >
                       <span className="text-charcoal">{item.name}</span>
+                      {"savePrice" in item && item.savePrice && (
+                        <span className="ml-2 font-bold text-wine-dark">
+                          {item.savePrice}
+                        </span>
+                      )}
 
                       <div className="text-left sm:text-right">
                         <span className="font-display text-lg text-wine-dark whitespace-nowrap">

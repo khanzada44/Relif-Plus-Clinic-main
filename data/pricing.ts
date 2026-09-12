@@ -104,33 +104,33 @@ export const pricingTiers = [
     items: [
       {
         name: "Signature Lymphatic Package (3 Sessions)",
-        // savePrice: "save $54",
+        savePrice: "save $54",
         price: 390,
-        unit: "3 save $54 x 60 min",
+        unit: "3 x 60 min",
         description:
           "Includes 1 complimentary 30-min relaxation massage. Most popular!",
       },
       {
         name: "Advanced Lymphatic Package (4 Sessions)",
-        // savePrice: "save $72",
+        savePrice: "save $72",
         price: 520,
-        unit: "4 save $72 x 60 min",
+        unit: "4 x 60 min",
         description:
           "Includes 1 complimentary 45-min relaxation massage. Best value!",
       },
       {
         name: "Ultimate Lymphatic Package (5 Sessions)",
-        // savePrice: "save $90",
+        savePrice: "save $90",
         price: 650,
-        unit: "5 save $90 x 60 min",
+        unit: "5 x 60 min",
         description:
           "Includes 1 complimentary 60-min relaxation massage. Full experience!",
       },
       {
         name: "Premium Lymphatic Package (3 Sessions) ",
-        // savePrice: "save $61",
+        savePrice: "save $61",
         price: 599,
-        unit: "3 x save $61  90 min",
+        unit: "3 x 90 min",
         description:
           "Includes 1 complimentary 90-min relaxation massage. Full experience!",
       },
