@@ -116,8 +116,8 @@ export const pricingTiers = [
           "Includes 1 complimentary 60-min relaxation massage. Full experience!",
       },
       {
-        name: "Premium Lymphatic Package (6 Sessions)",
-        price: 580,
+        name: "Premium Lymphatic Package (3 Sessions)",
+        price: 599,
         unit: "3 x 90 min",
         description:
           "Includes 1 complimentary 90-min relaxation massage. Full experience!",
