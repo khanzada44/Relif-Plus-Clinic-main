@@ -51,7 +51,7 @@ export default function PricingPage() {
                       <div className="grid grid-cols-2 items-center gap-6 sm:flex sm:items-center">
                         <div className="text-left sm:text-right sm:w-28">
                           {"savePrice" in item && item.savePrice && (
-                            <span className="font-bold text-wine-dark whitespace-nowrap">
+                            <span className="font-bold text-wine-dark whitespace-nowrap text-sm">
                               {item.savePrice}
                             </span>
                           )}
