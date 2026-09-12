@@ -120,7 +120,7 @@ export const pricingTiers = [
       },
       {
         name: "Ultimate Lymphatic Package (5 Sessions)",
-        savePrice: "save $90",
+        savePrice: " save $90",
         price: 650,
         unit: "5 x 60 min",
         description:

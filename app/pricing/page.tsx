@@ -46,21 +46,27 @@ export default function PricingPage() {
                       className="flex flex-col gap-2 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6"
                     >
                       <span className="text-charcoal">{item.name}</span>
-                      {"savePrice" in item && item.savePrice && (
-                        <span className="ml-2 font-bold text-wine-dark">
-                          {item.savePrice}
-                        </span>
-                      )}
 
-                      <div className="text-left sm:text-right">
-                        <span className="font-display text-lg text-wine-dark whitespace-nowrap">
-                          {formatPrice(item.price)}
-                          {item.unit && (
-                            <span className="ml-1 text-xs text-stone">
-                              /{item.unit}
+                      {/* Grid layout fixed for columns alignment */}
+                      <div className="grid grid-cols-2 items-center gap-6 sm:flex sm:items-center">
+                        <div className="text-left sm:text-right sm:w-28">
+                          {"savePrice" in item && item.savePrice && (
+                            <span className="font-bold text-wine-dark whitespace-nowrap">
+                              {item.savePrice}
                             </span>
                           )}
-                        </span>
+                        </div>
+
+                        <div className="text-right sm:w-32">
+                          <span className="font-display text-lg text-wine-dark whitespace-nowrap">
+                            {formatPrice(item.price)}
+                            {item.unit && (
+                              <span className="ml-1 text-xs text-stone">
+                                /{item.unit}
+                              </span>
+                            )}
+                          </span>
+                        </div>
                       </div>
                     </div>
                   ))}
