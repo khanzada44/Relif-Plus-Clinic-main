@@ -44,6 +44,7 @@ export const metadata: Metadata = {
     google: 'RtEJj_O4ne9r__KAQ9nlv8Pw3klFL_S7e-q9W7_TskM',
     other: {
       "facebook-domain-verification": ["qtiebgh3q6hrkd6l63lxtwc7rib3qn"],
+        "msvalidate.01": "6E113DAD4818582632B2C685DBA81BEC",
     },
   },
 };
