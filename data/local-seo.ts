@@ -23,7 +23,7 @@ export const localSeoPages: LocalSeoPage[] = [
     serviceLabel: "Acupuncture",
     area: "East Toronto",
     seoTitle:
-      "Acupuncture East Toronto | Acupuncture Clinic Near You | Relief Plus Wellness",
+      "Acupuncture in East Toronto | Relief Plus Wellness | Toronto",
     metaDescription:
       "Professional acupuncture in East Toronto at Relief Plus Wellness, 1403 Gerrard St E — serving Leslieville, The Beaches & East York. Book online today.",
     h1: "Acupuncture in East Toronto",

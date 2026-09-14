@@ -10,7 +10,7 @@ export const services: Service[] = [
     title: "Acupuncture",
     shortDescription: "Fine-needle therapy rooted in Traditional Chinese Medicine to support pain relief and balance.",
     description:
-      "Acupuncture uses fine, sterile needles placed at specific points on the body to help relieve pain, ease tension, and support the body's natural healing process. Our registered practitioners tailor each session to your individual concerns, whether that's chronic pain, stress, or general wellness.",
+      "Acupuncture in East Toronto for pain relief, tension and wellness. Registered acupuncturists offering personalized care with direct billing available today.",
     duration: "Initial 80 min · Follow-Up 60 min",
     priceFrom: 120,
     priceTiers: [
@@ -27,7 +27,7 @@ export const services: Service[] = [
     title: "Tuina Massage & Gua Sha",
     shortDescription: "Traditional Chinese bodywork combining massage and gentle scraping technique.",
     description:
-      "Tuina is a traditional form of Chinese therapeutic massage that uses rhythmic pressure and manipulation to ease tension, often paired with Gua Sha — a gentle scraping technique that supports circulation and muscle relief.",
+      "Tuina Massage and Gua Sha in East Toronto with registered acupuncturists. Tailored TCM bodywork with direct billing available for eligible plan. Book today.",
     duration: "60 min – 90 min",
     priceFrom: 135,
     priceTiers: [
@@ -55,7 +55,7 @@ export const services: Service[] = [
     title: "Cupping Therapy",
     shortDescription: "Dry cupping to help ease muscle tension and support circulation.",
     description:
-      "Cupping therapy uses suction cups placed on the skin to help release muscle tension, encourage circulation, and support recovery after physical activity or periods of stress.",
+      "Cupping therapy in East Toronto with registered practitioners. Personalized dry, fire and moving cupping therapy at Relief Plus Wellness. Book online today.",
     duration: "60 min",
     priceFrom: 130,
     image: "/images/services/cupping-therapy.png",
@@ -67,7 +67,7 @@ export const services: Service[] = [
     title: "Cosmetic Acupuncture",
     shortDescription: "A natural, needle-based approach to supporting skin vitality and a refreshed appearance.",
     description:
-      "Cosmetic acupuncture uses fine needling techniques on the face and body to support circulation and skin vitality, offered as part of a holistic treatment plan rather than a standalone quick fix.",
+      "Cosmetic acupuncture in East Toronto with registered acupuncturists. Personalized facial care supporting skin vitality and a naturally refreshed appearance.",
     duration: "Initial 60 min · Follow-Up 45 min",
     priceFrom: 135,
     priceTiers: [
@@ -82,8 +82,7 @@ export const services: Service[] = [
     category: "Traditional Chinese Medicine",
     title: "Facial Cupping",
     shortDescription: "Gentle facial cupping designed to support circulation and a refreshed look.",
-    description:
-      "Facial cupping uses small, gentle suction cups on the face to support circulation and ease tension in the facial muscles, often included as part of a broader TCM wellness session.",
+    description:"Facial cupping in East Toronto for a gentle, personalized wellness experience. Discover quality facial cupping treatments at Relief Plus Wellness. Book now.",
     duration: "60 min",
     priceFrom: 148,
     image: "/images/gallary/image10.jpeg",
@@ -97,7 +96,7 @@ export const services: Service[] = [
     title: "Osteopathic Therapy",
     shortDescription: "Hands-on osteopathic care focused on movement, mobility, and posture.",
     description:
-      "Osteopathic therapy takes a whole-body approach, using hands-on techniques to assess and address restrictions in movement, mobility, and posture. Sessions are tailored to concerns ranging from chronic pain to sports injuries and everyday tension.",
+      "Osteopathic therapy in East Toronto with tailored hands-on care for pain, mobility and wellness. Book professional treatments at Relief Plus Wellness today.",
     duration: "30–45 min",
     priceFrom: 90,
     image: "/images/services/osteopathic-therapy.png",
@@ -112,7 +111,7 @@ export const services: Service[] = [
     title: "Brazilian Lymphatic Drainage",
     shortDescription: "A rhythmic massage technique designed to support the body's natural lymphatic flow.",
     description:
-      "Brazilian lymphatic drainage is a specialized massage technique using rhythmic, gentle strokes to support the body's natural lymphatic flow, often chosen for post-activity recovery or general relaxation.",
+      "Brazilian Lymphatic Drainage in East Toronto. Personalized full-body wellness treatments for relaxation and self-care with Relief Plus Wellness. Book today.",
     duration: "60–90 min",
     priceFrom: 148,
     image: "/images/services/brazilian-lymphatic-drainage.png",
@@ -125,7 +124,7 @@ export const services: Service[] = [
     title: "Thai Oil Massage",
     shortDescription: "A warm oil massage blending gentle stretching with therapeutic pressure.",
     description:
-      "Thai oil massage combines warm oils with gentle stretching and therapeutic pressure to ease tension throughout the body, offering a deeply relaxing, full-body experience.",
+      "Thai Oil Massage in East Toronto with relaxation or deep tissue options. Tailored non-RMT wellness massage in calm, professional clinic setting. Book today.",
     duration: "60–90 min",
     priceFrom: 100,
     image: "/images/gallary/image4.jpg",
@@ -137,7 +136,7 @@ export const services: Service[] = [
     title: "Head Massage",
     shortDescription: "A focused massage to ease tension in the scalp, neck, and shoulders.",
     description:
-      "Our head massage focuses on the scalp, neck, and shoulders to help release built-up tension and promote a deep sense of calm — a favorite for stress relief in a short session.",
+      "Head massage in East Toronto for relaxation and wellness. Enjoy tailored non-RMT bodywork in calm, professional setting at Relief Plus Wellness. Book today.",
     duration: "30–45 min",
     priceFrom: 45,
     image: "/images/gallary/image9.jpeg",
@@ -161,7 +160,7 @@ export const services: Service[] = [
     title: "Hot Stone",
     shortDescription: "Warmed stones used to ease muscle tension and deepen relaxation.",
     description:
-      "Smooth, heated stones are placed and gently glided over the body to help ease muscle tension and encourage a deeper state of relaxation throughout the session.",
+      "Hot Stone Therapy in East Toronto for relaxation and wellness. Enjoy tailored non-RMT massage in a quality setting at Relief Plus Wellness clinic. Book now.",
     duration: "60–90 min",
     priceFrom: 120,
     image: "/images/gallary/image2.jpg",
@@ -233,7 +232,7 @@ export const services: Service[] = [
   shortDescription:
     "3 lymphatic drainage sessions with a complimentary 30-minute relaxation massage. (NON-RMT)",
   description:
-    "Includes three 60-minute Brazilian Lymphatic Drainage sessions to support circulation, reduce fluid retention, and promote tissue health. Also includes one complimentary 30-minute relaxation massage. Appointments are subject to availability. Services are within scope of practice. Results may vary.",
+    "Signature Brazilian Lymphatic Drainage package in East Toronto. Three tailored wellness sessions plus a complimentary relaxation massage. Book online today.",
   duration: "3 × 60 min",
   priceFrom: 390,
   image: "/images/services/signature-lymphatic-package.png",
@@ -250,7 +249,7 @@ export const services: Service[] = [
   shortDescription:
     "4 lymphatic drainage sessions with a complimentary 45-minute relaxation massage. (NON-RMT)",
   description:
-    "Includes four 60-minute Brazilian Lymphatic Drainage sessions to support circulation, reduce fluid retention, and promote tissue health. Also includes one complimentary 45-minute relaxation massage. Appointments are subject to availability. Services are within scope of practice. Results may vary.",
+    "Advanced Brazilian Lymphatic Drainage package in East Toronto. Enjoy four personalized wellness sessions designed for relaxation and self-care. Book online.",
   duration: "4 × 60 min",
   priceFrom: 520,
   image: "/images/services/advanced-lymphatic-package.png",
@@ -267,7 +266,7 @@ export const services: Service[] = [
   shortDescription:
     "5 lymphatic drainage sessions with a complimentary 60-minute relaxation massage. (NON-RMT)",
   description:
-    "Includes five 60-minute Brazilian Lymphatic Drainage sessions to support circulation, reduce fluid retention, and promote overall tissue health. Also includes one complimentary 60-minute relaxation massage. Appointments are subject to availability. Services are within scope of practice. Results may vary.",
+    "Ultimate Brazilian Lymphatic Drainage package in East Toronto. Five tailored wellness sessions plus one complimentary relaxation massage. Book online today.",
   duration: "5 × 60 min",
   priceFrom: 650,
   image: "/images/services/ultimate-lymphatic-package.png",
