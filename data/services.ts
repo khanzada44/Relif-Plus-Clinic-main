@@ -44,8 +44,8 @@ export const services: Service[] = [
     shortDescription: "Traditional wet cupping therapy performed with strict hygiene and safety standards.",
     description:
       "Wet cupping, or Hijama, is a traditional therapy that combines cupping with a minor controlled release to support circulation and recovery. Every session follows strict hygiene and single-use protocols under the care of a trained practitioner.",
-    duration: "45 min",
-    priceFrom: 135,
+    duration: "50 min",
+    priceFrom: 130,
     image: "/images/gallary/image8.jpg",
     benefits: ["Single-use, sterile equipment", "Traditional technique", "Performed by trained practitioners"],
   },
