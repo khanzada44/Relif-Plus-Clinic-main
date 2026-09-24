@@ -397,8 +397,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "direct-billing-acupuncture-osteopathy-east-toronto",
-    title:
-      "Direct Billing for Acupuncture & Osteopathy in East Toronto: What You Need to Know",
+    title: "Direct Billing: Acupuncture & Osteopathy in East Toronto Guide",
     excerpt:
       "Learn how direct billing works for acupuncture and osteopathy services at Relief Plus Wellness in East Toronto, including insurance coverage, eligible services, and what to expect during your visit.",
     category: "Insurance",
