@@ -38,7 +38,7 @@ export function BlogFilter({ posts, categories }: { posts: BlogPost[]; categorie
         {filtered.map((post) => (
           <RevealItem key={post.slug}>
             <Link href={`/blog/${post.slug}`} className="group block hover-lift">
-            <div className="relative w-full h-[450px] overflow-hidden rounded-2xl bg-neutral-100">
+            <div className="relative w-full h-[500px] overflow-hidden rounded-2xl bg-neutral-100">
               <Image
                 src={post.image}
                 alt={post.title}

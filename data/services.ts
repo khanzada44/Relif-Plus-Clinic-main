@@ -114,6 +114,10 @@ export const services: Service[] = [
       "Brazilian Lymphatic Drainage in East Toronto. Personalized full-body wellness treatments for relaxation and self-care with Relief Plus Wellness. Book today.",
     duration: "60–90 min",
     priceFrom: 148,
+priceTiers: [
+  { label: "60 min", price: 148 },
+  { label: "90 min", price: 220 },
+],
     image: "/images/services/brazilian-lymphatic-drainage.jpeg",
     benefits: ["Rhythmic, gentle technique", "Supports natural lymphatic flow", "Popular for recovery & relaxation"],
     featured: true,
@@ -139,6 +143,10 @@ export const services: Service[] = [
       "Head massage in East Toronto for relaxation and wellness. Enjoy tailored non-RMT bodywork in calm, professional setting at Relief Plus Wellness. Book today.",
     duration: "30–45 min",
     priceFrom: 45,
+    priceTiers: [
+  { label: "30 min", price: 45 },
+  { label: "45 min", price: 60 },
+],
     image: "/images/gallary/image9.jpeg",
     benefits: ["Targets scalp, neck & shoulders", "Quick, focused session", "Supports stress relief"],
   },
