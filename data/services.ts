@@ -87,7 +87,7 @@ export const services: Service[] = [
     priceFrom: 148,
         priceTiers: [
   { label: "Intial 60 min", price: 148 },
-  { label: "follow up, 45 min", price: 125 },
+  { label: "Follow up, 45 min", price: 125 },
 ],
     image: "/images/gallary/image10.jpeg",
     benefits: ["Gentle, non-invasive technique", "Supports facial circulation", "Relaxing add-on treatment"],
