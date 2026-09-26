@@ -7282,7 +7282,7 @@ p(
   date: "September 5, 2026",
   readTime: "8 min read",
   image:
-    "/images/blog-images/dry-cupping-vs-hijama-east-toronto.jpeg",
+    "/images/blog-images/dry-cupping-vs-hijama-east-toronto-ai.jpeg",
 
   content: [
     h2("Dry Cupping vs Hijama: What’s the Difference?"),
