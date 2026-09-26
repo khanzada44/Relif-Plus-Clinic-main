@@ -103,6 +103,11 @@ export const services: Service[] = [
       "Osteopathic therapy in East Toronto with tailored hands-on care for pain, mobility and wellness. Book professional treatments at Relief Plus Wellness today.",
     duration: "30–45 min",
     priceFrom: 90,
+priceTiers: [
+  { label: "Initial 45 min", price: 150 },
+  { label: "Follow-up 40 min", price: 110 },
+  { label: "Follow-up 30 min", price: 90 },
+],
     image: "/images/services/osteopathic-therapy.jpeg",
     benefits: ["Whole-body, hands-on approach", "Supports mobility & posture", "Tailored to your concerns"],
     featured: true,
@@ -135,6 +140,10 @@ priceTiers: [
       "Thai Oil Massage in East Toronto with relaxation or deep tissue options. Tailored non-RMT wellness massage in calm, professional clinic setting. Book today.",
     duration: "60–90 min",
     priceFrom: 100,
+    priceTiers: [
+  { label: "60 min", price: 100 },
+  { label: "90 min", price: 148 },
+],
     image: "/images/gallary/image4.jpg",
     benefits: ["Full-body relaxation", "Combines oils & stretching", "Eases everyday tension"],
   },
