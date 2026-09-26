@@ -85,6 +85,10 @@ export const services: Service[] = [
     description:"Facial cupping in East Toronto for a gentle, personalized wellness experience. Discover quality facial cupping treatments at Relief Plus Wellness. Book now.",
     duration: "60 min",
     priceFrom: 148,
+        priceTiers: [
+  { label: "Intial 60 min", price: 148 },
+  { label: "follow up, 45 min", price: 125 },
+],
     image: "/images/gallary/image10.jpeg",
     benefits: ["Gentle, non-invasive technique", "Supports facial circulation", "Relaxing add-on treatment"],
   },
@@ -159,6 +163,10 @@ priceTiers: [
       "A dedicated foot massage using targeted pressure to help ease tension and promote relaxation — a simple, effective way to unwind after time spent on your feet.",
     duration: "45–60 min",
     priceFrom: 80,
+            priceTiers: [
+  { label: "45 min", price: 80 },
+  { label: "60 min", price: 100 },
+],
     image: "/images/gallary/image12.jpg",
     benefits: ["Targeted pressure technique", "Quick relaxation session", "Great as an add-on treatment"],
   },
@@ -171,6 +179,10 @@ priceTiers: [
       "Hot Stone Therapy in East Toronto for relaxation and wellness. Enjoy tailored non-RMT massage in a quality setting at Relief Plus Wellness clinic. Book now.",
     duration: "60–90 min",
     priceFrom: 120,
+            priceTiers: [
+  { label: "60 min", price: 120 },
+  { label: "90 min", price: 155 },
+],
     image: "/images/gallary/image2.jpg",
     benefits: ["Warmed stones ease tension", "Deeply relaxing", "Often paired with massage"],
   },
