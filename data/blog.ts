@@ -404,7 +404,7 @@ export const blogPosts: BlogPost[] = [
     author: "Relief Plus Wellness Team",
     date: "June 8, 2026",
     readTime: "8 min read",
-    image: '/images/blog-images/direct-billing-acupuncture-osteopathy-east-toronto-image.png',
+    image: '/images/blog-images/direct-billing-acupuncture-osteopathy-east-toronto.jpeg',
     content: [
       p(
         "Many patients have questions about insurance coverage and direct billing before booking their first appointment.",
@@ -4046,7 +4046,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "9 min read",
-  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto-two-image.jpeg",
+  image: "/images/blog-images/acupuncture-for-low-back-pain-east-toronto.jpeg",
 
   content: [
     h2(
@@ -4308,7 +4308,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "10 min read",
-  image: "/images/blog-images/acupuncture-for-migraines-headaches-east-toronto-image.png",
+  image: "/images/blog-images/acupuncture-for-migraines-headaches-east-toronto.jpeg",
 
   content: [
     h2(
@@ -4705,7 +4705,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "10 min read",
-  image: "/images/blog-images/tuina-massage-gua-sha-neck-shoulder-east-toronto-image.jpg",
+  image: "/images/blog-images/tuina-massage-gua-sha-neck-shoulder-east-toronto.jpeg",
 
   content: [
     h2(
@@ -5077,7 +5077,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 4, 2026",
   readTime: "10 min read",
-  image: "/images/blog-images/brazilian-lymphatic-drainage-east-toronto-image.png",
+  image: "/images/blog-images/brazilian-lymphatic-drainage-east-toronto.jpeg",
 
   content: [
     h2(
@@ -5475,7 +5475,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 5, 2026",
   readTime: "8 min read",
-  image: "/images/blog-images/acupuncture-sciatica-east-toronto-image.png",
+  image: "/images/blog-images/acupuncture-sciatica-east-toronto.jpeg",
 
   content: [
     h2("Acupuncture for Sciatica: What Does the Research Say?"),
@@ -5681,7 +5681,7 @@ p(
   author: "Relief Plus Wellness Team",
   date: "September 5, 2026",
   readTime: "8 min read",
-  image: "/images/blog-images/hijama-wet-cupping-east-toronto-image.webp",
+  image: "/images/blog-images/hijama-wet-cupping-east-toronto.jpeg",
 
   content: [
     h2("Hijama (Wet Cupping): What It Is, What to Expect & Safety"),
@@ -5903,7 +5903,7 @@ p(
   date: "September 5, 2026",
   readTime: "8 min read",
   image:
-    "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto-image.webp",
+    "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto.jpeg",
 
   content: [
     h2("Acupuncture for Knee Osteoarthritis: What Does the Research Say?"),
@@ -6086,7 +6086,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-neck-pain-east-toronto-image.webp",
+    "/images/blog-images/acupuncture-neck-pain-east-toronto.jpeg",
 
   content: [
     h2(
@@ -6276,7 +6276,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-plantar-fasciitis-heel-pain-east-toronto-image.png",
+    "/images/blog-images/acupuncture-plantar-fasciitis-heel-pain-east-toronto.jpeg",
 
   content: [
     h2(
@@ -6469,7 +6469,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-stress-anxiety-east-toronto-image.png",
+    "/images/blog-images/acupuncture-stress-anxiety-east-toronto.jpeg",
 
   content: [
     h2("Acupuncture for Stress and Anxiety: What Does the Evidence Say?"),
@@ -6641,7 +6641,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-insomnia-sleep-east-toronto-image.png",
+    "/images/blog-images/acupuncture-insomnia-sleep-east-toronto.jpeg",
 
   content: [
     h2("Acupuncture and Sleep: Can It Help With Insomnia?"),
@@ -6755,7 +6755,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/acupuncture-tmj-jaw-tension-east-toronto-image.webp",
+    "/images/blog-images/acupuncture-tmj-jaw-tension-east-toronto.jpeg",
 
   content: [
     h2("Acupuncture for TMJ and Jaw Tension: What Does the Research Say?"),
@@ -6877,7 +6877,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/cupping-muscle-tightness-east-toronto-image.png",
+    "/images/blog-images/cupping-muscle-tightness-east-toronto.jpeg",
 
   content: [
     h2("Cupping Therapy for Muscle Tightness: What Should You Know?"),
@@ -7003,7 +7003,7 @@ p(
   date: "September 5, 2026",
   readTime: "7 min read",
   image:
-    "/images/blog-images/tuina-vs-regular-massage-east-toronto-two.png",
+    "/images/blog-images/tuina-vs-regular-massage-east-toronto.jpeg",
 
   content: [
     h2("Tuina vs Regular Massage: What’s the Difference?"),
@@ -7139,7 +7139,7 @@ p(
   date: "September 5, 2026",
   readTime: "8 min read",
   image:
-    "/images/blog-images/osteopathic-manual-therapy-back-neck-pain-east-toronto-image.png",
+    "/images/blog-images/osteopathic-manual-therapy-back-neck-pain-east-toronto.jpeg",
 
   content: [
     h2(
@@ -7282,7 +7282,7 @@ p(
   date: "September 5, 2026",
   readTime: "8 min read",
   image:
-    "/images/blog-images/dry-cupping-vs-hijama-east-toronto-image.jpg",
+    "/images/blog-images/dry-cupping-vs-hijama-east-toronto.jpeg",
 
   content: [
     h2("Dry Cupping vs Hijama: What’s the Difference?"),
