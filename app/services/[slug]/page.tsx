@@ -167,8 +167,8 @@ export default async function ServiceDetailPage({
                 </p>
               </div>
               <div>
-                <p className="text-eyebrow uppercase tracking-wide text-stone mb-4">
-                  
+                <p className="text-eyebrow uppercase tracking-wide text-stone ">
+                  price start
                 </p>
                 <p className="mt-1 font-display text-lg text-charcoal ">
                   {formatPrice(service.priceFrom)}
