@@ -14,7 +14,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Our Team",
-  description: "Meet the registered practitioners at Relief Plus Wellness — acupuncture, TCM, osteopathy, and holistic wellness specialists serving East Toronto patients.",
+  description: "Meet the registered practitioners at Relief Plus Wellness — acupuncture, TCM,  y, and holistic wellness specialists serving East Toronto patients.",
   path: "/doctors",
 });
 

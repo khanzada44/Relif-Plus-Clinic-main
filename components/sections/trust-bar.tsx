@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import { Award, Star, CreditCard, Zap, DoorOpen, Smartphone, Clock, MapPin, HeartHandshake } from "lucide-react";
 
 const ITEMS: { label: string; icon: LucideIcon }[] = [
-  { label: "Experienced Practitioners", icon: Award },
+  { label: "Qualified Practitioners", icon: Award },
   { label: "145+ Google Reviews ⭐⭐⭐⭐⭐", icon: Star },
   { label: "Direct Billing Available for Eligible Services", icon: CreditCard },
   { label: "Same-Day Appointments Available, Availability May Vary", icon: Zap },

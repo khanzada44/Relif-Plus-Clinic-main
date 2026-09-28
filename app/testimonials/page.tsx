@@ -10,7 +10,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Testimonials",
-  description: "Read what patients say about their experience at Relief Plus Wellness, our East Toronto wellness clinic offering acupuncture, Hijama, and osteopathic therapy.",
+  description: "Read what patients say about their experience at Relief Plus Wellness, our East Toronto wellness clinic offering acupuncture, Hijama, and   therapy.",
   path: "/testimonials",
 });
 

@@ -22,14 +22,14 @@ const BLOG_SERVICE_LINKS: Record<string, string[]> = {
   "hot-stone-therapy-what-to-know": ["hot-stone-therapy"],
   "facial-cupping-what-to-expect": ["facial-cupping"],
   "facial-acupuncture-what-to-know": ["cosmetic-acupuncture"],
-  "acupuncture-vs-osteopathy": ["acupuncture", "osteopathic-therapy"],
+  "acupuncture-vs- y": ["acupuncture", " -therapy"],
   "wellness-massage-services-east-toronto": ["head-massage", "foot-massage", "hot-stone-therapy", "thai-oil-massage"],
   "tuina-oil-massage-gua-sha": ["tuina-massage-gua-sha"],
   "brazilian-lymphatic-drainage-what-to-know": ["brazilian-lymphatic-drainage"],
   // "aromatherapy-massage-toronto": ["aromatherapy-massage-toronto"],
   "dry-cupping-therapy-and-moving-cupping": ["cupping-therapy"],
   "faq-wet-cupping-hijama": ["wet-cupping-hijama"],
-  "osteopathy-east-toronto-first-visit": ["osteopathic-therapy"],
+  " y-east-toronto-first-visit": [" -therapy"],
   "acupuncture-east-toronto-first-visit": ["acupuncture"],
   
   "brazilian-lymphatic-drainage-massage-toronto": ["brazilian-lymphatic-drainage"],
@@ -39,7 +39,7 @@ const BLOG_SERVICE_LINKS: Record<string, string[]> = {
 
 const BLOG_LOCAL_SEO_LINKS: Record<string, string[]> = {
   "hijama-for-women-east-toronto": ["hijama-east-toronto", "hijama-toronto"],
-  // "osteopathy-east-toronto-first-visit": ["osteopathic-therapy-east-toronto"],
+  // " y-east-toronto-first-visit": [" -therapy-east-toronto"],
   "acupuncture-east-toronto-first-visit": ["acupuncture-east-toronto"],
   "brazilian-lymphatic-drainage-what-to-know": ["brazilian-lymphatic-drainage-east-york"],
   "aromatherapy-massage-toronto": ["shiatsu-massage-east-york"]

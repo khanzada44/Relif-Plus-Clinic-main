@@ -32,7 +32,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Acupuncture & Wellness Clinic in East Toronto",
   description:
-    "Relief Plus Wellness offers acupuncture, Hijama, osteopathic therapy & wellness services in East Toronto, serving Leslieville, East York & The Beaches.",
+    "Relief Plus Wellness offers acupuncture, Hijama, wellness services in East Toronto, serving Leslieville, East York & The Beaches.",
   path: "/",
 });
 

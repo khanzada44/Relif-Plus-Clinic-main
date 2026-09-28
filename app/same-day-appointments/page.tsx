@@ -15,7 +15,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "Same-Day Appointments",
-  description: "Same-day acupuncture, Hijama, and osteopathic therapy appointments in East Toronto at Relief Plus Wellness, subject to practitioner availability. Book now.",
+  description: "Same-day acupuncture, Hijama, and   therapy appointments in East Toronto at Relief Plus Wellness, subject to practitioner availability. Book now.",
   path: "/same-day-appointments",
 });
 
@@ -58,7 +58,7 @@ export default function SameDayAppointmentsPage() {
       <PageHero
         eyebrow="Same-Day Care"
         title="Same-Day Appointments Available in East Toronto"
-        description="We understand that sometimes you need care sooner rather than later. Depending on practitioner availability, same-day appointments may be available for Acupuncture, Hijama, Osteopathic Therapy, and selected wellness services."
+        description="We understand that sometimes you need care sooner rather than later. Depending on practitioner availability, same-day appointments may be available for Acupuncture, Hijama,   Therapy, and selected wellness services."
       />
 
       <section className="py-20 md:py-28">

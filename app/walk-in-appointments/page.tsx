@@ -15,7 +15,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "Walk-In Appointments",
-  description: "Walk-in appointments may be available for acupuncture, Hijama, osteopathic therapy, and wellness services at Relief Plus Wellness, our East Toronto clinic.",
+  description: "Walk-in appointments may be available for acupuncture, Hijama,   therapy, and wellness services at Relief Plus Wellness, our East Toronto clinic.",
   path: "/walk-in-appointments",
 });
 

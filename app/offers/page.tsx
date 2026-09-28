@@ -16,7 +16,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Current Offers",
-  description: "Explore seasonal packages and standing offers available at Relief Plus Wellness, our East Toronto wellness clinic offering acupuncture and osteopathic therapy.",
+  description: "Explore seasonal packages and standing offers available at Relief Plus Wellness, our East Toronto wellness clinic offering acupuncture and   therapy.",
   path: "/offers",
 });
 

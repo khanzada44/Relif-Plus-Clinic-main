@@ -15,7 +15,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Why Choose Relief Plus Wellness",
   description:
-    "Discover why patients choose Relief Plus Wellness for acupuncture, Hijama, and osteopathic therapy in East Toronto — experienced practitioners, direct billing.",
+    "Discover why patients choose Relief Plus Wellness for acupuncture, Hijama, and   therapy in East Toronto — experienced practitioners, direct billing.",
   path: "/why-choose-us",
 });
 
@@ -26,11 +26,11 @@ const whatSetsUsApart = [
   },
   {
     title: "Experienced Practitioners",
-    body: "Our team includes Registered Acupuncturists (R.Ac.), a Registered Traditional Chinese Medicine Practitioner (R.TCMP), an Osteopathic Manual Practitioner, and Holistic Wellness Practitioners — each dedicated to patient-centred care.",
+    body: "Our team includes Registered Acupuncturists (R.Ac.), a Registered Traditional Chinese Medicine Practitioner (R.TCMP), an   Manual Practitioner, and Holistic Wellness Practitioners — each dedicated to patient-centred care.",
   },
   {
     title: "One of East Toronto's Few Integrated Wellness Clinics",
-    body: "Relief Plus Wellness is one of East Toronto's few clinics offering Acupuncture, Wet Cupping (Hijama), Osteopathic Therapy, Traditional Chinese Medicine services, and wellness treatments under one roof.",
+    body: "Relief Plus Wellness is one of East Toronto's few clinics offering Acupuncture, Wet Cupping (Hijama),   Therapy, Traditional Chinese Medicine services, and wellness treatments under one roof.",
   },
   {
     title: "Professional Clinical Environment",

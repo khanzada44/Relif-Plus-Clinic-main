@@ -15,7 +15,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Direct Billing",
-  description: "Learn about direct billing for eligible acupuncture and osteopathic therapy services with participating insurance providers at Relief Plus Wellness in Toronto.",
+  description: "Learn about direct billing for eligible acupuncture and   therapy services with participating insurance providers at Relief Plus Wellness in Toronto.",
   path: "/direct-billing",
 });
 

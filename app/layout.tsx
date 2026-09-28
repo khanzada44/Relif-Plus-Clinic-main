@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name} | ${SITE.tagline}`, template: `%s | ${SITE.name}` },
   description: SITE.description,
-  keywords: ["acupuncture East Toronto", "wellness clinic Toronto", "osteopathic therapy Toronto", "cupping therapy", "Hijama Toronto", "Traditional Chinese Medicine", "Tuina massage", "registered acupuncturist Toronto"],
+  keywords: ["acupuncture East Toronto", "wellness clinic Toronto", "cupping therapy", "Hijama Toronto", "Traditional Chinese Medicine", "Tuina massage", "registered acupuncturist Toronto"],
   authors: [{ name: SITE.name }],
   openGraph: {
     type: "website",

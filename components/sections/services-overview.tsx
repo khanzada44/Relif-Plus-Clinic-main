@@ -15,10 +15,10 @@ const GROUP_META: Record<string, { image: string; description: string }> = {
     description:
       "Traditional therapies rooted in Chinese medicine, Acupuncture, cupping, and bodywork.",
   },
-  // "Osteopathic Therapy": {
-  //   image: "/images/services/osteopathic-therapy.jpeg",
+  // "  Therapy": {
+  //   image: "/images/services/ -therapy.jpeg",
   //   description:
-  //     "Hands-on osteopathic care focused on movement, mobility, and posture.",
+  //     "Hands-on   care focused on movement, mobility, and posture.",
   // },
   "Wellness & Body Care": {
     image: "/images/gallary/WellnessBodyCare.jpg",

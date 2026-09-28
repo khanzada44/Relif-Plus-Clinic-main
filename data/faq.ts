@@ -39,8 +39,8 @@ export const homeFaqs: FaqItem[] = [
   },
   // {
   //   category: "Pricing",
-  //   question: "Is Osteopathy covered by insurance?",
-  //   answer: "Coverage for Osteopathic Therapy varies by insurance provider and plan. Some extended health benefit plans may provide coverage when services are performed by eligible practitioners. We recommend contacting your insurance provider directly to confirm your specific coverage details.",
+  //   question: "Is  y covered by insurance?",
+  //   answer: "Coverage for   Therapy varies by insurance provider and plan. Some extended health benefit plans may provide coverage when services are performed by eligible practitioners. We recommend contacting your insurance provider directly to confirm your specific coverage details.",
   // },
   {
     category: "Treatments",
@@ -635,19 +635,19 @@ export const faqs: FaqItem[] = [
     answer: "Yes. All Hijama treatments are performed using single-use, sterile equipment, following strict hygiene and safety standards, by a trained practitioner.",
   },
 
-  // Osteopathic Therapy
+  //   Therapy
   // {
-  //   category: "Osteopathic Therapy",
-  //   question: "What is Osteopathic Therapy?",
-  //   answer: "Osteopathic Therapy is a hands-on, whole-body approach that uses manual techniques to assess and address restrictions in movement, mobility, and posture.",
+  //   category: "  Therapy",
+  //   question: "What is   Therapy?",
+  //   answer: "  Therapy is a hands-on, whole-body approach that uses manual techniques to assess and address restrictions in movement, mobility, and posture.",
   // },
   // {
-  //   category: "Osteopathic Therapy",
-  //   question: "Do I need a referral for Osteopathic Therapy?",
-  //   answer: "No referral is required to book an Osteopathic Therapy appointment at Relief Plus Wellness.",
+  //   category: "  Therapy",
+  //   question: "Do I need a referral for   Therapy?",
+  //   answer: "No referral is required to book an   Therapy appointment at Relief Plus Wellness.",
   // },
   // {
-  //   category: "Osteopathic Therapy",
+  //   category: "  Therapy",
   //   question: "What should I expect during my first appointment?",
   //   answer: "Your first visit includes a consultation, health history review, and assessment with your practitioner, who will recommend a personalized treatment plan based on your goals and needs.",
   // },
@@ -1526,7 +1526,7 @@ export const faqCategories = [
   "General",
   "Acupuncture",
   "Hijama (Wet Cupping)",
-  "Osteopathic Therapy",
+  "  Therapy",
   "Direct Billing & Insurance",
   "Clinic",
 ] as const;

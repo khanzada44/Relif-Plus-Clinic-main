@@ -9,7 +9,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Health & Wellness Blog",
-  description: "Educational articles about Acupuncture, Hijama, Osteopathic Therapy, Traditional Chinese Medicine, wellness, and self-care from Relief Plus Wellness, Toronto.",
+  description: "Educational articles about Acupuncture, Hijama,   Therapy, Traditional Chinese Medicine, wellness, and self-care from Relief Plus Wellness, Toronto.",
   path: "/blog",
 });
 

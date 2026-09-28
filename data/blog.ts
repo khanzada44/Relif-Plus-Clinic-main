@@ -10,7 +10,7 @@ const AcupuncturevsOsteopathy = "/images/services/AcupuncturevsOsteopathy.png";
 const BrazilianLymphatic = "/images/services/BrazilianLymphatic.png";
 const DryCuppingTherapy = "/images/services/DryCuppingTherapy.png";
 const FrequentlyAsked = "/images/services/FrequentlyAsked.png";
-const OsteopathyinEastToronto = "/images/gallary/Osteopathic-Therapy.jpg";
+const OsteopathyinEastToronto = "/images/gallary/ -Therapy.jpg";
 const TuinaOilMassage = "/images/services/TuinaOilMassage.png";
 const WellnessMassage = "/images/services/WellnessMassage.png";
 const FacialCupping = "/images/services/FacialCupping.png";
@@ -180,7 +180,6 @@ export const blogPosts: BlogPost[] = [
         "Dry Cupping Therapy",
         "Wet Cupping (Hijama)",
         "Tuina Massage & Gua Sha",
-        "Osteopathic Therapy",
       ]),
       p(
         "Your practitioner can discuss whether additional services may be appropriate for your individual circumstances.",
@@ -218,10 +217,9 @@ export const blogPosts: BlogPost[] = [
         "Acupuncture",
         "Dry Cupping Therapy",
         "Wet Cupping (Hijama)",
-        "Osteopathic Therapy",
         "Tuina Massage & Gua Sha",
         "Facial Acupuncture",
-        "Direct Billing for Acupuncture & Osteopathy",
+        "Direct Billing for Acupuncture & Tuiua",
       ]),
       h("Book Your Appointment"),
       p(SERVING_AREA),
@@ -387,7 +385,6 @@ export const blogPosts: BlogPost[] = [
         "Dry Cupping Therapy",
         "Facial Cupping",
         "Acupuncture",
-        "Osteopathic Therapy",
         "Tuina Oil Massage & Gua Sha",
       ]),
       p(
@@ -1568,7 +1565,7 @@ export const blogPosts: BlogPost[] = [
 //     ),
 
 //     p(
-//       "At Relief Plus Wellness, we offer both acupuncture and osteopathic therapy for clients in Toronto and East Toronto. One of the most common questions we hear is: 'Which treatment is better for me?' The answer depends on your health concerns, preferences, and goals."
+//       "At Relief Plus Wellness, we offer both acupuncture and   therapy for clients in Toronto and East Toronto. One of the most common questions we hear is: 'Which treatment is better for me?' The answer depends on your health concerns, preferences, and goals."
 //     ),
 
 //     p(
@@ -1600,7 +1597,7 @@ export const blogPosts: BlogPost[] = [
 //     h2("Understanding Osteopathy"),
 
 //     p(
-//       "Osteopathy is a manual therapy that focuses on the relationship between the body's muscles, joints, connective tissues, nerves, and overall function. An osteopathic practitioner uses hands-on techniques to assess and treat areas of restricted movement or tension."
+//       "Osteopathy is a manual therapy that focuses on the relationship between the body's muscles, joints, connective tissues, nerves, and overall function. An   practitioner uses hands-on techniques to assess and treat areas of restricted movement or tension."
 //     ),
 
 //     p("Treatment may include:"),
@@ -1685,7 +1682,7 @@ export const blogPosts: BlogPost[] = [
 //     h2("Osteopathy"),
 
 //     p(
-//       "Research on osteopathic manual therapy continues to grow. Some systematic reviews suggest osteopathic techniques may provide short-term improvements in pain and physical function for certain musculoskeletal conditions, particularly:"
+//       "Research on   manual therapy continues to grow. Some systematic reviews suggest   techniques may provide short-term improvements in pain and physical function for certain musculoskeletal conditions, particularly:"
 //     ),
 
 //     ul([
@@ -1752,7 +1749,7 @@ export const blogPosts: BlogPost[] = [
 //     ),
 
 //     p(
-//       "For example, an osteopathic treatment may focus on improving joint mobility and muscle function, while acupuncture may be incorporated to help address pain perception or muscle tension. The decision to combine therapies should always be individualized."
+//       "For example, an   treatment may focus on improving joint mobility and muscle function, while acupuncture may be incorporated to help address pain perception or muscle tension. The decision to combine therapies should always be individualized."
 //     ),
 
 //     h2("Are These Treatments Safe?"),
@@ -1823,7 +1820,7 @@ export const blogPosts: BlogPost[] = [
 //     h2("Does osteopathy involve cracking joints?"),
 
 //     p(
-//       "Not always. Osteopathic treatment includes a wide range of gentle manual techniques. Joint manipulation is only one possible approach and is not used in every session."
+//       "Not always.   treatment includes a wide range of gentle manual techniques. Joint manipulation is only one possible approach and is not used in every session."
 //     ),
 
 //     h2("Which treatment is better for stress?"),
@@ -2921,19 +2918,19 @@ p(
 //   slug: "osteopathy-first-visit-toronto",
 //   title: "Osteopathy in Toronto & East Toronto: What to Expect During Your First Visit",
 //   excerpt:
-//     "Learn what happens during your first osteopathy appointment, how osteopathic treatment works, what conditions it may help with, and what current research says.",
-//   category: "Osteopathic Therapy",
+//     "Learn what happens during your first osteopathy appointment, how   treatment works, what conditions it may help with, and what current research says.",
+//   category: "  Therapy",
 //   author: "Relief Plus Wellness Team",
 //   date: "July 31, 2026",
 //   readTime: "9 min read",
 //   image: OsteopathyinEastToronto,
 //   content: [
 //     p(
-//       "If you're considering osteopathic therapy for the first time, it's natural to have questions. You may be wondering what happens during an appointment, whether treatment is painful, or if osteopathy is appropriate for your concerns."
+//       "If you're considering   therapy for the first time, it's natural to have questions. You may be wondering what happens during an appointment, whether treatment is painful, or if osteopathy is appropriate for your concerns."
 //     ),
 
 //     p(
-//       "At Relief Plus Wellness, we provide personalized osteopathic care for clients across Toronto and East Toronto. Our goal is to help you move more comfortably through gentle, hands-on techniques while ensuring you understand every step of your treatment."
+//       "At Relief Plus Wellness, we provide personalized   care for clients across Toronto and East Toronto. Our goal is to help you move more comfortably through gentle, hands-on techniques while ensuring you understand every step of your treatment."
 //     ),
 
 //     p(
@@ -2949,7 +2946,7 @@ p(
 //       "Osteopathy is a manual therapy that focuses on how the body's muscles, joints, fascia (connective tissue), nerves, and circulation work together. The goal is to improve movement, reduce areas of tension, and support the body's natural function through hands-on assessment and treatment."
 //     ),
 
-//     p("Osteopathic techniques may include:"),
+//     p("  techniques may include:"),
 
 //     ul([
 //       "Soft tissue massage",
@@ -2965,7 +2962,7 @@ p(
 //       "Every treatment plan is individualized based on your health history and physical assessment."
 //     ),
 
-//     h2("Why Do People Seek Osteopathic Treatment?"),
+//     h2("Why Do People Seek   Treatment?"),
 
 //     ul([
 //       "Back pain",
@@ -2988,7 +2985,7 @@ p(
 //     ),
 
 //     p(
-//       "This discussion helps identify factors that may be contributing to your symptoms and determines whether osteopathic treatment is appropriate."
+//       "This discussion helps identify factors that may be contributing to your symptoms and determines whether   treatment is appropriate."
 //     ),
 
 //     h2("Physical Assessment"),
@@ -3025,12 +3022,12 @@ p(
 //     ]),
 
 //     p(
-//       "Treatment is generally comfortable and adapted to your tolerance. Unlike acupuncture, no needles are used during osteopathic treatment."
+//       "Treatment is generally comfortable and adapted to your tolerance. Unlike acupuncture, no needles are used during   treatment."
 //     ),
 
 //     h2("Does Osteopathy Hurt?"),
 //     p(
-//       "Most osteopathic techniques should not be painful. You may experience gentle stretching sensations, mild pressure, or temporary tenderness in tight muscles. If a technique feels uncomfortable, let your practitioner know so it can be adjusted."
+//       "Most   techniques should not be painful. You may experience gentle stretching sensations, mild pressure, or temporary tenderness in tight muscles. If a technique feels uncomfortable, let your practitioner know so it can be adjusted."
 //     ),
 
 //     p(
@@ -3053,7 +3050,7 @@ p(
 
 //     h2("What Does the Research Say?"),
 //     p(
-//       "Research on osteopathic manual therapy has expanded in recent years. Current evidence suggests osteopathic treatment may provide short-term improvements in pain and physical function for some musculoskeletal conditions, including:"
+//       "Research on   manual therapy has expanded in recent years. Current evidence suggests   treatment may provide short-term improvements in pain and physical function for some musculoskeletal conditions, including:"
 //     ),
 
 //     ul([
@@ -3107,7 +3104,7 @@ p(
 //       "Recommendations will always be tailored to your individual needs."
 //     ),
 
-//     h2("Who Should Avoid Osteopathic Treatment?"),
+//     h2("Who Should Avoid   Treatment?"),
 
 //     ul([
 //       "Recent fractures",
@@ -3126,7 +3123,7 @@ p(
 
 //     h2("Will my joints crack?"),
 //     p(
-//       "Not necessarily. Some osteopathic techniques involve joint manipulation that may produce a popping sound, while many others use gentle mobilization without any cracking. Your practitioner will explain the techniques planned for your treatment."
+//       "Not necessarily. Some   techniques involve joint manipulation that may produce a popping sound, while many others use gentle mobilization without any cracking. Your practitioner will explain the techniques planned for your treatment."
 //     ),
 
 //     h2("Can osteopathy help with posture?"),
@@ -3149,7 +3146,7 @@ p(
 //       "Yes. Many clients combine osteopathy with acupuncture or massage as part of a comprehensive wellness plan, depending on their needs."
 //     ),
 
-//     h2("Choosing a Qualified Osteopathic Practitioner"),
+//     h2("Choosing a Qualified   Practitioner"),
 
 //     ul([
 //       "Explains your assessment clearly",
@@ -3165,11 +3162,11 @@ p(
 
 //     h2("Final Thoughts"),
 //     p(
-//       "Osteopathy is a gentle, hands-on therapy that focuses on improving movement, reducing muscle tension, and supporting musculoskeletal function. Many people choose osteopathic treatment as part of their wellness routine, particularly for back pain, neck discomfort, and mobility concerns."
+//       "Osteopathy is a gentle, hands-on therapy that focuses on improving movement, reducing muscle tension, and supporting musculoskeletal function. Many people choose   treatment as part of their wellness routine, particularly for back pain, neck discomfort, and mobility concerns."
 //     ),
 
 //     p(
-//       "While research suggests osteopathic manual therapy may provide short-term benefits for certain musculoskeletal conditions, results vary, and treatment should complement—not replace—appropriate medical care."
+//       "While research suggests   manual therapy may provide short-term benefits for certain musculoskeletal conditions, results vary, and treatment should complement—not replace—appropriate medical care."
 //     ),
 
 //     p(
@@ -7127,27 +7124,27 @@ p(
   ],
 },
 // {
-//   slug: "osteopathic-manual-therapy-back-neck-pain-east-toronto",
+//   slug: " -manual-therapy-back-neck-pain-east-toronto",
 //   title:
-//     "Osteopathic Manual Therapy for Back and Neck Pain in East Toronto | What Research Says",
+//     "  Manual Therapy for Back and Neck Pain in East Toronto | What Research Says",
 //   excerpt:
-//     "Learn what osteopathic manual therapy involves, what research says about back and neck pain, what to expect, and when symptoms need medical assessment.",
-//   category: "Osteopathic Therapy",
+//     "Learn what   manual therapy involves, what research says about back and neck pain, what to expect, and when symptoms need medical assessment.",
+//   category: "  Therapy",
 //   author: "Relief Plus Wellness Team",
 //   date: "September 5, 2026",
 //   readTime: "8 min read",
 //   image:
-//     "/images/blog-images/osteopathic-manual-therapy-back-neck-pain-east-toronto.jpeg",
+//     "/images/blog-images/ -manual-therapy-back-neck-pain-east-toronto.jpeg",
 
 //   content: [
 //     h2(
-//       "Osteopathic Manual Therapy for Back and Neck Pain: What Does the Research Say?"
+//       "  Manual Therapy for Back and Neck Pain: What Does the Research Say?"
 //     ),
 //     p(
-//       "Osteopathic manual therapy uses hands-on assessment and manual techniques aimed at movement, mobility, and musculoskeletal function."
+//       "  manual therapy uses hands-on assessment and manual techniques aimed at movement, mobility, and musculoskeletal function."
 //     ),
 //     p(
-//       "At Relief Plus Wellness, the service should be described accurately as treatment provided by an Osteopathic Manual Practitioner rather than implying that the practitioner is a physician."
+//       "At Relief Plus Wellness, the service should be described accurately as treatment provided by an   Manual Practitioner rather than implying that the practitioner is a physician."
 //     ),
 
 //     h2("What May a Session Include?"),
@@ -7164,13 +7161,13 @@ p(
 
 //     h2("What Does Research Say?"),
 //     p(
-//       "Research into osteopathic manipulative approaches for back and neck pain has produced mixed findings."
+//       "Research into   manipulative approaches for back and neck pain has produced mixed findings."
 //     ),
 //     p(
-//       "Some earlier research reported potential short-term benefit, while a 2024 systematic review comparing osteopathic manipulative treatment with sham or placebo found no statistically significant superiority for pain or disability."
+//       "Some earlier research reported potential short-term benefit, while a 2024 systematic review comparing   manipulative treatment with sham or placebo found no statistically significant superiority for pain or disability."
 //     ),
 //     p(
-//       "This means marketing should avoid claims that osteopathic manual therapy is proven to correct the spine, cure back pain, or provide superior outcomes."
+//       "This means marketing should avoid claims that   manual therapy is proven to correct the spine, cure back pain, or provide superior outcomes."
 //     ),
 
 //     h2("What Should Patients Expect?"),
@@ -7201,14 +7198,14 @@ p(
 //       "Manual therapy should not delay appropriate medical assessment when concerning symptoms are present."
 //     ),
 
-//     h2("Does Osteopathic Manual Therapy Cure Back Pain?"),
+//     h2("Does   Manual Therapy Cure Back Pain?"),
 //     p(
-//       "No guaranteed outcome should be promised. Osteopathic manual therapy should not be marketed as a proven cure for back or neck pain."
+//       "No guaranteed outcome should be promised.   manual therapy should not be marketed as a proven cure for back or neck pain."
 //     ),
 
-//     h2("Is an Osteopathic Manual Practitioner the Same as an Osteopathic Physician?"),
+//     h2("Is an   Manual Practitioner the Same as an   Physician?"),
 //     p(
-//       "No. An Osteopathic Manual Practitioner and an osteopathic physician are different professional roles. Professional titles, qualifications, and credentials should always be represented accurately."
+//       "No. An   Manual Practitioner and an   physician are different professional roles. Professional titles, qualifications, and credentials should always be represented accurately."
 //     ),
 
 //     h2("Can Manual Therapy Be Used With Other Care?"),
@@ -7216,9 +7213,9 @@ p(
 //       "It may be used as part of a broader care plan when appropriate. Depending on the symptoms and underlying condition, other healthcare services may also be recommended."
 //     ),
 
-//     h2("Osteopathic Therapy for Back and Neck Pain in East Toronto"),
+//     h2("  Therapy for Back and Neck Pain in East Toronto"),
 //     p(
-//       "Relief Plus Wellness offers osteopathic therapy in East Toronto for clients interested in hands-on manual approaches for movement, mobility, and musculoskeletal concerns."
+//       "Relief Plus Wellness offers   therapy in East Toronto for clients interested in hands-on manual approaches for movement, mobility, and musculoskeletal concerns."
 //     ),
 //     p("Relief Plus Wellness"),
 //     p("1403 Gerrard St E, Toronto"),
@@ -7226,13 +7223,13 @@ p(
 
 //     h2("Frequently Asked Questions"),
 
-//     h2("Does osteopathic manual therapy cure back pain?"),
+//     h2("Does   manual therapy cure back pain?"),
 //     p(
-//       "No. No guaranteed medical outcome should be promised, and osteopathic manual therapy should not be presented as a proven cure for back pain."
+//       "No. No guaranteed medical outcome should be promised, and   manual therapy should not be presented as a proven cure for back pain."
 //     ),
 
 //     h2(
-//       "Is an Osteopathic Manual Practitioner the same as an osteopathic physician?"
+//       "Is an   Manual Practitioner the same as an   physician?"
 //     ),
 //     p(
 //       "No. These are different professional roles. Professional titles, qualifications, and credentials should be represented accurately."
@@ -7248,9 +7245,9 @@ p(
 //       "Seek appropriate medical evaluation for major trauma, progressive weakness, new bladder or bowel problems, unexplained fever, severe neurological symptoms, chest pain, or rapidly worsening symptoms."
 //     ),
 
-//     h2("Book Osteopathic Therapy in East Toronto"),
+//     h2("Book   Therapy in East Toronto"),
 //     p(
-//       "If you are considering osteopathic manual therapy as part of a broader approach to movement and musculoskeletal care, you can book an appointment with Relief Plus Wellness."
+//       "If you are considering   manual therapy as part of a broader approach to movement and musculoskeletal care, you can book an appointment with Relief Plus Wellness."
 //     ),
 //     p("Relief Plus Wellness"),
 //     p("1403 Gerrard St E, Toronto"),
@@ -7259,12 +7256,12 @@ p(
 
 //     h2("Disclaimer"),
 //     p(
-//       "This article is provided for general educational purposes only. It does not replace medical diagnosis, assessment, or treatment. Osteopathic manual therapy should not be presented as a guaranteed cure for back or neck pain or as a replacement for appropriate medical care. Individual responses vary."
+//       "This article is provided for general educational purposes only. It does not replace medical diagnosis, assessment, or treatment.   manual therapy should not be presented as a guaranteed cure for back or neck pain or as a replacement for appropriate medical care. Individual responses vary."
 //     ),
 
 //     h2("Source"),
 //     ul([
-//       "PubMed — Is Osteopathic Manipulative Treatment Clinically Superior to Sham or Placebo for Patients With Neck or Low-Back Pain? Systematic Review and Meta-Analysis.",
+//       "PubMed — Is   Manipulative Treatment Clinically Superior to Sham or Placebo for Patients With Neck or Low-Back Pain? Systematic Review and Meta-Analysis.",
 //     ]),
 
 //     p(SERVING_AREA),

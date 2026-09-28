@@ -33,7 +33,7 @@ const SERVICE_FAQ_CATEGORY: Record<string, string> = {
   "signature-lymphatic-package": "Signature Lymphatic Package",
   "ultimate-lymphatic-package": "Ultimate Lymphatic Package",
   "advanced-lymphatic-package": "Advanced Lymphatic Package",
-  "osteopathic-therapy": "Osteopathic Therapy",
+  " -therapy": "  Therapy",
   "head-massage": "Head Massage",
   "aromatherapy-massage": "Aromatherapy Massage",
   "shiatsu-massage": "Shiatsu massage ( Japanese Acupressure )",
@@ -48,7 +48,7 @@ const SERVICE_FAQ_CATEGORY: Record<string, string> = {
 const SERVICE_TO_LOCAL_SEO_LABEL: Record<string, string> = {
   acupuncture: "Acupuncture",
   "wet-cupping-hijama": "Hijama (Wet Cupping)",
-  "osteopathic-therapy": "Osteopathic Therapy",
+  " -therapy": "  Therapy",
 };
 
 function getServiceFaqs(slug: string) {

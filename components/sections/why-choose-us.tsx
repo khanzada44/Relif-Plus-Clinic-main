@@ -11,8 +11,8 @@ const pillars = [
   },
   {
     icon: Award,
-    title: "Experienced Practitioners",
-    description: "Our acupuncture and massag practitioners bring years of hands-on clinical experience to every visit.",
+    title: "Qualified Practitioners",
+    description: "Care provided by trained practitioners with experience in acupuncture, TCM, and wellness services.",
   },
   {
     icon: CreditCard,

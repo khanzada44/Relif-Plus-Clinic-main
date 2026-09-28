@@ -100,7 +100,7 @@ export const localSeoPages: LocalSeoPage[] = [
     relatedServices: [
       { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
-      { label: "Osteopathic Therapy", href: "/services/osteopathic-therapy" },
+      { label: "  Therapy", href: "/services/ -therapy" },
       { label: "Cosmetic Acupuncture", href: "/services/cosmetic-acupuncture" },
       {
         label: "Tuina Massage & Gua Sha",
@@ -607,7 +607,7 @@ export const localSeoPages: LocalSeoPage[] = [
     relatedServices: [
       { label: "Acupuncture", href: "/services/acupuncture" },
       { label: "Cupping Therapy", href: "/services/cupping-therapy" },
-      { label: "Osteopathic Therapy", href: "/services/osteopathic-therapy" },
+      { label: "  Therapy", href: "/services/ -therapy" },
       {
         label: "Tuina Massage & Gua Sha",
         href: "/services/tuina-massage-gua-sha",
@@ -712,22 +712,22 @@ export const localSeoPages: LocalSeoPage[] = [
     bookingHeading: "Book Your Hijama Appointment",
   },
   // {
-  //   slug: "osteopathic-therapy-east-toronto",
-  //   serviceLabel: "Osteopathic Therapy",
+  //   slug: " -therapy-east-toronto",
+  //   serviceLabel: "  Therapy",
   //   area: "East Toronto",
   //   seoTitle:
-  //     "Osteopathic Therapy East Toronto | Osteopathic Therapy | Relief Plus Wellness",
+  //     "  Therapy East Toronto |   Therapy | Relief Plus Wellness",
   //   metaDescription:
-  //     "Professional Osteopathic Therapy in East Toronto at Relief Plus Wellness. Personalized therapy serving Leslieville & The Beaches. Book online today.",
-  //   h1: "Osteopathic Therapy in East Toronto",
+  //     "Professional   Therapy in East Toronto at Relief Plus Wellness. Personalized therapy serving Leslieville & The Beaches. Book online today.",
+  //   h1: "  Therapy in East Toronto",
   //   subheading:
-  //     "Relief Plus Wellness provides professional Osteopathic Therapy in East Toronto through a personalized, patient-focused approach designed to support movement, mobility, posture, and overall well-being. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
+  //     "Relief Plus Wellness provides professional   Therapy in East Toronto through a personalized, patient-focused approach designed to support movement, mobility, posture, and overall well-being. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
   //   whatIs: {
-  //     title: "What Is Osteopathic Therapy?",
-  //     body: "Osteopathic Therapy is a hands-on manual approach that focuses on the relationship between the body's structure and function. Practitioners assess movement patterns, posture, mobility, and body mechanics while using manual techniques tailored to the individual's needs. Many people choose Osteopathic Therapy as part of their overall wellness routine and movement-focused care plan. At Relief Plus Wellness, treatments are personalized according to each patient's goals and preferences.",
+  //     title: "What Is   Therapy?",
+  //     body: "  Therapy is a hands-on manual approach that focuses on the relationship between the body's structure and function. Practitioners assess movement patterns, posture, mobility, and body mechanics while using manual techniques tailored to the individual's needs. Many people choose   Therapy as part of their overall wellness routine and movement-focused care plan. At Relief Plus Wellness, treatments are personalized according to each patient's goals and preferences.",
   //   },
   //   whyChoose: [
-  //     "Experienced Osteopathic Manual Practitioner",
+  //     "Experienced   Manual Practitioner",
   //     "Personalized Treatment Plans",
   //     "Professional Clinical Environment",
   //     "Same-Day Appointments Available*",
@@ -739,12 +739,12 @@ export const localSeoPages: LocalSeoPage[] = [
   //     "TTC Accessible",
   //   ],
   //   servicesAvailable: [
-  //     { title: "Osteopathic Therapy" },
+  //     { title: "  Therapy" },
   //     { title: "Mobility Support" },
   //     { title: "Movement Optimization" },
   //     { title: "Postural Assessment" },
   //   ],
-  //   practitionerSlugs: ["faheem-kayum"],
+  //   practitionerSlugs: [" -kayum"],
   //   commonReasons: [
   //     "Mobility Support",
   //     "Movement Optimization",
@@ -757,9 +757,9 @@ export const localSeoPages: LocalSeoPage[] = [
   //   ],
   //   faqs: [
   //     {
-  //       question: "What is Osteopathic Therapy?",
+  //       question: "What is   Therapy?",
   //       answer:
-  //         "Osteopathic Therapy is a hands-on manual approach focused on movement, mobility, and body mechanics.",
+  //         "  Therapy is a hands-on manual approach focused on movement, mobility, and body mechanics.",
   //     },
   //     {
   //       question: "Do I need a referral?",
@@ -810,7 +810,7 @@ export const localSeoPages: LocalSeoPage[] = [
   //       href: "/services/brazilian-lymphatic-drainage",
   //     },
   //   ],
-  //   bookingHeading: "Book Your Osteopathic Therapy Appointment",
+  //   bookingHeading: "Book Your   Therapy Appointment",
   // },
   {
     slug: "brazilian-lymphatic-drainage-east-york",
@@ -900,8 +900,8 @@ export const localSeoPages: LocalSeoPage[] = [
         href: "/services/cupping-therapy",
       },
       {
-        label: "Osteopathic Therapy",
-        href: "/services/osteopathic-therapy",
+        label: "  Therapy",
+        href: "/services/ -therapy",
       },
     ],
 

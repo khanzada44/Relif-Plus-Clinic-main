@@ -13,7 +13,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Insurance Coverage",
-  description: "Learn how extended health insurance may cover acupuncture, Traditional Chinese Medicine, and osteopathic therapy at Relief Plus Wellness in East Toronto.",
+  description: "Learn how extended health insurance may cover acupuncture, Traditional Chinese Medicine, and   therapy at Relief Plus Wellness in East Toronto.",
   path: "/insurance-coverage",
 });
 

@@ -13,7 +13,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = pageMetadata({
   title: "Pricing",
   description:
-    "View starting prices for acupuncture, Hijama, osteopathic therapy, and wellness treatments at Relief Plus Wellness, our East Toronto clinic. Book online.",
+    "View starting prices for acupuncture, Hijama,   therapy, and wellness treatments at Relief Plus Wellness, our East Toronto clinic. Book online.",
   path: "/pricing",
 });
 

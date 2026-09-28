@@ -1,6 +1,6 @@
 # Relief Plus Wellness
 
-> Professional wellness clinic in East Toronto offering acupuncture, Wet Cupping (Hijama), osteopathic therapy, Traditional Chinese Medicine, and wellness services. Located at 1403 Gerrard St E, Toronto, ON M4L 1Z5. Open 7 days a week. Phone: +1 (416) 461-1118.
+> Professional wellness clinic in East Toronto offering acupuncture, Wet Cupping (Hijama),   therapy, Traditional Chinese Medicine, and wellness services. Located at 1403 Gerrard St E, Toronto, ON M4L 1Z5. Open 7 days a week. Phone: +1 (416) 461-1118.
 
 ## Services
 
@@ -10,7 +10,7 @@
 - [Cupping Therapy](/services/cupping-therapy)
 - [Tuina Massage & Gua Sha](/services/tuina-massage-gua-sha)
 - [Facial Cupping](/services/facial-cupping)
-- [Osteopathic Therapy](/services/osteopathic-therapy)
+- [  Therapy](/services/ -therapy)
 - [Brazilian Lymphatic Drainage](/services/brazilian-lymphatic-drainage)
 - [Thai Oil Massage](/services/thai-oil-massage)
 - [Head Massage](/services/head-massage)
@@ -27,14 +27,14 @@
 - [Acupuncture Riverdale](/acupuncture-riverdale)
 - [Hijama East Toronto](/hijama-east-toronto)
 - [Hijama Toronto](/hijama-toronto)
-- [Osteopathic Therapy East Toronto](/osteopathic-therapy-east-toronto)
+- [  Therapy East Toronto](/ -therapy-east-toronto)
 
 ## Practitioners
 
 - [Mohammed Ghaleb](/doctors/mohammed-ghaleb) — Registered Acupuncturist (R.Ac.)
 - [Canyon Lee](/doctors/canyon-lee) — Registered TCM Practitioner (R.TCMP) & Registered Acupuncturist (R.Ac.)
 - [Sangeeta Kumar](/doctors/sangeeta-kumar) — Registered Acupuncturist (R.Ac.)
-- [Faheem Kayum](/doctors/faheem-kayum) — Osteopathic Manual Practitioner
+- [  Kayum](/doctors/ -kayum) —   Manual Practitioner
 - [Kirena Mishchenko](/doctors/kirena-mishchenko) — Holistic Wellness Practitioner
 
 ## About

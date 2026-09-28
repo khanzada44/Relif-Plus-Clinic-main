@@ -9,7 +9,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Book Appointment",
-  description: `Request an appointment at ${SITE.name}, our East Toronto clinic offering acupuncture, Hijama, and osteopathic therapy. We confirm every booking.`,
+  description: `Request an appointment at ${SITE.name}, our East Toronto clinic offering acupuncture, Hijama, and   therapy. We confirm every booking.`,
   path: "/book-appointment",
 });
 

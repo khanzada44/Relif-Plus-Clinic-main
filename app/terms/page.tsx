@@ -23,7 +23,7 @@ const sections = [
   },
   {
     title: "Treatment Disclaimer",
-    body: `All treatments are performed by our registered and qualified practitioners, including Registered Acupuncturists (R.Ac.), a Registered Traditional Chinese Medicine Practitioner (R.TCMP), an Osteopathic Manual Practitioner, and Holistic Wellness Practitioners. Individual results vary, and no specific outcome is guaranteed. A consultation is required before any treatment to assess suitability.`,
+    body: `All treatments are performed by our registered and qualified practitioners, including Registered Acupuncturists (R.Ac.), a Registered Traditional Chinese Medicine Practitioner (R.TCMP), an   Manual Practitioner, and Holistic Wellness Practitioners. Individual results vary, and no specific outcome is guaranteed. A consultation is required before any treatment to assess suitability.`,
   },
   {
     title: "Payment",

@@ -2,13 +2,13 @@ import type { PricingTier } from "@/types";
 
 export const pricingTiers = [
   // {
-  //   category: "Osteopathic Therapy",
+  //   category: "  Therapy",
   //   items: [
   //     { name: "Initial Assessment Membership", price: 160, unit: "45 min" },
   //     { name: "Treatment Follow-Up Membership", price: 0, unit: "30 min" },
-  //     { name: "Osteopathy Initial Treatment", price: 125, unit: "45 min" },
-  //     { name: "Osteopathy Extended Follow-Up", price: 110, unit: "40 min" },
-  //     { name: "Osteopathy Follow-Up", price: 90, unit: "30 min" },
+  //     { name: " y Initial Treatment", price: 125, unit: "45 min" },
+  //     { name: " y Extended Follow-Up", price: 110, unit: "40 min" },
+  //     { name: " y Follow-Up", price: 90, unit: "30 min" },
   //   ],
   // },
   {

@@ -11,6 +11,6 @@ export const metadata: Metadata = pageMetadata({
   path: `/${data.slug}`,
 });
 
-export default function OsteopathicTherapyEastTorontoPage() {
+export default function  TherapyEastTorontoPage() {
   return <LocalSeoPageContent data={data} />;
 }
