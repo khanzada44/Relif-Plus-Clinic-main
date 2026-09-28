@@ -554,7 +554,7 @@ export const blogPosts: BlogPost[] = [
       h("Related Services"),
       list([
         "Acupuncture",
-        "Osteopathic Therapy",
+        "Tuina massage & Gua sha",
         "Acupuncture vs. Osteopathy: Which Wellness Service Is Right for You?",
         "Acupuncture in East Toronto: What to Expect During Your First Visit",
         "Osteopathy in East Toronto: What to Expect During Your First Visit",
