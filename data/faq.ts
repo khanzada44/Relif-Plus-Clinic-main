@@ -25,7 +25,7 @@ export const homeFaqs: FaqItem[] = [
   {
     category: "General",
     question: "Do you offer Acupuncture, and Hijama at the same clinic?",
-    answer: "Yes. Relief Plus Wellness is one of East Toronto's few wellness clinics offering Acupuncture, Osteopathy, Wet Cupping (Hijama), Cupping Therapy, Tuina Massage, Gua Sha, Thai Oil Massage, and Brazilian Lymphatic Drainage under one roof. This allows patients to access multiple wellness services in one convenient location.",
+    answer: "Yes. Relief Plus Wellness is one of East Toronto's few wellness clinics offering Acupuncture, Tuina massage, Wet Cupping (Hijama), Cupping Therapy, Tuina Massage, Gua Sha, Thai Oil Massage, and Brazilian Lymphatic Drainage under one roof. This allows patients to access multiple wellness services in one convenient location.",
   },
   {
     category: "Booking",
@@ -65,7 +65,7 @@ export const faqs: FaqItem[] = [
   {
     category: "General",
     question: "Do I need a referral to book an appointment?",
-    answer: "No referral is required to book an appointment at Relief Plus Wellness. You can schedule directly with one of our practitioners for Acupuncture, Osteopathic Therapy, Wet Cupping (Hijama), Cupping Therapy, and our other wellness services.",
+    answer: "No referral is required to book an appointment at Relief Plus Wellness. You can schedule directly with one of our practitioners for Acupuncture, Tuina massage, Wet Cupping (Hijama), Cupping Therapy, and our other wellness services.",
   },
   {
     category: "General",
