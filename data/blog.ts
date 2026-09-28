@@ -397,9 +397,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "direct-billing-acupuncture-osteopathy-east-toronto",
-    title: "Direct Billing: Acupuncture & Osteopathy in East Toronto Guide",
+    title: "Direct Billing: Acupuncture & Tuina massage & Gua sha in East Toronto Guide",
     excerpt:
-      "Learn how direct billing works for acupuncture and osteopathy services at Relief Plus Wellness in East Toronto, including insurance coverage, eligible services, and what to expect during your visit.",
+      "Learn how direct billing works for acupuncture and Tuina massage & Gua sha at Relief Plus Wellness in East Toronto, including insurance coverage, eligible services, and what to expect during your visit.",
     category: "Insurance",
     author: "Relief Plus Wellness Team",
     date: "June 8, 2026",
@@ -413,7 +413,7 @@ export const blogPosts: BlogPost[] = [
         "Understanding how direct billing works can help simplify the appointment process and provide clarity regarding eligible services and insurance reimbursement.",
       ),
       p(
-        "At Relief Plus Wellness, we offer direct billing for eligible acupuncture and osteopathy services through many major insurance providers. This guide explains how direct billing works, what patients should expect, and important information regarding insurance coverage.",
+        "At Relief Plus Wellness, we offer direct billing for eligible acupuncture and tuina massage & Guasha services through many major insurance providers. This guide explains how direct billing works, what patients should expect, and important information regarding insurance coverage.",
       ),
       h("What Is Direct Billing?"),
       p(
@@ -429,7 +429,7 @@ export const blogPosts: BlogPost[] = [
       p(
         "At Relief Plus Wellness, direct billing may be available for eligible:",
       ),
-      list(["Acupuncture services", "Osteopathic Therapy services"]),
+      list(["Acupuncture services", " Tuina massage & Guasha"]),
       p(
         "Coverage depends on your insurance provider, practitioner qualifications, policy details, and individual plan benefits. Patients are encouraged to verify coverage directly with their insurance provider before their appointment.",
       ),
@@ -502,7 +502,7 @@ export const blogPosts: BlogPost[] = [
       ),
       h("Do I Need a Referral?"),
       p(
-        "Many insurance plans do not require a referral for acupuncture or osteopathy services. However, some plans may have specific requirements regarding reimbursement. Patients should verify requirements directly with their insurance provider before booking an appointment.",
+        "Many insurance plans do not require a referral for acupuncture or Tuina massage & gua sha. However, some plans may have specific requirements regarding reimbursement. Patients should verify requirements directly with their insurance provider before booking an appointment.",
       ),
       h("What Happens If My Claim Is Declined?"),
       p(
@@ -528,10 +528,10 @@ export const blogPosts: BlogPost[] = [
       p(
         "If Facial Acupuncture is performed by a registered acupuncture practitioner and your plan includes acupuncture benefits, coverage may be available. Patients should contact their insurance provider directly to confirm eligibility and available benefits.",
       ),
-      h("Are Osteopathy Services Covered by Insurance?"),
-      p(
-        "Many extended health benefit plans offer osteopathy coverage. Eligibility depends on your provider, policy, and plan requirements. Patients should confirm coverage directly with their insurance provider.",
-      ),
+      // h("Are Osteopathy Services Covered by Insurance?"),
+      // p(
+      //   "Many extended health benefit plans offer osteopathy coverage. Eligibility depends on your provider, policy, and plan requirements. Patients should confirm coverage directly with their insurance provider.",
+      // ),
       h("Are Wellness Services Covered by Insurance?"),
       p(
         "Many wellness-focused services offered at Relief Plus Wellness are not eligible for insurance reimbursement. Patients should contact their insurance provider directly to verify coverage and eligibility.",
@@ -541,7 +541,7 @@ export const blogPosts: BlogPost[] = [
         "Relief Plus Wellness is committed to making the appointment process as convenient as possible for our patients.",
       ),
       p(
-        "Our team is happy to assist with direct billing submissions for eligible acupuncture and osteopathy services and answer questions regarding the process.",
+        "Our team is happy to assist with direct billing submissions for eligible acupuncture and Tuina massage & Gua sha and answer questions regarding the process.",
       ),
       p(
         "We encourage all patients to verify their individual coverage directly with their insurance provider before treatment.",
@@ -549,7 +549,7 @@ export const blogPosts: BlogPost[] = [
       h("Book Your Appointment"),
       p(SERVING_AREA),
       p(
-        "If you have questions about direct billing, insurance coverage, acupuncture, or osteopathy services, our team is happy to help.",
+        "If you have questions about direct billing, insurance coverage, acupuncture, or Tuina massage & Gua sha, our team is happy to help.",
       ),
       h("Related Services"),
       list([
@@ -1553,319 +1553,319 @@ export const blogPosts: BlogPost[] = [
     p(SERVING_AREA),
   ],
 },
-{
-  slug: "acupuncture-vs-osteopathy-toronto",
-  title:
-    "Acupuncture vs. Osteopathy: Which Wellness Service Is Right for You?",
-  excerpt:
-    "Learn the differences between acupuncture and osteopathy, how each approach works, what conditions they may help with, and how to choose the right wellness service for your needs.",
-  category: "Acupuncture",
-  author: "Relief Plus Wellness Team",
-  date: "July 31, 2026",
-  readTime: "9 min read",
-  image: AcupuncturevsOsteopathy,
-  content: [
-    p(
-      "If you're looking for a natural, non-surgical approach to support your health and well-being, you've likely come across acupuncture and osteopathy. Both services are widely used in wellness settings and aim to help people improve comfort, movement, and overall quality of life. However, they use very different techniques and philosophies."
-    ),
-
-    p(
-      "At Relief Plus Wellness, we offer both acupuncture and osteopathic therapy for clients in Toronto and East Toronto. One of the most common questions we hear is: 'Which treatment is better for me?' The answer depends on your health concerns, preferences, and goals."
-    ),
-
-    p(
-      "This article explains the differences between acupuncture and osteopathy, what current research says, and how to decide which service may be appropriate for you."
-    ),
-
-    h2("Understanding Acupuncture"),
-
-    p(
-      "Acupuncture is a component of Traditional Chinese Medicine (TCM) that has been practiced for thousands of years. It involves inserting very thin, sterile needles into specific points on the body."
-    ),
-
-    p(
-      "Traditional Chinese Medicine describes acupuncture as helping restore balance in the body's energy systems (Qi). Modern scientific research has explored acupuncture from a biomedical perspective, suggesting it may influence:"
-    ),
-
-    ul([
-      "The nervous system",
-      "Pain-modulating pathways",
-      "Connective tissues",
-      "Local blood circulation",
-      "The release of naturally occurring pain-relieving chemicals",
-    ]),
-
-    p(
-      "Although researchers continue to study its mechanisms, acupuncture is now used worldwide as a complementary therapy for various health conditions."
-    ),
-
-    h2("Understanding Osteopathy"),
-
-    p(
-      "Osteopathy is a manual therapy that focuses on the relationship between the body's muscles, joints, connective tissues, nerves, and overall function. An osteopathic practitioner uses hands-on techniques to assess and treat areas of restricted movement or tension."
-    ),
-
-    p("Treatment may include:"),
-
-    ul([
-      "Joint mobilization",
-      "Soft tissue techniques",
-      "Gentle stretching",
-      "Muscle energy techniques",
-      "Myofascial release",
-      "Postural assessment",
-      "Movement education",
-    ]),
-
-    p(
-      "Unlike acupuncture, osteopathy does not involve needles."
-    ),
-
-    h2("The Main Differences"),
-
-    ul([
-      "Acupuncture uses sterile, single-use needles, while osteopathy uses hands-on manual techniques.",
-      "Acupuncture is based on Traditional Chinese Medicine with modern biomedical research, whereas osteopathy is based on anatomy, biomechanics, and functional movement.",
-      "Acupuncture focuses on stimulating acupuncture points, while osteopathy focuses on improving movement and body mechanics.",
-      "Acupuncture involves minimal physical manipulation, whereas osteopathy includes hands-on work with muscles and joints.",
-      "Acupuncture sessions usually include a 20–30 minute rest period with needles, while osteopathy sessions involve continuous hands-on assessment and treatment.",
-    ]),
-
-    p(
-      "Both approaches are individualized and may be used alongside conventional healthcare when appropriate."
-    ),
-
-    h2("Conditions People Commonly Seek Treatment For"),
-
-    p("People commonly seek acupuncture for:"),
-
-    ul([
-      "Chronic neck pain",
-      "Low back pain",
-      "Knee osteoarthritis pain",
-      "Tension-type headaches",
-      "Some migraine prevention",
-      "General wellness",
-      "Stress management",
-    ]),
-
-    p("People commonly seek osteopathy for:"),
-
-    ul([
-      "Joint stiffness",
-      "Muscle tightness",
-      "Back discomfort",
-      "Neck pain",
-      "Postural concerns",
-      "Limited mobility",
-      "Sports-related muscle tension",
-    ]),
-
-    p(
-      "It is important to note that treatment does not guarantee symptom relief, and effectiveness varies between individuals."
-    ),
-
-    h2("What Does the Evidence Say?"),
-
-    h2("Acupuncture"),
-
-    p(
-      "Research has shown moderate to strong evidence supporting acupuncture for several pain-related conditions. Clinical practice guidelines recognize acupuncture as a treatment option for some types of:"
-    ),
-
-    ul([
-      "Chronic low back pain",
-      "Neck pain",
-      "Osteoarthritis",
-      "Certain chronic pain conditions",
-    ]),
-
-    p(
-      "Evidence for other conditions remains mixed or limited."
-    ),
-
-    h2("Osteopathy"),
-
-    p(
-      "Research on osteopathic manual therapy continues to grow. Some systematic reviews suggest osteopathic techniques may provide short-term improvements in pain and physical function for certain musculoskeletal conditions, particularly:"
-    ),
-
-    ul([
-      "Low back pain",
-      "Neck pain",
-      "Some joint-related disorders",
-    ]),
-
-    p(
-      "However, the quality of evidence varies, and more high-quality studies are needed in several areas."
-    ),
-
-    h2("What Happens During an Acupuncture Appointment?"),
-
-    ul([
-      "Health assessment",
-      "Discussion of symptoms",
-      "Treatment plan",
-      "Needle insertion",
-      "Rest period (usually 20–30 minutes)",
-      "Needle removal",
-      "Follow-up recommendations",
-    ]),
-
-    p(
-      "Many clients report feeling relaxed during treatment."
-    ),
-
-    h2("What Happens During an Osteopathy Appointment?"),
-
-    ul([
-      "Health history",
-      "Movement assessment",
-      "Posture evaluation",
-      "Joint mobility assessment",
-      "Hands-on treatment",
-      "Stretching or movement advice",
-      "Home care recommendations",
-    ]),
-
-    p(
-      "Treatment is generally interactive, with the practitioner working directly on different areas of the body throughout the appointment."
-    ),
-
-    h2("Which Treatment Is Better for Pain?"),
-
-    p(
-      "There is no single answer. The best treatment depends on your diagnosis, symptoms, medical history, personal preferences, and clinical assessment."
-    ),
+// {
+//   slug: "acupuncture-vs-osteopathy-toronto",
+//   title:
+//     "Acupuncture vs. Osteopathy: Which Wellness Service Is Right for You?",
+//   excerpt:
+//     "Learn the differences between acupuncture and osteopathy, how each approach works, what conditions they may help with, and how to choose the right wellness service for your needs.",
+//   category: "Acupuncture",
+//   author: "Relief Plus Wellness Team",
+//   date: "July 31, 2026",
+//   readTime: "9 min read",
+//   image: AcupuncturevsOsteopathy,
+//   content: [
+//     p(
+//       "If you're looking for a natural, non-surgical approach to support your health and well-being, you've likely come across acupuncture and osteopathy. Both services are widely used in wellness settings and aim to help people improve comfort, movement, and overall quality of life. However, they use very different techniques and philosophies."
+//     ),
+
+//     p(
+//       "At Relief Plus Wellness, we offer both acupuncture and osteopathic therapy for clients in Toronto and East Toronto. One of the most common questions we hear is: 'Which treatment is better for me?' The answer depends on your health concerns, preferences, and goals."
+//     ),
+
+//     p(
+//       "This article explains the differences between acupuncture and osteopathy, what current research says, and how to decide which service may be appropriate for you."
+//     ),
+
+//     h2("Understanding Acupuncture"),
+
+//     p(
+//       "Acupuncture is a component of Traditional Chinese Medicine (TCM) that has been practiced for thousands of years. It involves inserting very thin, sterile needles into specific points on the body."
+//     ),
+
+//     p(
+//       "Traditional Chinese Medicine describes acupuncture as helping restore balance in the body's energy systems (Qi). Modern scientific research has explored acupuncture from a biomedical perspective, suggesting it may influence:"
+//     ),
+
+//     ul([
+//       "The nervous system",
+//       "Pain-modulating pathways",
+//       "Connective tissues",
+//       "Local blood circulation",
+//       "The release of naturally occurring pain-relieving chemicals",
+//     ]),
+
+//     p(
+//       "Although researchers continue to study its mechanisms, acupuncture is now used worldwide as a complementary therapy for various health conditions."
+//     ),
+
+//     h2("Understanding Osteopathy"),
+
+//     p(
+//       "Osteopathy is a manual therapy that focuses on the relationship between the body's muscles, joints, connective tissues, nerves, and overall function. An osteopathic practitioner uses hands-on techniques to assess and treat areas of restricted movement or tension."
+//     ),
+
+//     p("Treatment may include:"),
+
+//     ul([
+//       "Joint mobilization",
+//       "Soft tissue techniques",
+//       "Gentle stretching",
+//       "Muscle energy techniques",
+//       "Myofascial release",
+//       "Postural assessment",
+//       "Movement education",
+//     ]),
+
+//     p(
+//       "Unlike acupuncture, osteopathy does not involve needles."
+//     ),
+
+//     h2("The Main Differences"),
+
+//     ul([
+//       "Acupuncture uses sterile, single-use needles, while osteopathy uses hands-on manual techniques.",
+//       "Acupuncture is based on Traditional Chinese Medicine with modern biomedical research, whereas osteopathy is based on anatomy, biomechanics, and functional movement.",
+//       "Acupuncture focuses on stimulating acupuncture points, while osteopathy focuses on improving movement and body mechanics.",
+//       "Acupuncture involves minimal physical manipulation, whereas osteopathy includes hands-on work with muscles and joints.",
+//       "Acupuncture sessions usually include a 20–30 minute rest period with needles, while osteopathy sessions involve continuous hands-on assessment and treatment.",
+//     ]),
+
+//     p(
+//       "Both approaches are individualized and may be used alongside conventional healthcare when appropriate."
+//     ),
+
+//     h2("Conditions People Commonly Seek Treatment For"),
+
+//     p("People commonly seek acupuncture for:"),
+
+//     ul([
+//       "Chronic neck pain",
+//       "Low back pain",
+//       "Knee osteoarthritis pain",
+//       "Tension-type headaches",
+//       "Some migraine prevention",
+//       "General wellness",
+//       "Stress management",
+//     ]),
+
+//     p("People commonly seek osteopathy for:"),
+
+//     ul([
+//       "Joint stiffness",
+//       "Muscle tightness",
+//       "Back discomfort",
+//       "Neck pain",
+//       "Postural concerns",
+//       "Limited mobility",
+//       "Sports-related muscle tension",
+//     ]),
+
+//     p(
+//       "It is important to note that treatment does not guarantee symptom relief, and effectiveness varies between individuals."
+//     ),
+
+//     h2("What Does the Evidence Say?"),
+
+//     h2("Acupuncture"),
+
+//     p(
+//       "Research has shown moderate to strong evidence supporting acupuncture for several pain-related conditions. Clinical practice guidelines recognize acupuncture as a treatment option for some types of:"
+//     ),
+
+//     ul([
+//       "Chronic low back pain",
+//       "Neck pain",
+//       "Osteoarthritis",
+//       "Certain chronic pain conditions",
+//     ]),
+
+//     p(
+//       "Evidence for other conditions remains mixed or limited."
+//     ),
+
+//     h2("Osteopathy"),
+
+//     p(
+//       "Research on osteopathic manual therapy continues to grow. Some systematic reviews suggest osteopathic techniques may provide short-term improvements in pain and physical function for certain musculoskeletal conditions, particularly:"
+//     ),
+
+//     ul([
+//       "Low back pain",
+//       "Neck pain",
+//       "Some joint-related disorders",
+//     ]),
+
+//     p(
+//       "However, the quality of evidence varies, and more high-quality studies are needed in several areas."
+//     ),
+
+//     h2("What Happens During an Acupuncture Appointment?"),
+
+//     ul([
+//       "Health assessment",
+//       "Discussion of symptoms",
+//       "Treatment plan",
+//       "Needle insertion",
+//       "Rest period (usually 20–30 minutes)",
+//       "Needle removal",
+//       "Follow-up recommendations",
+//     ]),
+
+//     p(
+//       "Many clients report feeling relaxed during treatment."
+//     ),
+
+//     h2("What Happens During an Osteopathy Appointment?"),
+
+//     ul([
+//       "Health history",
+//       "Movement assessment",
+//       "Posture evaluation",
+//       "Joint mobility assessment",
+//       "Hands-on treatment",
+//       "Stretching or movement advice",
+//       "Home care recommendations",
+//     ]),
+
+//     p(
+//       "Treatment is generally interactive, with the practitioner working directly on different areas of the body throughout the appointment."
+//     ),
+
+//     h2("Which Treatment Is Better for Pain?"),
+
+//     p(
+//       "There is no single answer. The best treatment depends on your diagnosis, symptoms, medical history, personal preferences, and clinical assessment."
+//     ),
 
-    p("For example:"),
+//     p("For example:"),
 
-    ul([
-      "Someone with chronic muscular tension may benefit from either treatment.",
-      "Someone uncomfortable with needles may prefer osteopathy.",
-      "Someone interested in acupuncture may appreciate its relaxing nature.",
-      "In some cases, practitioners recommend combining both therapies as part of a broader treatment plan.",
-    ]),
-
-    h2("Can Acupuncture and Osteopathy Be Combined?"),
-
-    p(
-      "Yes. Many wellness clinics, including Relief Plus Wellness, offer both services because they may complement one another."
-    ),
+//     ul([
+//       "Someone with chronic muscular tension may benefit from either treatment.",
+//       "Someone uncomfortable with needles may prefer osteopathy.",
+//       "Someone interested in acupuncture may appreciate its relaxing nature.",
+//       "In some cases, practitioners recommend combining both therapies as part of a broader treatment plan.",
+//     ]),
+
+//     h2("Can Acupuncture and Osteopathy Be Combined?"),
+
+//     p(
+//       "Yes. Many wellness clinics, including Relief Plus Wellness, offer both services because they may complement one another."
+//     ),
 
-    p(
-      "For example, an osteopathic treatment may focus on improving joint mobility and muscle function, while acupuncture may be incorporated to help address pain perception or muscle tension. The decision to combine therapies should always be individualized."
-    ),
+//     p(
+//       "For example, an osteopathic treatment may focus on improving joint mobility and muscle function, while acupuncture may be incorporated to help address pain perception or muscle tension. The decision to combine therapies should always be individualized."
+//     ),
 
-    h2("Are These Treatments Safe?"),
-
-    h2("Acupuncture Risks"),
+//     h2("Are These Treatments Safe?"),
+
+//     h2("Acupuncture Risks"),
 
-    ul([
-      "Small bruises",
-      "Mild soreness",
-      "Temporary fatigue",
-      "Minor bleeding at needle sites",
-    ]),
-
-    p(
-      "Serious complications are rare when sterile, single-use needles are used by trained practitioners."
-    ),
-
-    h2("Osteopathy Risks"),
-
-    ul([
-      "Mild muscle soreness",
-      "Fatigue",
-      "Temporary stiffness",
-    ]),
-
-    p(
-      "More forceful manipulation techniques may not be appropriate for everyone, particularly individuals with certain bone or vascular conditions. Your practitioner will assess whether treatment is suitable."
-    ),
-
-    h2("Who Should Talk to Their Healthcare Provider First?"),
-
-    ul([
-      "Cancer",
-      "Osteoporosis",
-      "Bleeding disorders",
-      "Recent surgery",
-      "Severe neurological symptoms",
-      "Unexplained weight loss",
-      "Fever",
-      "Recent fractures",
-      "Pregnancy (for certain techniques)",
-    ]),
-
-    p(
-      "Complementary therapies should not delay diagnosis or treatment of serious medical conditions."
-    ),
-
-    h2("Frequently Asked Questions"),
-
-    h2("Which treatment works faster?"),
-
-    p(
-      "Response times vary. Some people notice changes after one session, while others require several visits. There is no guarantee of immediate improvement."
-    ),
-
-    h2("Can I receive both treatments on the same day?"),
-
-    p(
-      "In many cases, yes. Whether this is appropriate depends on your health status and treatment goals. Your practitioner can advise you."
-    ),
-
-    h2("Do acupuncture needles hurt?"),
-
-    p(
-      "Most people report only mild sensations such as tingling, warmth, or a brief pinch. The needles are much thinner than injection needles."
-    ),
-
-    h2("Does osteopathy involve cracking joints?"),
-
-    p(
-      "Not always. Osteopathic treatment includes a wide range of gentle manual techniques. Joint manipulation is only one possible approach and is not used in every session."
-    ),
-
-    h2("Which treatment is better for stress?"),
-
-    p(
-      "Some people find acupuncture particularly relaxing, while others benefit from the hands-on approach of osteopathy. Individual experiences vary."
-    ),
-
-    h2("Choosing the Right Service"),
-
-    p("Ask yourself:"),
-
-    ul([
-      "Are you comfortable with needles?",
-      "Are you looking for manual therapy focused on movement?",
-      "Do you have muscle tightness, joint stiffness, or chronic pain?",
-      "Have you discussed your condition with a healthcare provider?",
-    ]),
-
-    p(
-      "If you're unsure, an initial consultation can help determine the most appropriate treatment based on your goals and health history."
-    ),
-
-    h2("Final Thoughts"),
-
-    p(
-      "Acupuncture and osteopathy are different approaches that share a common goal: supporting your overall health and well-being through non-surgical, individualized care."
-    ),
-
-    p(
-      "Acupuncture uses thin needles to stimulate specific points and has growing evidence for certain pain-related conditions. Osteopathy uses hands-on manual techniques to improve movement and address musculoskeletal function."
-    ),
-
-    p(
-      "At Relief Plus Wellness, we believe the best treatment is one that is tailored to your individual needs. During your first visit, we'll discuss your concerns, answer your questions, and help you decide which approach—or combination of approaches—is most appropriate for your wellness journey."
-    ),
-
-    p(SERVING_AREA),
-  ],
-},
+//     ul([
+//       "Small bruises",
+//       "Mild soreness",
+//       "Temporary fatigue",
+//       "Minor bleeding at needle sites",
+//     ]),
+
+//     p(
+//       "Serious complications are rare when sterile, single-use needles are used by trained practitioners."
+//     ),
+
+//     h2("Osteopathy Risks"),
+
+//     ul([
+//       "Mild muscle soreness",
+//       "Fatigue",
+//       "Temporary stiffness",
+//     ]),
+
+//     p(
+//       "More forceful manipulation techniques may not be appropriate for everyone, particularly individuals with certain bone or vascular conditions. Your practitioner will assess whether treatment is suitable."
+//     ),
+
+//     h2("Who Should Talk to Their Healthcare Provider First?"),
+
+//     ul([
+//       "Cancer",
+//       "Osteoporosis",
+//       "Bleeding disorders",
+//       "Recent surgery",
+//       "Severe neurological symptoms",
+//       "Unexplained weight loss",
+//       "Fever",
+//       "Recent fractures",
+//       "Pregnancy (for certain techniques)",
+//     ]),
+
+//     p(
+//       "Complementary therapies should not delay diagnosis or treatment of serious medical conditions."
+//     ),
+
+//     h2("Frequently Asked Questions"),
+
+//     h2("Which treatment works faster?"),
+
+//     p(
+//       "Response times vary. Some people notice changes after one session, while others require several visits. There is no guarantee of immediate improvement."
+//     ),
+
+//     h2("Can I receive both treatments on the same day?"),
+
+//     p(
+//       "In many cases, yes. Whether this is appropriate depends on your health status and treatment goals. Your practitioner can advise you."
+//     ),
+
+//     h2("Do acupuncture needles hurt?"),
+
+//     p(
+//       "Most people report only mild sensations such as tingling, warmth, or a brief pinch. The needles are much thinner than injection needles."
+//     ),
+
+//     h2("Does osteopathy involve cracking joints?"),
+
+//     p(
+//       "Not always. Osteopathic treatment includes a wide range of gentle manual techniques. Joint manipulation is only one possible approach and is not used in every session."
+//     ),
+
+//     h2("Which treatment is better for stress?"),
+
+//     p(
+//       "Some people find acupuncture particularly relaxing, while others benefit from the hands-on approach of osteopathy. Individual experiences vary."
+//     ),
+
+//     h2("Choosing the Right Service"),
+
+//     p("Ask yourself:"),
+
+//     ul([
+//       "Are you comfortable with needles?",
+//       "Are you looking for manual therapy focused on movement?",
+//       "Do you have muscle tightness, joint stiffness, or chronic pain?",
+//       "Have you discussed your condition with a healthcare provider?",
+//     ]),
+
+//     p(
+//       "If you're unsure, an initial consultation can help determine the most appropriate treatment based on your goals and health history."
+//     ),
+
+//     h2("Final Thoughts"),
+
+//     p(
+//       "Acupuncture and osteopathy are different approaches that share a common goal: supporting your overall health and well-being through non-surgical, individualized care."
+//     ),
+
+//     p(
+//       "Acupuncture uses thin needles to stimulate specific points and has growing evidence for certain pain-related conditions. Osteopathy uses hands-on manual techniques to improve movement and address musculoskeletal function."
+//     ),
+
+//     p(
+//       "At Relief Plus Wellness, we believe the best treatment is one that is tailored to your individual needs. During your first visit, we'll discuss your concerns, answer your questions, and help you decide which approach—or combination of approaches—is most appropriate for your wellness journey."
+//     ),
+
+//     p(SERVING_AREA),
+//   ],
+// },
 {
   slug: "wellness-massage-services-east-toronto",
   title:
@@ -2919,268 +2919,268 @@ p(
     p(SERVING_AREA),
   ],
 },
-{
-  slug: "osteopathy-first-visit-toronto",
-  title: "Osteopathy in Toronto & East Toronto: What to Expect During Your First Visit",
-  excerpt:
-    "Learn what happens during your first osteopathy appointment, how osteopathic treatment works, what conditions it may help with, and what current research says.",
-  category: "Osteopathic Therapy",
-  author: "Relief Plus Wellness Team",
-  date: "July 31, 2026",
-  readTime: "9 min read",
-  image: OsteopathyinEastToronto,
-  content: [
-    p(
-      "If you're considering osteopathic therapy for the first time, it's natural to have questions. You may be wondering what happens during an appointment, whether treatment is painful, or if osteopathy is appropriate for your concerns."
-    ),
+// {
+//   slug: "osteopathy-first-visit-toronto",
+//   title: "Osteopathy in Toronto & East Toronto: What to Expect During Your First Visit",
+//   excerpt:
+//     "Learn what happens during your first osteopathy appointment, how osteopathic treatment works, what conditions it may help with, and what current research says.",
+//   category: "Osteopathic Therapy",
+//   author: "Relief Plus Wellness Team",
+//   date: "July 31, 2026",
+//   readTime: "9 min read",
+//   image: OsteopathyinEastToronto,
+//   content: [
+//     p(
+//       "If you're considering osteopathic therapy for the first time, it's natural to have questions. You may be wondering what happens during an appointment, whether treatment is painful, or if osteopathy is appropriate for your concerns."
+//     ),
 
-    p(
-      "At Relief Plus Wellness, we provide personalized osteopathic care for clients across Toronto and East Toronto. Our goal is to help you move more comfortably through gentle, hands-on techniques while ensuring you understand every step of your treatment."
-    ),
+//     p(
+//       "At Relief Plus Wellness, we provide personalized osteopathic care for clients across Toronto and East Toronto. Our goal is to help you move more comfortably through gentle, hands-on techniques while ensuring you understand every step of your treatment."
+//     ),
 
-    p(
-      "This guide explains what osteopathy is, what to expect during your first visit, potential benefits, and what current research says."
-    ),
+//     p(
+//       "This guide explains what osteopathy is, what to expect during your first visit, potential benefits, and what current research says."
+//     ),
 
-    p(
-      "Note: In Ontario, different practitioners may use the title 'osteopath' differently. Always confirm your provider's education, qualifications, and scope of practice before beginning treatment."
-    ),
+//     p(
+//       "Note: In Ontario, different practitioners may use the title 'osteopath' differently. Always confirm your provider's education, qualifications, and scope of practice before beginning treatment."
+//     ),
 
-    h2("What Is Osteopathy?"),
-    p(
-      "Osteopathy is a manual therapy that focuses on how the body's muscles, joints, fascia (connective tissue), nerves, and circulation work together. The goal is to improve movement, reduce areas of tension, and support the body's natural function through hands-on assessment and treatment."
-    ),
+//     h2("What Is Osteopathy?"),
+//     p(
+//       "Osteopathy is a manual therapy that focuses on how the body's muscles, joints, fascia (connective tissue), nerves, and circulation work together. The goal is to improve movement, reduce areas of tension, and support the body's natural function through hands-on assessment and treatment."
+//     ),
 
-    p("Osteopathic techniques may include:"),
+//     p("Osteopathic techniques may include:"),
 
-    ul([
-      "Soft tissue massage",
-      "Joint mobilization",
-      "Gentle stretching",
-      "Myofascial release",
-      "Muscle energy techniques",
-      "Craniosacral approaches (used by some practitioners)",
-      "Postural assessment and movement education",
-    ]),
+//     ul([
+//       "Soft tissue massage",
+//       "Joint mobilization",
+//       "Gentle stretching",
+//       "Myofascial release",
+//       "Muscle energy techniques",
+//       "Craniosacral approaches (used by some practitioners)",
+//       "Postural assessment and movement education",
+//     ]),
 
-    p(
-      "Every treatment plan is individualized based on your health history and physical assessment."
-    ),
+//     p(
+//       "Every treatment plan is individualized based on your health history and physical assessment."
+//     ),
 
-    h2("Why Do People Seek Osteopathic Treatment?"),
+//     h2("Why Do People Seek Osteopathic Treatment?"),
 
-    ul([
-      "Back pain",
-      "Neck pain",
-      "Joint stiffness",
-      "Muscle tightness",
-      "Sports-related discomfort",
-      "Poor posture",
-      "Reduced mobility",
-      "General musculoskeletal wellness",
-    ]),
+//     ul([
+//       "Back pain",
+//       "Neck pain",
+//       "Joint stiffness",
+//       "Muscle tightness",
+//       "Sports-related discomfort",
+//       "Poor posture",
+//       "Reduced mobility",
+//       "General musculoskeletal wellness",
+//     ]),
 
-    p(
-      "Some clients also choose osteopathy as part of a broader wellness plan alongside therapies such as acupuncture or massage."
-    ),
+//     p(
+//       "Some clients also choose osteopathy as part of a broader wellness plan alongside therapies such as acupuncture or massage."
+//     ),
 
-    h2("What Happens Before Treatment?"),
-    p(
-      "Your first appointment begins with a detailed consultation. Your practitioner may ask about your current symptoms, medical history, previous injuries, surgeries, medications, daily activities, exercise habits, work posture, and wellness goals."
-    ),
+//     h2("What Happens Before Treatment?"),
+//     p(
+//       "Your first appointment begins with a detailed consultation. Your practitioner may ask about your current symptoms, medical history, previous injuries, surgeries, medications, daily activities, exercise habits, work posture, and wellness goals."
+//     ),
 
-    p(
-      "This discussion helps identify factors that may be contributing to your symptoms and determines whether osteopathic treatment is appropriate."
-    ),
+//     p(
+//       "This discussion helps identify factors that may be contributing to your symptoms and determines whether osteopathic treatment is appropriate."
+//     ),
 
-    h2("Physical Assessment"),
-    p(
-      "Next, your practitioner performs a physical assessment. This may include evaluating:"
-    ),
+//     h2("Physical Assessment"),
+//     p(
+//       "Next, your practitioner performs a physical assessment. This may include evaluating:"
+//     ),
 
-    ul([
-      "Posture",
-      "Walking pattern (gait)",
-      "Joint mobility",
-      "Muscle flexibility",
-      "Range of motion",
-      "Balance",
-      "Areas of tenderness",
-    ]),
+//     ul([
+//       "Posture",
+//       "Walking pattern (gait)",
+//       "Joint mobility",
+//       "Muscle flexibility",
+//       "Range of motion",
+//       "Balance",
+//       "Areas of tenderness",
+//     ]),
 
-    p(
-      "You may be asked to perform simple movements so your practitioner can better understand how your body functions."
-    ),
+//     p(
+//       "You may be asked to perform simple movements so your practitioner can better understand how your body functions."
+//     ),
 
-    h2("What Happens During Treatment?"),
-    p(
-      "Treatment is entirely hands-on. Depending on your needs, your practitioner may use:"
-    ),
+//     h2("What Happens During Treatment?"),
+//     p(
+//       "Treatment is entirely hands-on. Depending on your needs, your practitioner may use:"
+//     ),
 
-    ul([
-      "Gentle joint mobilization",
-      "Muscle stretching",
-      "Soft tissue techniques",
-      "Myofascial release",
-      "Gentle pressure",
-      "Movement-based techniques",
-    ]),
+//     ul([
+//       "Gentle joint mobilization",
+//       "Muscle stretching",
+//       "Soft tissue techniques",
+//       "Myofascial release",
+//       "Gentle pressure",
+//       "Movement-based techniques",
+//     ]),
 
-    p(
-      "Treatment is generally comfortable and adapted to your tolerance. Unlike acupuncture, no needles are used during osteopathic treatment."
-    ),
+//     p(
+//       "Treatment is generally comfortable and adapted to your tolerance. Unlike acupuncture, no needles are used during osteopathic treatment."
+//     ),
 
-    h2("Does Osteopathy Hurt?"),
-    p(
-      "Most osteopathic techniques should not be painful. You may experience gentle stretching sensations, mild pressure, or temporary tenderness in tight muscles. If a technique feels uncomfortable, let your practitioner know so it can be adjusted."
-    ),
+//     h2("Does Osteopathy Hurt?"),
+//     p(
+//       "Most osteopathic techniques should not be painful. You may experience gentle stretching sensations, mild pressure, or temporary tenderness in tight muscles. If a technique feels uncomfortable, let your practitioner know so it can be adjusted."
+//     ),
 
-    p(
-      "Some clients experience mild soreness for a day or two after treatment, similar to what may occur after exercise."
-    ),
+//     p(
+//       "Some clients experience mild soreness for a day or two after treatment, similar to what may occur after exercise."
+//     ),
 
-    h2("How Long Is the Appointment?"),
+//     h2("How Long Is the Appointment?"),
 
-    ul([
-      "45 to 60 minutes for the initial appointment",
-      "Health history review",
-      "Physical assessment",
-      "Hands-on treatment",
-      "Home care recommendations",
-    ]),
+//     ul([
+//       "45 to 60 minutes for the initial appointment",
+//       "Health history review",
+//       "Physical assessment",
+//       "Hands-on treatment",
+//       "Home care recommendations",
+//     ]),
 
-    p(
-      "Follow-up appointments may be shorter depending on your treatment plan."
-    ),
+//     p(
+//       "Follow-up appointments may be shorter depending on your treatment plan."
+//     ),
 
-    h2("What Does the Research Say?"),
-    p(
-      "Research on osteopathic manual therapy has expanded in recent years. Current evidence suggests osteopathic treatment may provide short-term improvements in pain and physical function for some musculoskeletal conditions, including:"
-    ),
+//     h2("What Does the Research Say?"),
+//     p(
+//       "Research on osteopathic manual therapy has expanded in recent years. Current evidence suggests osteopathic treatment may provide short-term improvements in pain and physical function for some musculoskeletal conditions, including:"
+//     ),
 
-    ul([
-      "Chronic low back pain",
-      "Neck pain",
-      "Certain joint-related conditions",
-    ]),
+//     ul([
+//       "Chronic low back pain",
+//       "Neck pain",
+//       "Certain joint-related conditions",
+//     ]),
 
-    p(
-      "However, research quality varies, more high-quality clinical trials are needed, and results differ between individuals. Osteopathy should be considered a complementary approach and not a replacement for necessary medical care."
-    ),
+//     p(
+//       "However, research quality varies, more high-quality clinical trials are needed, and results differ between individuals. Osteopathy should be considered a complementary approach and not a replacement for necessary medical care."
+//     ),
 
-    h2("What Should You Wear?"),
-    p(
-      "Wear comfortable clothing that allows easy movement. Depending on the area being assessed, your practitioner may recommend:"
-    ),
+//     h2("What Should You Wear?"),
+//     p(
+//       "Wear comfortable clothing that allows easy movement. Depending on the area being assessed, your practitioner may recommend:"
+//     ),
 
-    ul([
-      "Athletic clothing",
-      "Shorts",
-      "A tank top",
-      "Loose-fitting clothing",
-    ]),
+//     ul([
+//       "Athletic clothing",
+//       "Shorts",
+//       "A tank top",
+//       "Loose-fitting clothing",
+//     ]),
 
-    p(
-      "You will be advised in advance if any specific clothing is recommended."
-    ),
+//     p(
+//       "You will be advised in advance if any specific clothing is recommended."
+//     ),
 
-    h2("What Happens After Treatment?"),
-    p(
-      "Following your appointment, you may notice:"
-    ),
+//     h2("What Happens After Treatment?"),
+//     p(
+//       "Following your appointment, you may notice:"
+//     ),
 
-    ul([
-      "Improved mobility",
-      "Relaxed muscles",
-      "Mild temporary soreness",
-      "A feeling of increased flexibility",
-    ]),
+//     ul([
+//       "Improved mobility",
+//       "Relaxed muscles",
+//       "Mild temporary soreness",
+//       "A feeling of increased flexibility",
+//     ]),
 
-    p("Your practitioner may recommend:"),
+//     p("Your practitioner may recommend:"),
 
-    ul([
-      "Gentle stretching",
-      "Staying active",
-      "Drinking water",
-      "Performing simple home exercises",
-    ]),
+//     ul([
+//       "Gentle stretching",
+//       "Staying active",
+//       "Drinking water",
+//       "Performing simple home exercises",
+//     ]),
 
-    p(
-      "Recommendations will always be tailored to your individual needs."
-    ),
+//     p(
+//       "Recommendations will always be tailored to your individual needs."
+//     ),
 
-    h2("Who Should Avoid Osteopathic Treatment?"),
+//     h2("Who Should Avoid Osteopathic Treatment?"),
 
-    ul([
-      "Recent fractures",
-      "Severe osteoporosis",
-      "Bone infections",
-      "Certain cancers affecting the bones",
-      "Acute inflammatory arthritis",
-      "Serious neurological symptoms",
-    ]),
+//     ul([
+//       "Recent fractures",
+//       "Severe osteoporosis",
+//       "Bone infections",
+//       "Certain cancers affecting the bones",
+//       "Acute inflammatory arthritis",
+//       "Serious neurological symptoms",
+//     ]),
 
-    p(
-      "Always inform your practitioner of your complete medical history before treatment begins."
-    ),
+//     p(
+//       "Always inform your practitioner of your complete medical history before treatment begins."
+//     ),
 
-    h2("Frequently Asked Questions"),
+//     h2("Frequently Asked Questions"),
 
-    h2("Will my joints crack?"),
-    p(
-      "Not necessarily. Some osteopathic techniques involve joint manipulation that may produce a popping sound, while many others use gentle mobilization without any cracking. Your practitioner will explain the techniques planned for your treatment."
-    ),
+//     h2("Will my joints crack?"),
+//     p(
+//       "Not necessarily. Some osteopathic techniques involve joint manipulation that may produce a popping sound, while many others use gentle mobilization without any cracking. Your practitioner will explain the techniques planned for your treatment."
+//     ),
 
-    h2("Can osteopathy help with posture?"),
-    p(
-      "Osteopathy may help improve mobility and body awareness, which can support better posture when combined with appropriate exercises and ergonomic changes."
-    ),
+//     h2("Can osteopathy help with posture?"),
+//     p(
+//       "Osteopathy may help improve mobility and body awareness, which can support better posture when combined with appropriate exercises and ergonomic changes."
+//     ),
 
-    h2("Is osteopathy the same as chiropractic care?"),
-    p(
-      "No. Although both involve manual therapy, they differ in philosophy, assessment methods, and treatment approaches."
-    ),
+//     h2("Is osteopathy the same as chiropractic care?"),
+//     p(
+//       "No. Although both involve manual therapy, they differ in philosophy, assessment methods, and treatment approaches."
+//     ),
 
-    h2("How many treatments will I need?"),
-    p(
-      "The number of sessions depends on your symptoms, goals, and your practitioner's assessment. Some clients benefit from occasional visits, while others may require a series of treatments."
-    ),
+//     h2("How many treatments will I need?"),
+//     p(
+//       "The number of sessions depends on your symptoms, goals, and your practitioner's assessment. Some clients benefit from occasional visits, while others may require a series of treatments."
+//     ),
 
-    h2("Can osteopathy be combined with acupuncture or massage?"),
-    p(
-      "Yes. Many clients combine osteopathy with acupuncture or massage as part of a comprehensive wellness plan, depending on their needs."
-    ),
+//     h2("Can osteopathy be combined with acupuncture or massage?"),
+//     p(
+//       "Yes. Many clients combine osteopathy with acupuncture or massage as part of a comprehensive wellness plan, depending on their needs."
+//     ),
 
-    h2("Choosing a Qualified Osteopathic Practitioner"),
+//     h2("Choosing a Qualified Osteopathic Practitioner"),
 
-    ul([
-      "Explains your assessment clearly",
-      "Performs a thorough health history",
-      "Tailors treatment to your individual needs",
-      "Encourages questions and informed consent",
-      "Recommends referral to another healthcare provider when appropriate",
-    ]),
+//     ul([
+//       "Explains your assessment clearly",
+//       "Performs a thorough health history",
+//       "Tailors treatment to your individual needs",
+//       "Encourages questions and informed consent",
+//       "Recommends referral to another healthcare provider when appropriate",
+//     ]),
 
-    p(
-      "A qualified practitioner prioritizes both safety and clear communication."
-    ),
+//     p(
+//       "A qualified practitioner prioritizes both safety and clear communication."
+//     ),
 
-    h2("Final Thoughts"),
-    p(
-      "Osteopathy is a gentle, hands-on therapy that focuses on improving movement, reducing muscle tension, and supporting musculoskeletal function. Many people choose osteopathic treatment as part of their wellness routine, particularly for back pain, neck discomfort, and mobility concerns."
-    ),
+//     h2("Final Thoughts"),
+//     p(
+//       "Osteopathy is a gentle, hands-on therapy that focuses on improving movement, reducing muscle tension, and supporting musculoskeletal function. Many people choose osteopathic treatment as part of their wellness routine, particularly for back pain, neck discomfort, and mobility concerns."
+//     ),
 
-    p(
-      "While research suggests osteopathic manual therapy may provide short-term benefits for certain musculoskeletal conditions, results vary, and treatment should complement—not replace—appropriate medical care."
-    ),
+//     p(
+//       "While research suggests osteopathic manual therapy may provide short-term benefits for certain musculoskeletal conditions, results vary, and treatment should complement—not replace—appropriate medical care."
+//     ),
 
-    p(
-      "At Relief Plus Wellness, we take the time to understand your health history, assess your individual needs, and create a personalized treatment plan that supports your long-term wellness goals."
-    ),
+//     p(
+//       "At Relief Plus Wellness, we take the time to understand your health history, assess your individual needs, and create a personalized treatment plan that supports your long-term wellness goals."
+//     ),
 
-    p(SERVING_AREA),
-  ],
-},
+//     p(SERVING_AREA),
+//   ],
+// },
 //  
 {
   slug: "acupuncture-east-toronto-first-visit",
@@ -5892,189 +5892,189 @@ p(
     p(SERVING_AREA),
   ],
 },
-{
-  slug: "acupuncture-knee-osteoarthritis-east-toronto",
-  title:
-    "Acupuncture for Knee Osteoarthritis in East Toronto | Research & Safety",
-  excerpt:
-    "Learn what research says about acupuncture for knee osteoarthritis pain and function, what to expect, and when knee symptoms need medical care.",
-  category: "Acupuncture",
-  author: "Relief Plus Wellness Team",
-  date: "September 5, 2026",
-  readTime: "8 min read",
-  image:
-    "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto.jpeg",
+// {
+//   slug: "acupuncture-knee-osteoarthritis-east-toronto",
+//   title:
+//     "Acupuncture for Knee Osteoarthritis in East Toronto | Research & Safety",
+//   excerpt:
+//     "Learn what research says about acupuncture for knee osteoarthritis pain and function, what to expect, and when knee symptoms need medical care.",
+//   category: "Acupuncture",
+//   author: "Relief Plus Wellness Team",
+//   date: "September 5, 2026",
+//   readTime: "8 min read",
+//   image:
+//     "/images/blog-images/acupuncture-knee-osteoarthritis-east-toronto.jpeg",
 
-  content: [
-    h2("Acupuncture for Knee Osteoarthritis: What Does the Research Say?"),
+//   content: [
+//     h2("Acupuncture for Knee Osteoarthritis: What Does the Research Say?"),
 
-    p(
-      "Osteoarthritis is a common joint condition that can cause pain, stiffness, and difficulty with activities such as walking, climbing stairs, or standing for long periods."
-    ),
+//     p(
+//       "Osteoarthritis is a common joint condition that can cause pain, stiffness, and difficulty with activities such as walking, climbing stairs, or standing for long periods."
+//     ),
 
-    p(
-      "Acupuncture is one non-drug approach that has been studied for knee osteoarthritis."
-    ),
+//     p(
+//       "Acupuncture is one non-drug approach that has been studied for knee osteoarthritis."
+//     ),
 
-    h2("What Does the Evidence Say?"),
+//     h2("What Does the Evidence Say?"),
 
-    p(
-      "NCCIH reports that research suggests acupuncture may help with pain associated with knee osteoarthritis."
-    ),
+//     p(
+//       "NCCIH reports that research suggests acupuncture may help with pain associated with knee osteoarthritis."
+//     ),
 
-    p(
-      "Clinical studies generally show a larger difference when acupuncture is compared with no treatment than when it is compared with sham acupuncture."
-    ),
+//     p(
+//       "Clinical studies generally show a larger difference when acupuncture is compared with no treatment than when it is compared with sham acupuncture."
+//     ),
 
-    p(
-      "This means treatment context and nonspecific effects may also contribute to outcomes."
-    ),
+//     p(
+//       "This means treatment context and nonspecific effects may also contribute to outcomes."
+//     ),
 
-    p(
-      "Acupuncture should therefore be considered one possible component of an individualized management plan rather than a cure for osteoarthritis."
-    ),
+//     p(
+//       "Acupuncture should therefore be considered one possible component of an individualized management plan rather than a cure for osteoarthritis."
+//     ),
 
-    h2("Can Acupuncture Rebuild Cartilage?"),
+//     h2("Can Acupuncture Rebuild Cartilage?"),
 
-    p(
-      "There is not sufficient evidence to claim that acupuncture regrows cartilage or reverses osteoarthritis."
-    ),
+//     p(
+//       "There is not sufficient evidence to claim that acupuncture regrows cartilage or reverses osteoarthritis."
+//     ),
 
-    p(
-      "Appropriate goals are more conservative, such as supporting symptom management for some patients."
-    ),
+//     p(
+//       "Appropriate goals are more conservative, such as supporting symptom management for some patients."
+//     ),
 
-    h2("What Else Matters in Knee Osteoarthritis Management?"),
+//     h2("What Else Matters in Knee Osteoarthritis Management?"),
 
-    p(
-      "Management of knee osteoarthritis may involve several approaches depending on the individual's symptoms, health, and treatment goals."
-    ),
+//     p(
+//       "Management of knee osteoarthritis may involve several approaches depending on the individual's symptoms, health, and treatment goals."
+//     ),
 
-    p("These may include:"),
+//     p("These may include:"),
 
-    ul([
-      "Exercise",
-      "Weight management when appropriate",
-      "Physiotherapy",
-      "Medications",
-      "Medical assessment",
-      "Other treatments recommended by the patient's healthcare team",
-    ]),
+//     ul([
+//       "Exercise",
+//       "Weight management when appropriate",
+//       "Physiotherapy",
+//       "Medications",
+//       "Medical assessment",
+//       "Other treatments recommended by the patient's healthcare team",
+//     ]),
 
-    p(
-      "Acupuncture can be considered alongside other appropriate approaches when recommended and suitable for the individual."
-    ),
+//     p(
+//       "Acupuncture can be considered alongside other appropriate approaches when recommended and suitable for the individual."
+//     ),
 
-    h2("When Should Knee Pain Be Assessed?"),
+//     h2("When Should Knee Pain Be Assessed?"),
 
-    p(
-      "Not all knee pain is caused by osteoarthritis. Medical evaluation may be appropriate when symptoms are severe, unusual, or follow an injury."
-    ),
+//     p(
+//       "Not all knee pain is caused by osteoarthritis. Medical evaluation may be appropriate when symptoms are severe, unusual, or follow an injury."
+//     ),
 
-    p("Seek medical evaluation for:"),
+//     p("Seek medical evaluation for:"),
 
-    ul([
-      "Major injury",
-      "Inability to bear weight",
-      "Significant swelling",
-      "A red, hot joint",
-      "Fever",
-      "Locking or instability",
-      "Rapidly worsening symptoms",
-    ]),
+//     ul([
+//       "Major injury",
+//       "Inability to bear weight",
+//       "Significant swelling",
+//       "A red, hot joint",
+//       "Fever",
+//       "Locking or instability",
+//       "Rapidly worsening symptoms",
+//     ]),
 
-    p(
-      "Acupuncture should not delay appropriate medical assessment when knee symptoms require evaluation."
-    ),
+//     p(
+//       "Acupuncture should not delay appropriate medical assessment when knee symptoms require evaluation."
+//     ),
 
-    h2("What Happens During Acupuncture Treatment?"),
+//     h2("What Happens During Acupuncture Treatment?"),
 
-    p(
-      "Before treatment, a registered acupuncturist reviews your symptoms, medical history, medications, and treatment goals."
-    ),
+//     p(
+//       "Before treatment, a registered acupuncturist reviews your symptoms, medical history, medications, and treatment goals."
+//     ),
 
-    p(
-      "The practitioner then develops an individualized treatment plan and places very thin sterile needles at selected acupuncture points."
-    ),
+//     p(
+//       "The practitioner then develops an individualized treatment plan and places very thin sterile needles at selected acupuncture points."
+//     ),
 
-    p(
-      "Treatment plans vary between individuals, and the number and frequency of sessions depend on symptoms and individual response."
-    ),
+//     p(
+//       "Treatment plans vary between individuals, and the number and frequency of sessions depend on symptoms and individual response."
+//     ),
 
-    h2("Frequently Asked Questions"),
+//     h2("Frequently Asked Questions"),
 
-    h2("Does acupuncture cure arthritis?"),
+//     h2("Does acupuncture cure arthritis?"),
 
-    p(
-      "No. Acupuncture should not be presented as a cure for osteoarthritis or as a treatment that reverses joint degeneration."
-    ),
+//     p(
+//       "No. Acupuncture should not be presented as a cure for osteoarthritis or as a treatment that reverses joint degeneration."
+//     ),
 
-    h2("May acupuncture help knee pain?"),
+//     h2("May acupuncture help knee pain?"),
 
-    p(
-      "Research suggests acupuncture may help some people with osteoarthritis-related knee pain."
-    ),
+//     p(
+//       "Research suggests acupuncture may help some people with osteoarthritis-related knee pain."
+//     ),
 
-    h2("Can acupuncture rebuild cartilage?"),
+//     h2("Can acupuncture rebuild cartilage?"),
 
-    p(
-      "There is not sufficient evidence to claim that acupuncture regrows cartilage or reverses osteoarthritis."
-    ),
+//     p(
+//       "There is not sufficient evidence to claim that acupuncture regrows cartilage or reverses osteoarthritis."
+//     ),
 
-    h2("Can I continue exercise?"),
+//     h2("Can I continue exercise?"),
 
-    p(
-      "Exercise can be an important part of managing knee osteoarthritis. Follow advice appropriate for your condition and discuss activity with your healthcare providers."
-    ),
+//     p(
+//       "Exercise can be an important part of managing knee osteoarthritis. Follow advice appropriate for your condition and discuss activity with your healthcare providers."
+//     ),
 
-    h2("How many acupuncture sessions will I need?"),
+//     h2("How many acupuncture sessions will I need?"),
 
-    p(
-      "There is no universal number of sessions. Frequency depends on symptoms, treatment goals, individual circumstances, and response to treatment."
-    ),
+//     p(
+//       "There is no universal number of sessions. Frequency depends on symptoms, treatment goals, individual circumstances, and response to treatment."
+//     ),
 
-    h2("Acupuncture for Knee Osteoarthritis in East Toronto"),
+//     h2("Acupuncture for Knee Osteoarthritis in East Toronto"),
 
-    p(
-      "Relief Plus Wellness offers acupuncture services in East Toronto for clients considering acupuncture as part of an individualized approach to symptom management."
-    ),
+//     p(
+//       "Relief Plus Wellness offers acupuncture services in East Toronto for clients considering acupuncture as part of an individualized approach to symptom management."
+//     ),
 
-    p("Relief Plus Wellness"),
+//     p("Relief Plus Wellness"),
 
-    p("1403 Gerrard St E, Toronto"),
+//     p("1403 Gerrard St E, Toronto"),
 
-    p("Open Daily: 10:00 AM – 7:00 PM"),
+//     p("Open Daily: 10:00 AM – 7:00 PM"),
 
-    h2("Book Acupuncture"),
+//     h2("Book Acupuncture"),
 
-    p(
-      "If you are considering acupuncture for knee osteoarthritis symptoms, you can book an appointment with Relief Plus Wellness."
-    ),
+//     p(
+//       "If you are considering acupuncture for knee osteoarthritis symptoms, you can book an appointment with Relief Plus Wellness."
+//     ),
 
-    p("Relief Plus Wellness"),
+//     p("Relief Plus Wellness"),
 
-    p("1403 Gerrard St E, Toronto"),
+//     p("1403 Gerrard St E, Toronto"),
 
-    p("Phone: (416) 461-1118"),
+//     p("Phone: (416) 461-1118"),
 
-    p("Open Daily: 10:00 AM – 7:00 PM"),
+//     p("Open Daily: 10:00 AM – 7:00 PM"),
 
-    h2("Disclaimer"),
+//     h2("Disclaimer"),
 
-    p(
-      "This article is provided for general educational purposes only. Individual responses to acupuncture vary. Acupuncture is not presented as a cure for osteoarthritis or as a treatment that rebuilds cartilage. Knee pain that is severe, rapidly worsening, associated with major injury, significant swelling, fever, inability to bear weight, locking, or instability should receive appropriate medical assessment."
-    ),
+//     p(
+//       "This article is provided for general educational purposes only. Individual responses to acupuncture vary. Acupuncture is not presented as a cure for osteoarthritis or as a treatment that rebuilds cartilage. Knee pain that is severe, rapidly worsening, associated with major injury, significant swelling, fever, inability to bear weight, locking, or instability should receive appropriate medical assessment."
+//     ),
 
-    h2("Sources"),
+//     h2("Sources"),
 
-    ul([
-      "NCCIH — Acupuncture: Effectiveness and Safety.",
-      "NCCIH — Osteoarthritis: In Depth.",
-    ]),
+//     ul([
+//       "NCCIH — Acupuncture: Effectiveness and Safety.",
+//       "NCCIH — Osteoarthritis: In Depth.",
+//     ]),
 
-    p(SERVING_AREA),
-  ],
-},
+//     p(SERVING_AREA),
+//   ],
+// },
 {
   slug: "acupuncture-neck-pain-east-toronto",
   title:
@@ -7128,150 +7128,150 @@ p(
     p(SERVING_AREA),
   ],
 },
-{
-  slug: "osteopathic-manual-therapy-back-neck-pain-east-toronto",
-  title:
-    "Osteopathic Manual Therapy for Back and Neck Pain in East Toronto | What Research Says",
-  excerpt:
-    "Learn what osteopathic manual therapy involves, what research says about back and neck pain, what to expect, and when symptoms need medical assessment.",
-  category: "Osteopathic Therapy",
-  author: "Relief Plus Wellness Team",
-  date: "September 5, 2026",
-  readTime: "8 min read",
-  image:
-    "/images/blog-images/osteopathic-manual-therapy-back-neck-pain-east-toronto.jpeg",
+// {
+//   slug: "osteopathic-manual-therapy-back-neck-pain-east-toronto",
+//   title:
+//     "Osteopathic Manual Therapy for Back and Neck Pain in East Toronto | What Research Says",
+//   excerpt:
+//     "Learn what osteopathic manual therapy involves, what research says about back and neck pain, what to expect, and when symptoms need medical assessment.",
+//   category: "Osteopathic Therapy",
+//   author: "Relief Plus Wellness Team",
+//   date: "September 5, 2026",
+//   readTime: "8 min read",
+//   image:
+//     "/images/blog-images/osteopathic-manual-therapy-back-neck-pain-east-toronto.jpeg",
 
-  content: [
-    h2(
-      "Osteopathic Manual Therapy for Back and Neck Pain: What Does the Research Say?"
-    ),
-    p(
-      "Osteopathic manual therapy uses hands-on assessment and manual techniques aimed at movement, mobility, and musculoskeletal function."
-    ),
-    p(
-      "At Relief Plus Wellness, the service should be described accurately as treatment provided by an Osteopathic Manual Practitioner rather than implying that the practitioner is a physician."
-    ),
+//   content: [
+//     h2(
+//       "Osteopathic Manual Therapy for Back and Neck Pain: What Does the Research Say?"
+//     ),
+//     p(
+//       "Osteopathic manual therapy uses hands-on assessment and manual techniques aimed at movement, mobility, and musculoskeletal function."
+//     ),
+//     p(
+//       "At Relief Plus Wellness, the service should be described accurately as treatment provided by an Osteopathic Manual Practitioner rather than implying that the practitioner is a physician."
+//     ),
 
-    h2("What May a Session Include?"),
-    p(
-      "Depending on assessment and training, manual techniques may involve:"
-    ),
-    ul([
-      "Gentle soft-tissue work",
-      "Joint mobilization",
-      "Stretching",
-      "Movement-based techniques",
-      "Other non-invasive manual approaches",
-    ]),
+//     h2("What May a Session Include?"),
+//     p(
+//       "Depending on assessment and training, manual techniques may involve:"
+//     ),
+//     ul([
+//       "Gentle soft-tissue work",
+//       "Joint mobilization",
+//       "Stretching",
+//       "Movement-based techniques",
+//       "Other non-invasive manual approaches",
+//     ]),
 
-    h2("What Does Research Say?"),
-    p(
-      "Research into osteopathic manipulative approaches for back and neck pain has produced mixed findings."
-    ),
-    p(
-      "Some earlier research reported potential short-term benefit, while a 2024 systematic review comparing osteopathic manipulative treatment with sham or placebo found no statistically significant superiority for pain or disability."
-    ),
-    p(
-      "This means marketing should avoid claims that osteopathic manual therapy is proven to correct the spine, cure back pain, or provide superior outcomes."
-    ),
+//     h2("What Does Research Say?"),
+//     p(
+//       "Research into osteopathic manipulative approaches for back and neck pain has produced mixed findings."
+//     ),
+//     p(
+//       "Some earlier research reported potential short-term benefit, while a 2024 systematic review comparing osteopathic manipulative treatment with sham or placebo found no statistically significant superiority for pain or disability."
+//     ),
+//     p(
+//       "This means marketing should avoid claims that osteopathic manual therapy is proven to correct the spine, cure back pain, or provide superior outcomes."
+//     ),
 
-    h2("What Should Patients Expect?"),
-    p("A practitioner may review:"),
-    ul([
-      "Symptom history",
-      "Movement",
-      "Previous injuries",
-      "Relevant medical history",
-      "Treatment goals",
-    ]),
-    p(
-      "Treatment should be individualized based on the assessment, symptoms, health history, and treatment goals."
-    ),
+//     h2("What Should Patients Expect?"),
+//     p("A practitioner may review:"),
+//     ul([
+//       "Symptom history",
+//       "Movement",
+//       "Previous injuries",
+//       "Relevant medical history",
+//       "Treatment goals",
+//     ]),
+//     p(
+//       "Treatment should be individualized based on the assessment, symptoms, health history, and treatment goals."
+//     ),
 
-    h2("When to Seek Medical Care"),
-    p("Seek appropriate medical evaluation for:"),
-    ul([
-      "Major trauma",
-      "Progressive weakness",
-      "New bladder or bowel problems",
-      "Unexplained fever",
-      "Severe neurological symptoms",
-      "Chest pain",
-      "Rapidly worsening symptoms",
-    ]),
-    p(
-      "Manual therapy should not delay appropriate medical assessment when concerning symptoms are present."
-    ),
+//     h2("When to Seek Medical Care"),
+//     p("Seek appropriate medical evaluation for:"),
+//     ul([
+//       "Major trauma",
+//       "Progressive weakness",
+//       "New bladder or bowel problems",
+//       "Unexplained fever",
+//       "Severe neurological symptoms",
+//       "Chest pain",
+//       "Rapidly worsening symptoms",
+//     ]),
+//     p(
+//       "Manual therapy should not delay appropriate medical assessment when concerning symptoms are present."
+//     ),
 
-    h2("Does Osteopathic Manual Therapy Cure Back Pain?"),
-    p(
-      "No guaranteed outcome should be promised. Osteopathic manual therapy should not be marketed as a proven cure for back or neck pain."
-    ),
+//     h2("Does Osteopathic Manual Therapy Cure Back Pain?"),
+//     p(
+//       "No guaranteed outcome should be promised. Osteopathic manual therapy should not be marketed as a proven cure for back or neck pain."
+//     ),
 
-    h2("Is an Osteopathic Manual Practitioner the Same as an Osteopathic Physician?"),
-    p(
-      "No. An Osteopathic Manual Practitioner and an osteopathic physician are different professional roles. Professional titles, qualifications, and credentials should always be represented accurately."
-    ),
+//     h2("Is an Osteopathic Manual Practitioner the Same as an Osteopathic Physician?"),
+//     p(
+//       "No. An Osteopathic Manual Practitioner and an osteopathic physician are different professional roles. Professional titles, qualifications, and credentials should always be represented accurately."
+//     ),
 
-    h2("Can Manual Therapy Be Used With Other Care?"),
-    p(
-      "It may be used as part of a broader care plan when appropriate. Depending on the symptoms and underlying condition, other healthcare services may also be recommended."
-    ),
+//     h2("Can Manual Therapy Be Used With Other Care?"),
+//     p(
+//       "It may be used as part of a broader care plan when appropriate. Depending on the symptoms and underlying condition, other healthcare services may also be recommended."
+//     ),
 
-    h2("Osteopathic Therapy for Back and Neck Pain in East Toronto"),
-    p(
-      "Relief Plus Wellness offers osteopathic therapy in East Toronto for clients interested in hands-on manual approaches for movement, mobility, and musculoskeletal concerns."
-    ),
-    p("Relief Plus Wellness"),
-    p("1403 Gerrard St E, Toronto"),
-    p("Phone: (416) 461-1118"),
+//     h2("Osteopathic Therapy for Back and Neck Pain in East Toronto"),
+//     p(
+//       "Relief Plus Wellness offers osteopathic therapy in East Toronto for clients interested in hands-on manual approaches for movement, mobility, and musculoskeletal concerns."
+//     ),
+//     p("Relief Plus Wellness"),
+//     p("1403 Gerrard St E, Toronto"),
+//     p("Phone: (416) 461-1118"),
 
-    h2("Frequently Asked Questions"),
+//     h2("Frequently Asked Questions"),
 
-    h2("Does osteopathic manual therapy cure back pain?"),
-    p(
-      "No. No guaranteed medical outcome should be promised, and osteopathic manual therapy should not be presented as a proven cure for back pain."
-    ),
+//     h2("Does osteopathic manual therapy cure back pain?"),
+//     p(
+//       "No. No guaranteed medical outcome should be promised, and osteopathic manual therapy should not be presented as a proven cure for back pain."
+//     ),
 
-    h2(
-      "Is an Osteopathic Manual Practitioner the same as an osteopathic physician?"
-    ),
-    p(
-      "No. These are different professional roles. Professional titles, qualifications, and credentials should be represented accurately."
-    ),
+//     h2(
+//       "Is an Osteopathic Manual Practitioner the same as an osteopathic physician?"
+//     ),
+//     p(
+//       "No. These are different professional roles. Professional titles, qualifications, and credentials should be represented accurately."
+//     ),
 
-    h2("Can manual therapy be used with other care?"),
-    p(
-      "Yes, it may be used as part of a broader care plan when appropriate. Other healthcare may also be necessary depending on the individual's symptoms and condition."
-    ),
+//     h2("Can manual therapy be used with other care?"),
+//     p(
+//       "Yes, it may be used as part of a broader care plan when appropriate. Other healthcare may also be necessary depending on the individual's symptoms and condition."
+//     ),
 
-    h2("When should I seek medical care for back or neck pain?"),
-    p(
-      "Seek appropriate medical evaluation for major trauma, progressive weakness, new bladder or bowel problems, unexplained fever, severe neurological symptoms, chest pain, or rapidly worsening symptoms."
-    ),
+//     h2("When should I seek medical care for back or neck pain?"),
+//     p(
+//       "Seek appropriate medical evaluation for major trauma, progressive weakness, new bladder or bowel problems, unexplained fever, severe neurological symptoms, chest pain, or rapidly worsening symptoms."
+//     ),
 
-    h2("Book Osteopathic Therapy in East Toronto"),
-    p(
-      "If you are considering osteopathic manual therapy as part of a broader approach to movement and musculoskeletal care, you can book an appointment with Relief Plus Wellness."
-    ),
-    p("Relief Plus Wellness"),
-    p("1403 Gerrard St E, Toronto"),
-    p("Phone: (416) 461-1118"),
-    p("Open Daily: 10:00 AM – 7:00 PM"),
+//     h2("Book Osteopathic Therapy in East Toronto"),
+//     p(
+//       "If you are considering osteopathic manual therapy as part of a broader approach to movement and musculoskeletal care, you can book an appointment with Relief Plus Wellness."
+//     ),
+//     p("Relief Plus Wellness"),
+//     p("1403 Gerrard St E, Toronto"),
+//     p("Phone: (416) 461-1118"),
+//     p("Open Daily: 10:00 AM – 7:00 PM"),
 
-    h2("Disclaimer"),
-    p(
-      "This article is provided for general educational purposes only. It does not replace medical diagnosis, assessment, or treatment. Osteopathic manual therapy should not be presented as a guaranteed cure for back or neck pain or as a replacement for appropriate medical care. Individual responses vary."
-    ),
+//     h2("Disclaimer"),
+//     p(
+//       "This article is provided for general educational purposes only. It does not replace medical diagnosis, assessment, or treatment. Osteopathic manual therapy should not be presented as a guaranteed cure for back or neck pain or as a replacement for appropriate medical care. Individual responses vary."
+//     ),
 
-    h2("Source"),
-    ul([
-      "PubMed — Is Osteopathic Manipulative Treatment Clinically Superior to Sham or Placebo for Patients With Neck or Low-Back Pain? Systematic Review and Meta-Analysis.",
-    ]),
+//     h2("Source"),
+//     ul([
+//       "PubMed — Is Osteopathic Manipulative Treatment Clinically Superior to Sham or Placebo for Patients With Neck or Low-Back Pain? Systematic Review and Meta-Analysis.",
+//     ]),
 
-    p(SERVING_AREA),
-  ],
-},
+//     p(SERVING_AREA),
+//   ],
+// },
 {
   slug: "dry-cupping-vs-hijama-east-toronto",
   title: "Dry Cupping vs Hijama | What’s the Difference? | East Toronto",
@@ -7451,7 +7451,6 @@ export const blogCategories = [
   "Insurance",
   "Wellness Treatments",
   "Cupping Therapy",
-  "Osteopathic Therapy",
 ] as const;
 
 export function getPostBySlug(slug: string) {

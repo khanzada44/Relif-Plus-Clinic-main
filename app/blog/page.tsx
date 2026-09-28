@@ -25,7 +25,7 @@ export default function BlogPage() {
       <PageHero
         eyebrow="Health & Wellness"
         title="Health & Wellness Blog"
-        description="Educational information about acupuncture, Traditional Chinese Medicine, Wet Cupping (Hijama), Brazilian Lymphatic Drainage, osteopathic therapy, wellness treatments, and self-care practices from Relief Plus Wellness."
+        description="Educational information about acupuncture, Traditional Chinese Medicine, Wet Cupping (Hijama), Brazilian Lymphatic Drainage, Tuina massage & Gua sha, wellness treatments, and self-care practices from Relief Plus Wellness."
       />
       <section className="py-20 md:py-28">
         <Container>

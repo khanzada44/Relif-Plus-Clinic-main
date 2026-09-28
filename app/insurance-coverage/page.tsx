@@ -29,7 +29,7 @@ export default function InsuranceCoveragePage() {
       <PageHero
         eyebrow="Insurance"
         title="Insurance Coverage for Wellness Services"
-        description="Many extended health insurance plans provide coverage for acupuncture, Traditional Chinese Medicine, and osteopathic therapy services. At Relief Plus Wellness, we offer direct billing for eligible services and participating insurance providers whenever available."
+        description="Many extended health insurance plans provide coverage for acupuncture, Traditional Chinese Medicine. At Relief Plus Wellness, we offer direct billing for eligible services and participating insurance providers whenever available."
       />
 
       <section className="py-20 md:py-28">
@@ -37,7 +37,7 @@ export default function InsuranceCoveragePage() {
           <SectionHeading eyebrow="Good to Know" title="Does Insurance Cover Wellness Services?" />
           <Reveal delay={0.1} className="mt-6 space-y-4 text-stone">
             <p className="leading-relaxed">
-              Many extended health insurance plans in Ontario include coverage for acupuncture (performed by a Registered Acupuncturist), Traditional Chinese Medicine services, and osteopathic therapy (performed by a qualified Osteopathic Manual Practitioner).
+              Many extended health insurance plans in Ontario include coverage for acupuncture (performed by a Registered Acupuncturist), Traditional Chinese Medicine services.
             </p>
             <p className="leading-relaxed">
               Coverage varies significantly by provider, policy, and plan. Patients are encouraged to contact their insurance provider directly to verify their individual benefits before booking.
