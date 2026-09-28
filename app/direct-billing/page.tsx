@@ -42,7 +42,7 @@ const steps = [
   },
 ];
 
-const eligibleServices = ["Acupuncture", "Traditional Chinese Medicine Services", "Osteopathic Therapy"];
+const eligibleServices = ["Acupuncture", "Traditional Chinese Medicine Services"];
 
 export default function DirectBillingPage() {
   return (

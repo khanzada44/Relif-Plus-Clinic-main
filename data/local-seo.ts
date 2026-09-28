@@ -711,107 +711,107 @@ export const localSeoPages: LocalSeoPage[] = [
     ],
     bookingHeading: "Book Your Hijama Appointment",
   },
-  {
-    slug: "osteopathic-therapy-east-toronto",
-    serviceLabel: "Osteopathic Therapy",
-    area: "East Toronto",
-    seoTitle:
-      "Osteopathic Therapy East Toronto | Osteopathic Therapy | Relief Plus Wellness",
-    metaDescription:
-      "Professional Osteopathic Therapy in East Toronto at Relief Plus Wellness. Personalized therapy serving Leslieville & The Beaches. Book online today.",
-    h1: "Osteopathic Therapy in East Toronto",
-    subheading:
-      "Relief Plus Wellness provides professional Osteopathic Therapy in East Toronto through a personalized, patient-focused approach designed to support movement, mobility, posture, and overall well-being. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
-    whatIs: {
-      title: "What Is Osteopathic Therapy?",
-      body: "Osteopathic Therapy is a hands-on manual approach that focuses on the relationship between the body's structure and function. Practitioners assess movement patterns, posture, mobility, and body mechanics while using manual techniques tailored to the individual's needs. Many people choose Osteopathic Therapy as part of their overall wellness routine and movement-focused care plan. At Relief Plus Wellness, treatments are personalized according to each patient's goals and preferences.",
-    },
-    whyChoose: [
-      "Experienced Osteopathic Manual Practitioner",
-      "Personalized Treatment Plans",
-      "Professional Clinical Environment",
-      "Same-Day Appointments Available*",
-      "Walk-In Appointments Welcome*",
-      "Online Booking Available",
-      "Open 7 Days A Week",
-      "Convenient East Toronto Location",
-      "Direct Billing Available For Eligible Services",
-      "TTC Accessible",
-    ],
-    servicesAvailable: [
-      { title: "Osteopathic Therapy" },
-      { title: "Mobility Support" },
-      { title: "Movement Optimization" },
-      { title: "Postural Assessment" },
-    ],
-    practitionerSlugs: ["faheem-kayum"],
-    commonReasons: [
-      "Mobility Support",
-      "Movement Optimization",
-      "Postural Awareness",
-      "Recovery Support",
-      "Wellness Maintenance",
-      "Stress Management",
-      "Self-Care",
-      "General Well-Being",
-    ],
-    faqs: [
-      {
-        question: "What is Osteopathic Therapy?",
-        answer:
-          "Osteopathic Therapy is a hands-on manual approach focused on movement, mobility, and body mechanics.",
-      },
-      {
-        question: "Do I need a referral?",
-        answer:
-          "Most patients do not require a referral to book an appointment.",
-      },
-      {
-        question: "Can I book online?",
-        answer: "Yes. Online booking is available at any time.",
-      },
-      {
-        question: "How long does an appointment take?",
-        answer:
-          "Appointment length varies depending on the selected service. Your practitioner can confirm the expected duration during booking.",
-      },
-      {
-        question: "Is direct billing available?",
-        answer:
-          "Direct billing may be available for eligible services and participating insurance providers.",
-      },
-      {
-        question: "Are same-day appointments available?",
-        answer:
-          "Same-day appointments may be available depending on practitioner availability.",
-      },
-    ],
-    serving: [
-      "East York",
-      "Leslieville",
-      "Riverdale",
-      "The Beaches",
-      "Danforth",
-      "Greenwood-Coxwell",
-      "Upper Beaches",
-      "Scarborough",
-      "Toronto East End",
-    ],
-    relatedServices: [
-      { label: "Acupuncture", href: "/services/acupuncture" },
-      { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
-      { label: "Cupping Therapy", href: "/services/cupping-therapy" },
-      {
-        label: "Tuina Massage & Gua Sha",
-        href: "/services/tuina-massage-gua-sha",
-      },
-      {
-        label: "Brazilian Lymphatic Drainage",
-        href: "/services/brazilian-lymphatic-drainage",
-      },
-    ],
-    bookingHeading: "Book Your Osteopathic Therapy Appointment",
-  },
+  // {
+  //   slug: "osteopathic-therapy-east-toronto",
+  //   serviceLabel: "Osteopathic Therapy",
+  //   area: "East Toronto",
+  //   seoTitle:
+  //     "Osteopathic Therapy East Toronto | Osteopathic Therapy | Relief Plus Wellness",
+  //   metaDescription:
+  //     "Professional Osteopathic Therapy in East Toronto at Relief Plus Wellness. Personalized therapy serving Leslieville & The Beaches. Book online today.",
+  //   h1: "Osteopathic Therapy in East Toronto",
+  //   subheading:
+  //     "Relief Plus Wellness provides professional Osteopathic Therapy in East Toronto through a personalized, patient-focused approach designed to support movement, mobility, posture, and overall well-being. Conveniently located at 1403 Gerrard St E, Toronto, we proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding communities.",
+  //   whatIs: {
+  //     title: "What Is Osteopathic Therapy?",
+  //     body: "Osteopathic Therapy is a hands-on manual approach that focuses on the relationship between the body's structure and function. Practitioners assess movement patterns, posture, mobility, and body mechanics while using manual techniques tailored to the individual's needs. Many people choose Osteopathic Therapy as part of their overall wellness routine and movement-focused care plan. At Relief Plus Wellness, treatments are personalized according to each patient's goals and preferences.",
+  //   },
+  //   whyChoose: [
+  //     "Experienced Osteopathic Manual Practitioner",
+  //     "Personalized Treatment Plans",
+  //     "Professional Clinical Environment",
+  //     "Same-Day Appointments Available*",
+  //     "Walk-In Appointments Welcome*",
+  //     "Online Booking Available",
+  //     "Open 7 Days A Week",
+  //     "Convenient East Toronto Location",
+  //     "Direct Billing Available For Eligible Services",
+  //     "TTC Accessible",
+  //   ],
+  //   servicesAvailable: [
+  //     { title: "Osteopathic Therapy" },
+  //     { title: "Mobility Support" },
+  //     { title: "Movement Optimization" },
+  //     { title: "Postural Assessment" },
+  //   ],
+  //   practitionerSlugs: ["faheem-kayum"],
+  //   commonReasons: [
+  //     "Mobility Support",
+  //     "Movement Optimization",
+  //     "Postural Awareness",
+  //     "Recovery Support",
+  //     "Wellness Maintenance",
+  //     "Stress Management",
+  //     "Self-Care",
+  //     "General Well-Being",
+  //   ],
+  //   faqs: [
+  //     {
+  //       question: "What is Osteopathic Therapy?",
+  //       answer:
+  //         "Osteopathic Therapy is a hands-on manual approach focused on movement, mobility, and body mechanics.",
+  //     },
+  //     {
+  //       question: "Do I need a referral?",
+  //       answer:
+  //         "Most patients do not require a referral to book an appointment.",
+  //     },
+  //     {
+  //       question: "Can I book online?",
+  //       answer: "Yes. Online booking is available at any time.",
+  //     },
+  //     {
+  //       question: "How long does an appointment take?",
+  //       answer:
+  //         "Appointment length varies depending on the selected service. Your practitioner can confirm the expected duration during booking.",
+  //     },
+  //     {
+  //       question: "Is direct billing available?",
+  //       answer:
+  //         "Direct billing may be available for eligible services and participating insurance providers.",
+  //     },
+  //     {
+  //       question: "Are same-day appointments available?",
+  //       answer:
+  //         "Same-day appointments may be available depending on practitioner availability.",
+  //     },
+  //   ],
+  //   serving: [
+  //     "East York",
+  //     "Leslieville",
+  //     "Riverdale",
+  //     "The Beaches",
+  //     "Danforth",
+  //     "Greenwood-Coxwell",
+  //     "Upper Beaches",
+  //     "Scarborough",
+  //     "Toronto East End",
+  //   ],
+  //   relatedServices: [
+  //     { label: "Acupuncture", href: "/services/acupuncture" },
+  //     { label: "Wet Cupping (Hijama)", href: "/services/wet-cupping-hijama" },
+  //     { label: "Cupping Therapy", href: "/services/cupping-therapy" },
+  //     {
+  //       label: "Tuina Massage & Gua Sha",
+  //       href: "/services/tuina-massage-gua-sha",
+  //     },
+  //     {
+  //       label: "Brazilian Lymphatic Drainage",
+  //       href: "/services/brazilian-lymphatic-drainage",
+  //     },
+  //   ],
+  //   bookingHeading: "Book Your Osteopathic Therapy Appointment",
+  // },
   {
     slug: "brazilian-lymphatic-drainage-east-york",
     serviceLabel: "Brazilian Lymphatic Drainage",

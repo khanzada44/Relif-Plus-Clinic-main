@@ -130,10 +130,10 @@ export function Hero() {
           </m.div>
 
           <h1 className="mt-6 font-display text-4xl italic text-ivory">
-            Acupuncture, Brazilian Lymphatic Drainage & Osteopathic Therapy in East Toronto.
+            Acupuncture, Brazilian Lymphatic Drainage in East Toronto.
           </h1>
           <p className="mt-6 max-w-lg text-xl font-bold leading-relaxed text-white">
-            Relief Plus Wellness is a professional wellness clinic located at 1403 Gerrard St E, Toronto, offering Acupuncture, Osteopathic Therapy, Wet Cupping (Hijama), Cupping Therapy, Cosmetic Acupuncture, Tuina Massage & Gua Sha, Thai Oil Massage, Brazilian Lymphatic Drainage, and Head Massage.
+            Relief Plus Wellness is a professional wellness clinic located at 1403 Gerrard St E, Toronto, offering Acupuncture, Wet Cupping (Hijama), Cupping Therapy, Cosmetic Acupuncture, Tuina Massage & Gua Sha, Thai Oil Massage, Brazilian Lymphatic Drainage, and Head Massage.
             We proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, Little India, Scarborough, Downtown Toronto, and surrounding East Toronto communities.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">

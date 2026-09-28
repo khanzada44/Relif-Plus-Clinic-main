@@ -18,7 +18,7 @@ export function WelcomeIntro() {
             At Relief Plus Wellness, we believe wellness care should be personalized, professional, and focused on each individual&apos;s unique needs.
           </p>
           <p className="text-lg leading-relaxed text-stone md:text-xl">
-            Our clinic offers a variety of wellness services, including Acupuncture, Osteopathic Therapy, Cupping Therapy, Tuina Massage &amp; Gua Sha, Brazilian Lymphatic Drainage, and other wellness treatments designed to support overall well-being, mobility, recovery, relaxation, and balance.
+            Our clinic offers a variety of wellness services, including Acupuncture, Cupping Therapy, Tuina Massage &amp; Gua Sha, Brazilian Lymphatic Drainage, and other wellness treatments designed to support overall well-being, mobility, recovery, relaxation, and balance.
           </p>
           <p className="text-lg leading-relaxed text-stone md:text-xl">
             Located in East Toronto, we provide care in a welcoming and professional environment where patients feel respected, supported, and heard. Our team takes the time to understand your concerns and wellness goals while providing individualized care tailored to your needs.

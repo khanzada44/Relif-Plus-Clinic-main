@@ -101,7 +101,7 @@ export default function NewPatientInformationPage() {
       <section className="py-20 md:py-28">
         <Container className="max-w-3xl space-y-4 text-stone">
           <p className="leading-relaxed">
-            Whether you are visiting for Acupuncture, Wet Cupping (Hijama), Osteopathic Therapy, Traditional Chinese Medicine services, or wellness treatments, our team is here to provide a welcoming and supportive experience.
+            Whether you are visiting for Acupuncture, Wet Cupping (Hijama), Traditional Chinese Medicine services, or wellness treatments, our team is here to provide a welcoming and supportive experience.
           </p>
           <p className="leading-relaxed">
             Conveniently located at {SITE.address.line1}, {SITE.address.line2}, we proudly serve Leslieville, The Beaches, East York, Riverdale, Danforth, Greenwood-Coxwell, Upper Beaches, and surrounding East Toronto communities.

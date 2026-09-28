@@ -94,24 +94,24 @@ export const services: Service[] = [
   },
 
   // Manual Therapy
-  {
-    slug: "osteopathic-therapy",
-    category: "Osteopathic Therapy",
-    title: "Osteopathic Therapy",
-    shortDescription: "Hands-on osteopathic care focused on movement, mobility, and posture.",
-    description:
-      "Osteopathic therapy in East Toronto with tailored hands-on care for pain, mobility and wellness. Book professional treatments at Relief Plus Wellness today.",
-    duration: "30–45 min",
-    priceFrom: 90,
-priceTiers: [
-  { label: "Initial 45 min", price: 150 },
-  { label: "Follow-up 40 min", price: 110 },
-  { label: "Follow-up 30 min", price: 90 },
-],
-    image: "/images/services/osteopathic-therapy.jpeg",
-    benefits: ["Whole-body, hands-on approach", "Supports mobility & posture", "Tailored to your concerns"],
-    featured: true,
-  },
+//   {
+//     slug: "osteopathic-therapy",
+//     category: "Osteopathic Therapy",
+//     title: "Osteopathic Therapy",
+//     shortDescription: "Hands-on osteopathic care focused on movement, mobility, and posture.",
+//     description:
+//       "Osteopathic therapy in East Toronto with tailored hands-on care for pain, mobility and wellness. Book professional treatments at Relief Plus Wellness today.",
+//     duration: "30–45 min",
+//     priceFrom: 90,
+// priceTiers: [
+//   { label: "Initial 45 min", price: 150 },
+//   { label: "Follow-up 40 min", price: 110 },
+//   { label: "Follow-up 30 min", price: 90 },
+// ],
+//     image: "/images/services/osteopathic-therapy.jpeg",
+//     benefits: ["Whole-body, hands-on approach", "Supports mobility & posture", "Tailored to your concerns"],
+//     featured: true,
+//   },
 
   // Wellness & Body Care
   {

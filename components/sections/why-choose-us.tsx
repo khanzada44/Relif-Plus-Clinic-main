@@ -12,7 +12,7 @@ const pillars = [
   {
     icon: Award,
     title: "Experienced Practitioners",
-    description: "Our acupuncture and osteopathy practitioners bring years of hands-on clinical experience to every visit.",
+    description: "Our acupuncture and massag practitioners bring years of hands-on clinical experience to every visit.",
   },
   {
     icon: CreditCard,
@@ -22,7 +22,7 @@ const pillars = [
   {
     icon: Building2,
     title: "Multiple Services, One Roof",
-    description: "Acupuncture, Osteopathy, Brazilian Lymphatic Drainage, and Cupping, all available together in a single, convenient location.",
+    description: "Acupuncture, Brazilian Lymphatic Drainage, and Cupping, all available together in a single, convenient location.",
   },
   {
     icon: CalendarCheck,

@@ -3,7 +3,7 @@ export const SITE = {
   shortName: "Relief Plus Wellness",
   tagline: "Personalized wellness care in East Toronto",
   description:
-    "Relief Plus Wellness is a professional wellness clinic in East Toronto offering Acupuncture, Osteopathic Therapy, Cupping, Tuina Massage & Gua Sha, Brazilian Lymphatic Drainage, and other wellness-focused services under one roof.",
+    "Relief Plus Wellness is a professional wellness clinic in East Toronto offering Acupuncture, Cupping, Tuina Massage & Gua Sha, Brazilian Lymphatic Drainage, and other wellness-focused services under one roof.",
   url: "https://www.reliefpluswellness.com",
   phone: "+1 (416) 461-1118",
   email: "info@reliefpluswellness.com",

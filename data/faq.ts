@@ -24,7 +24,7 @@ export const homeFaqs: FaqItem[] = [
   },
   {
     category: "General",
-    question: "Do you offer Acupuncture, Osteopathy, and Hijama at the same clinic?",
+    question: "Do you offer Acupuncture, and Hijama at the same clinic?",
     answer: "Yes. Relief Plus Wellness is one of East Toronto's few wellness clinics offering Acupuncture, Osteopathy, Wet Cupping (Hijama), Cupping Therapy, Tuina Massage, Gua Sha, Thai Oil Massage, and Brazilian Lymphatic Drainage under one roof. This allows patients to access multiple wellness services in one convenient location.",
   },
   {
@@ -37,11 +37,11 @@ export const homeFaqs: FaqItem[] = [
     question: "What conditions can Acupuncture help support?",
     answer: "Acupuncture is commonly chosen by patients seeking support for muscle tension, neck and back discomfort, headaches, stress management, mobility concerns, recovery support, and overall wellness. Every treatment plan is personalized based on the individual's needs and goals.",
   },
-  {
-    category: "Pricing",
-    question: "Is Osteopathy covered by insurance?",
-    answer: "Coverage for Osteopathic Therapy varies by insurance provider and plan. Some extended health benefit plans may provide coverage when services are performed by eligible practitioners. We recommend contacting your insurance provider directly to confirm your specific coverage details.",
-  },
+  // {
+  //   category: "Pricing",
+  //   question: "Is Osteopathy covered by insurance?",
+  //   answer: "Coverage for Osteopathic Therapy varies by insurance provider and plan. Some extended health benefit plans may provide coverage when services are performed by eligible practitioners. We recommend contacting your insurance provider directly to confirm your specific coverage details.",
+  // },
   {
     category: "Treatments",
     question: "What are Tuina Massage and Gua Sha?",
