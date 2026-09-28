@@ -5,7 +5,7 @@ export const homeFaqs: FaqItem[] = [
   {
     category: "General",
     question: "Do I need a referral?",
-    answer: "No. A referral is not required to book an appointment at Relief Plus Wellness. You can schedule directly with one of our practitioners for Acupuncture, Osteopathy, Cupping Therapy, Wet Cupping (Hijama), Thai Oil Massage, Tuina Massage, Gua Sha, or Brazilian Lymphatic Drainage. For insurance reimbursement, some providers may require a doctor's note depending on your individual plan, so we recommend checking with your insurance company.",
+    answer: "No. A referral is not required to book an appointment at Relief Plus Wellness. You can schedule directly with one of our practitioners for Acupuncture, Cupping Therapy, Wet Cupping (Hijama), Thai Oil Massage, Tuina Massage, Gua Sha, or Brazilian Lymphatic Drainage. For insurance reimbursement, some providers may require a doctor's note depending on your individual plan, so we recommend checking with your insurance company.",
   },
   {
     category: "Booking",
@@ -15,7 +15,7 @@ export const homeFaqs: FaqItem[] = [
   {
     category: "Pricing",
     question: "Is direct billing available?",
-    answer: "Yes. Relief Plus Wellness offers direct billing for eligible Acupuncture and Osteopathy services with many major insurance providers. Coverage and reimbursement depend on your individual insurance plan and benefits. Our team will do our best to help verify your coverage and make the process as convenient as possible.",
+    answer: "Yes. Relief Plus Wellness offers direct billing for eligible Acupuncture and Tuina massage services with many major insurance providers. Coverage and reimbursement depend on your individual insurance plan and benefits. Our team will do our best to help verify your coverage and make the process as convenient as possible.",
   },
   {
     category: "Treatments",
@@ -636,21 +636,21 @@ export const faqs: FaqItem[] = [
   },
 
   // Osteopathic Therapy
-  {
-    category: "Osteopathic Therapy",
-    question: "What is Osteopathic Therapy?",
-    answer: "Osteopathic Therapy is a hands-on, whole-body approach that uses manual techniques to assess and address restrictions in movement, mobility, and posture.",
-  },
-  {
-    category: "Osteopathic Therapy",
-    question: "Do I need a referral for Osteopathic Therapy?",
-    answer: "No referral is required to book an Osteopathic Therapy appointment at Relief Plus Wellness.",
-  },
-  {
-    category: "Osteopathic Therapy",
-    question: "What should I expect during my first appointment?",
-    answer: "Your first visit includes a consultation, health history review, and assessment with your practitioner, who will recommend a personalized treatment plan based on your goals and needs.",
-  },
+  // {
+  //   category: "Osteopathic Therapy",
+  //   question: "What is Osteopathic Therapy?",
+  //   answer: "Osteopathic Therapy is a hands-on, whole-body approach that uses manual techniques to assess and address restrictions in movement, mobility, and posture.",
+  // },
+  // {
+  //   category: "Osteopathic Therapy",
+  //   question: "Do I need a referral for Osteopathic Therapy?",
+  //   answer: "No referral is required to book an Osteopathic Therapy appointment at Relief Plus Wellness.",
+  // },
+  // {
+  //   category: "Osteopathic Therapy",
+  //   question: "What should I expect during my first appointment?",
+  //   answer: "Your first visit includes a consultation, health history review, and assessment with your practitioner, who will recommend a personalized treatment plan based on your goals and needs.",
+  // },
 
   // Direct Billing & Insurance
   {
