@@ -39,7 +39,7 @@ export function ServicesOverview() {
           className="mx-auto"
         />
 
-        <RevealGroup className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-3">
+        <RevealGroup className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-2">
           {serviceCategories.map((category) => {
             const meta = GROUP_META[category];
             const items = services.filter((s) => s.category === category);
