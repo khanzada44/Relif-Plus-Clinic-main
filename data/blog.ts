@@ -555,9 +555,7 @@ export const blogPosts: BlogPost[] = [
       list([
         "Acupuncture",
         "Tuina massage & Gua sha",
-        "Acupuncture vs. Osteopathy: Which Wellness Service Is Right for You?",
         "Acupuncture in East Toronto: What to Expect During Your First Visit",
-        "Osteopathy in East Toronto: What to Expect During Your First Visit",
       ]),
       p(
         "This article is intended for educational purposes only and should not be considered insurance, financial, or medical advice. Insurance coverage, reimbursement, and eligibility vary by provider and individual plan. Please contact your insurance provider directly to confirm your specific coverage and benefits.",
