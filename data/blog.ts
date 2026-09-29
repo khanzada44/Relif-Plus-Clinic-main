@@ -401,7 +401,7 @@ export const blogPosts: BlogPost[] = [
     author: "Relief Plus Wellness Team",
     date: "June 8, 2026",
     readTime: "8 min read",
-    image: '/images/blog-images/direct-billing-acupuncture-osteopathy-east-toronto.jpeg',
+    image: '/images/blog-images/direct-billing-acupuncture-osteopathy-east-toronto-new.jpeg',
     content: [
       p(
         "Many patients have questions about insurance coverage and direct billing before booking their first appointment.",
