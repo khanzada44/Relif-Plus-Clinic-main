@@ -105,7 +105,7 @@ export function Hero() {
             onLoadedData={() => setVideoLoaded(true)}
             className="absolute inset-0 h-full w-full object-cover"
           >
-            <source src="/videos/hero.mp4" type="video/mp4" />
+            <source src="/videos/hero-2.mp4" type="video/mp4" />
           </video>
         </m.div>
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/30 to-charcoal/10" />
