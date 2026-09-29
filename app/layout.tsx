@@ -7,6 +7,7 @@ import { SITE } from "@/constants/site";
 import { isProductionDeployment } from "@/lib/env";
 import "./globals.css";
 
+
 export const metadata: Metadata = {
   icons: {
     icon: [
