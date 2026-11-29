@@ -26,7 +26,7 @@ const heavylegsafterSittingallday = "/images/blog-images/heavy-legsafter Sitting
 const musclerecovery = "/images/blog-images/muscle-recovery.jpeg";
 const shoulderbladepainupperbacktension = "/images/blog-images/shoulderbladepain&upperbacktension.jpeg";
 const tightcalfmusclefootfatigue = "/images/blog-images/tight-calfmuscle&foot-fatigue.jpeg";
-const wristhandforearm = "/images/blog-images/wrist,hand&forearm";
+const wristhandforearm = "/images/blog-images/wristhandforearm.jpeg";
 
 const p = (text: string): BlogBlock => ({ type: "paragraph", text });
 const h = (text: string): BlogBlock => ({ type: "heading", text });
