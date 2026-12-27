@@ -323,42 +323,42 @@ export const faqs: FaqItem[] = [
   answer:
     "Coverage depends on your insurance plan. If the treatment is provided by a Registered Massage Therapist (RMT), it may be eligible for reimbursement. Please check with your insurance provider for details.",
 },
-{
-  category: "Aromatherapy Massage",
-  question: "What is Aromatherapy Massage?",
-  answer:
-    "Aromatherapy Massage combines professional massage therapy with diluted essential oils applied during treatment or inhaled through their natural aroma to enhance relaxation and overall wellness.",
-},
-{
-  category: "Aromatherapy Massage",
-  question: "What essential oils are used?",
-  answer:
-    "Your practitioner will select high-quality essential oils based on your preferences and wellness goals. Common options include lavender, eucalyptus, peppermint, sweet orange, and bergamot.",
-},
-{
-  category: "Aromatherapy Massage",
-  question: "Will the massage oil feel greasy?",
-  answer:
-    "No. Professional massage oils are formulated to provide smooth glide while absorbing comfortably into the skin.",
-},
-{
-  category: "Aromatherapy Massage",
-  question: "Can I choose my scent?",
-  answer:
-    "Yes. If you have a preferred aroma or wish to avoid certain scents, your therapist will help you choose an appropriate essential oil blend.",
-},
-{
-  category: "Aromatherapy Massage",
-  question: "Is Aromatherapy Massage suitable for everyone?",
-  answer:
-    "Most people can enjoy Aromatherapy Massage. However, if you have allergies, asthma, sensitive skin, are pregnant, or have certain medical conditions, please let your practitioner know before your treatment so the essential oils can be selected appropriately.",
-},
-{
-  category: "Aromatherapy Massage",
-  question: "Is Aromatherapy Massage covered by insurance?",
-  answer:
-    "Insurance coverage depends on your provider and the practitioner's designation. If the massage is performed by a Registered Massage Therapist (RMT), it may be eligible for reimbursement under your plan. Please verify your coverage with your insurance provider.",
-},
+// {
+//   category: "Aromatherapy Massage",
+//   question: "What is Aromatherapy Massage?",
+//   answer:
+//     "Aromatherapy Massage combines professional massage therapy with diluted essential oils applied during treatment or inhaled through their natural aroma to enhance relaxation and overall wellness.",
+// },
+// {
+//   category: "Aromatherapy Massage",
+//   question: "What essential oils are used?",
+//   answer:
+//     "Your practitioner will select high-quality essential oils based on your preferences and wellness goals. Common options include lavender, eucalyptus, peppermint, sweet orange, and bergamot.",
+// },
+// {
+//   category: "Aromatherapy Massage",
+//   question: "Will the massage oil feel greasy?",
+//   answer:
+//     "No. Professional massage oils are formulated to provide smooth glide while absorbing comfortably into the skin.",
+// },
+// {
+//   category: "Aromatherapy Massage",
+//   question: "Can I choose my scent?",
+//   answer:
+//     "Yes. If you have a preferred aroma or wish to avoid certain scents, your therapist will help you choose an appropriate essential oil blend.",
+// },
+// {
+//   category: "Aromatherapy Massage",
+//   question: "Is Aromatherapy Massage suitable for everyone?",
+//   answer:
+//     "Most people can enjoy Aromatherapy Massage. However, if you have allergies, asthma, sensitive skin, are pregnant, or have certain medical conditions, please let your practitioner know before your treatment so the essential oils can be selected appropriately.",
+// },
+// {
+//   category: "Aromatherapy Massage",
+//   question: "Is Aromatherapy Massage covered by insurance?",
+//   answer:
+//     "Insurance coverage depends on your provider and the practitioner's designation. If the massage is performed by a Registered Massage Therapist (RMT), it may be eligible for reimbursement under your plan. Please verify your coverage with your insurance provider.",
+// },
   // Cosmetic Acupuncture
 {
   category: "Cosmetic Acupuncture",

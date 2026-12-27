@@ -48,17 +48,17 @@ export const doctors: Doctor[] = [
   //   ],
   // },
   // {
-  //   slug: " -kayum",
-  //   name: "  Kayum",
-  //   bookingUrl:"https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book#/staff_member/14",
-  //   credential: "  Manual Practitioner (M.OMSc)",
+  //   slug: "alexis-morales",
+  //   name: "Alexis Morales",
+  //   bookingUrl: "https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book",
+  //   credential: "Holistic Wellness Practitioner",
   //   languages: ["English"],
-  //   image: "/images/team/ -kayum.png",
-  //   services: ["  Therapy", "Mobility Support", "Movement Optimization", "Postural Assessment", "Wellness & Recovery Support"],
+  //   image: "/images/team/sexy-aunty.jpeg",
+  //   services: ["Thai Oil Relaxation Massage", "Deep Tissue Thai Oil Massage", "Head Massage", "Foot Relaxation Massage"],
   //   bio: [
-  //     "  is an experienced   manual practitioner who brings both precision and artistry to his hands-on approach. With a Master's in   Manipulative Sciences from the Canadian Academy of  y, he combines direct and gentle manipulation techniques to address the body as a whole — connecting biomechanics, body systems, and the mind-body relationship.",
-  //     "His clinical experience spans diverse populations, equipping him with a versatile skill set to help patients manage everything from chronic pain and sports injuries to concussions, pregnancy discomfort, and stress-related conditions.   believes in empowering patients to understand their bodies and activate their natural healing abilities.",
-  //     "When he's not in the clinic, you'll find   in the gym or exploring the city. He brings the same commitment to his own health and wellness that he offers to every patient.",
+  //     "Alexis Morales is a certified Holistic Wellness Practitioner, licensed by the City of Toronto, offering non-RMT wellness services at Relief Plus Wellness.",
+  //     "Originally from Mexico, Alexis specializes in Thai Oil Relaxation Massage, Deep Tissue Thai Oil Massage, Head Massage, and Foot Relaxation Massage. Her client-centred approach focuses on relaxation, easing muscular tension, and promoting overall well-being in a professional and welcoming environment.",
+  //     "All services, including Foot Massage, are non-RMT and are not covered by extended health insurance.",
   //   ],
   // },
   {
@@ -77,34 +77,57 @@ export const doctors: Doctor[] = [
       "Fluent in English, Ukrainian, and Russian, Kirena warmly welcomes clients from diverse backgrounds and strives to provide a supportive and inclusive wellness experience.",
     ],
   },
+  // {
+  // slug: "natsuki-kagawa",
+  // name: "Natsuki ( Nancy ) Kagawa",
+  // bookingUrl:"https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book#/staff_member/17",
+  // pronouns: "She/Her/Hers",
+  // credential: "Holistic Wellness Practitioner (NON-RMT)",
+  // specialty: "Shiatsu Massage (Japanese Acupressure)",
+  // languages: ["English", "Japanese"],
+  // image: "/images/team/natsuki-kagawa.png",
+  // services: [
+  //   "Shiatsu Massage|(Japanese Acupressure)",
+  //   "Thai Oil Massage",
+  //   "Relaxation Massage",
+  //   "Deep Tissue Massage",
+  //   "Aromatherapy Massage",
+  //   "Head Massage",
+  //   "Foot Massage",
+  //   "Services provided are non-RMT and are not eligible for RMT insurance claims"
+  // ],
+  // bio: [
+  //   "Natsuki (Nancy) Kagawa was born and raised in Japan, where she developed a deep appreciation for holistic wellness and compassionate care. Her background as an occupational therapist in Japan provides her with a strong understanding of human anatomy, movement, and the importance of individualized, client-centered care.",
+
+  //   "Nancy is passionate about creating a welcoming and relaxing environment where clients can take time to care for both their body and mind. She believes that every treatment should be tailored to each individual's needs and wellness goals, whether they are seeking relaxation, relief from muscle tension, or support for their overall well-being. Through therapies including Shiatsu massage ( Japanese Acupressure ), Thai Oil Massage, Deep Tissue Massage, Aromatherapy Massage, Head Massage, and Foot Massage, she focuses on helping clients relax, restore balance, and enhance their overall wellness.",
+
+  //   "She is dedicated to helping clients feel comfortable throughout their visit and strives to provide thoughtful, attentive care with every session. Outside the clinic, Nancy enjoys spending time in nature, swimming, preparing traditional Japanese cuisine including sushi, gardening, and playing the piano. These activities reflect her belief in maintaining a balanced lifestyle and finding wellness in everyday moments.",
+
+  //   'Nancy looks forward to welcoming you to Relief Plus Wellness and supporting you on your wellness journey. Her personal philosophy is: "Healing hands, peaceful mind."',
+  // ],
+  // },
   {
-  slug: "natsuki-kagawa",
-  name: "Natsuki ( Nancy ) Kagawa",
-  bookingUrl:"https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book#/staff_member/17",
-  pronouns: "She/Her/Hers",
-  credential: "Holistic Wellness Practitioner (NON-RMT)",
-  specialty: "Shiatsu Massage (Japanese Acupressure)",
-  languages: ["English", "Japanese"],
-  image: "/images/team/natsuki-kagawa.png",
-  services: [
-    "Shiatsu Massage|(Japanese Acupressure)",
-    "Thai Oil Massage",
-    "Relaxation Massage",
-    "Deep Tissue Massage",
-    "Aromatherapy Massage",
-    "Head Massage",
-    "Foot Massage",
-    "Services provided are non-RMT and are not eligible for RMT insurance claims"
-  ],
-  bio: [
-    "Natsuki (Nancy) Kagawa was born and raised in Japan, where she developed a deep appreciation for holistic wellness and compassionate care. Her background as an occupational therapist in Japan provides her with a strong understanding of human anatomy, movement, and the importance of individualized, client-centered care.",
-
-    "Nancy is passionate about creating a welcoming and relaxing environment where clients can take time to care for both their body and mind. She believes that every treatment should be tailored to each individual's needs and wellness goals, whether they are seeking relaxation, relief from muscle tension, or support for their overall well-being. Through therapies including Shiatsu massage ( Japanese Acupressure ), Thai Oil Massage, Deep Tissue Massage, Aromatherapy Massage, Head Massage, and Foot Massage, she focuses on helping clients relax, restore balance, and enhance their overall wellness.",
-
-    "She is dedicated to helping clients feel comfortable throughout their visit and strives to provide thoughtful, attentive care with every session. Outside the clinic, Nancy enjoys spending time in nature, swimming, preparing traditional Japanese cuisine including sushi, gardening, and playing the piano. These activities reflect her belief in maintaining a balanced lifestyle and finding wellness in everyday moments.",
-
-    'Nancy looks forward to welcoming you to Relief Plus Wellness and supporting you on your wellness journey. Her personal philosophy is: "Healing hands, peaceful mind."',
-  ],
+    slug: "alexis-morales",
+    name: "Alexis Morales",
+    bookingUrl: "https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book",
+    credential: "Holistic Wellness Practitioner  (NON-RMT)",
+    languages: ["English"],
+    image: "/images/team/sexy-aunty.jpeg",
+    services: [
+      "Thai Oil Relaxation Massage",
+      "Deep Tissue Thai Oil Massage",
+      "Head Massage",
+      "Foot Relaxation Massage",
+      "Thai Oil Massage",
+      "Relaxation Massage",
+      "Deep Tissue Massage",
+      "Foot Massage",
+    ],
+    bio: [
+      "Alexis Morales is a certified Holistic Wellness Practitioner, licensed by the City of Toronto, offering non-RMT wellness services at Relief Plus Wellness.",
+      "Originally from Mexico, Alexis specializes in Thai Oil Relaxation Massage, Deep Tissue Thai Oil Massage, Head Massage, Foot Relaxation Massage, Thai Oil Massage, Relaxation Massage, Deep Tissue Massage, and Foot Massage. Her client-centred approach focuses on relaxation, easing muscular tension, and promoting overall well-being in a professional and welcoming environment.",
+      "All services, including Foot Massage, are non-RMT and are not eligible for RMT insurance claims or covered by extended health insurance.",
+    ],
   },
 ];
 

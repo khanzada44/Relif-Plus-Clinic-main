@@ -195,64 +195,64 @@ priceTiers: [
     image: "/images/gallary/image2.jpg",
     benefits: ["Warmed stones ease tension", "Deeply relaxing", "Often paired with massage"],
   },
-{
-  slug: "shiatsu-massage",
-  category: "Wellness & Body Care",
-  title: "Shiatsu Massage (Japanese Acupressure)",
-  shortDescription: "Traditional Japanese hands-on therapy using pressure-point techniques to promote relaxation and relieve muscle tension.",
-  description:
-    "Shiatsu Massage (Japanese Acupressure) is a traditional Japanese hands-on therapy that uses comfortable finger pressure, palm techniques, stretching, and rhythmic movements to promote relaxation, relieve muscle tension, and support overall well-being. Every session is personalized to your comfort and wellness goals.",
-  duration: "60 min – 90 min",
-  priceFrom: 100,
-  priceTiers: [
-    { label: "60 min", price: 100 },
-    { label: "90 min", price: 148 },
-  ],
-  image: "/images/services/ShiatsuMassage.png",
-  benefits: [
-    "Traditional Japanese pressure-point techniques",
-    "Helps relieve muscle tension and everyday stress",
-    "Promotes relaxation and overall well-being",
-    "Personalized treatment based on your needs",
-  ],
-},
-{
-  slug: "aromatherapy-massage",
+// {
+//   slug: "shiatsu-massage",
+//   category: "Wellness & Body Care",
+//   title: "Shiatsu Massage (Japanese Acupressure)",
+//   shortDescription: "Traditional Japanese hands-on therapy using pressure-point techniques to promote relaxation and relieve muscle tension.",
+//   description:
+//     "Shiatsu Massage (Japanese Acupressure) is a traditional Japanese hands-on therapy that uses comfortable finger pressure, palm techniques, stretching, and rhythmic movements to promote relaxation, relieve muscle tension, and support overall well-being. Every session is personalized to your comfort and wellness goals.",
+//   duration: "60 min – 90 min",
+//   priceFrom: 100,
+//   priceTiers: [
+//     { label: "60 min", price: 100 },
+//     { label: "90 min", price: 148 },
+//   ],
+//   image: "/images/services/ShiatsuMassage.png",
+//   benefits: [
+//     "Traditional Japanese pressure-point techniques",
+//     "Helps relieve muscle tension and everyday stress",
+//     "Promotes relaxation and overall well-being",
+//     "Personalized treatment based on your needs",
+//   ],
+// },
+// {
+//   slug: "aromatherapy-massage",
 
-  category: "Wellness & Body Care",
+//   category: "Wellness & Body Care",
 
-  title: "Aromatherapy Massage",
+//   title: "Aromatherapy Massage",
 
-  shortDescription:
-    "Aromatherapy Massage combines therapeutic massage techniques with carefully selected essential oils to promote relaxation, ease muscle tension, and create a calming sensory experience.",
+//   shortDescription:
+//     "Aromatherapy Massage combines therapeutic massage techniques with carefully selected essential oils to promote relaxation, ease muscle tension, and create a calming sensory experience.",
 
-  description:
-    "Aromatherapy Massage combines therapeutic massage techniques with carefully selected essential oils to promote relaxation, ease muscle tension, and create a calming sensory experience. Each treatment is customized using professional-grade essential oils chosen to complement your wellness goals and preferences.",
+//   description:
+//     "Aromatherapy Massage combines therapeutic massage techniques with carefully selected essential oils to promote relaxation, ease muscle tension, and create a calming sensory experience. Each treatment is customized using professional-grade essential oils chosen to complement your wellness goals and preferences.",
 
-  duration: "60 min – 90 min",
+//   duration: "60 min – 90 min",
 
-  priceFrom: 110,
+//   priceFrom: 110,
 
-  priceTiers: [
-    {
-      label: "60 min",
-      price: 110,
-    },
-    {
-      label: "90 min",
-      price: 145,
-    },
-  ],
+//   priceTiers: [
+//     {
+//       label: "60 min",
+//       price: 110,
+//     },
+//     {
+//       label: "90 min",
+//       price: 145,
+//     },
+//   ],
 
-  image: "/images/services/AromatherapyMassage.png",
+//   image: "/images/services/AromatherapyMassage.png",
 
-  benefits: [
-    "Premium essential oils selected for your session",
-    "Helps promote relaxation and reduce everyday stress",
-    "Relieves muscle tension and encourages deep relaxation",
-    "Personalized aromatherapy blend based on your preferences",
-  ],
-},
+//   benefits: [
+//     "Premium essential oils selected for your session",
+//     "Helps promote relaxation and reduce everyday stress",
+//     "Relieves muscle tension and encourages deep relaxation",
+//     "Personalized aromatherapy blend based on your preferences",
+//   ],
+// },
   
 {
   slug: "signature-lymphatic-package",

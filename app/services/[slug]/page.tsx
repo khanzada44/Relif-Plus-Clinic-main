@@ -35,7 +35,7 @@ const SERVICE_FAQ_CATEGORY: Record<string, string> = {
   "advanced-lymphatic-package": "Advanced Lymphatic Package",
   " -therapy": "  Therapy",
   "head-massage": "Head Massage",
-  "aromatherapy-massage": "Aromatherapy Massage",
+  // "aromatherapy-massage": "Aromatherapy Massage",
   "shiatsu-massage": "Shiatsu massage ( Japanese Acupressure )",
   "tuina-massage-gua-sha": "Tuina Massage & Gua Sha",
   "cupping-therapy": "Cupping Therapy",
