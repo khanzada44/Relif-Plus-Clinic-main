@@ -111,11 +111,14 @@ export const doctors: Doctor[] = [
     name: "Alexis Morales",
     bookingUrl: "https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book#/staff_member/18",
     credential: "Holistic Wellness Practitioner (NON-RMT)",
-    languages: ["English Spanish"],
+    note: "Services provided are non-RMT and are not eligible for RMT insurance claims.",
+    languages: ["English","Spanish"],
     image: "/images/team/sexy-aunty.jpeg",
     services: [
       "Thai Oil Massage",
       "Head Massage",
+      "Foot Massage",
+      "Services provided are non-RMT and are not eligible for RMT insurance claims"
     ],
     bio: [
       "Alexis Morales is a certified Holistic Wellness Practitioner, licensed by the City of Toronto, offering non-RMT wellness services at Relief Plus Wellness.",
