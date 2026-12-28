@@ -109,8 +109,8 @@ export const doctors: Doctor[] = [
   {
     slug: "alexis-morales",
     name: "Alexis Morales",
-    bookingUrl: "https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book",
-    credential: "Holistic Wellness Practitioner  (NON-RMT)",
+    bookingUrl: "https://reliefpluswellness.janeapp.com/locations/relief-plus-wellness/book#/staff_member/18",
+    credential: "Holistic Wellness Practitioner (NON-RMT)",
     languages: ["English"],
     image: "/images/team/sexy-aunty.jpeg",
     services: [
