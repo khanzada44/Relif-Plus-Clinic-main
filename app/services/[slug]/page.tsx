@@ -36,7 +36,7 @@ const SERVICE_FAQ_CATEGORY: Record<string, string> = {
   " -therapy": "  Therapy",
   "head-massage": "Head Massage",
   // "aromatherapy-massage": "Aromatherapy Massage",
-  "shiatsu-massage": "Shiatsu massage ( Japanese Acupressure )",
+  // "shiatsu-massage": "Shiatsu massage ( Japanese Acupressure )",
   "tuina-massage-gua-sha": "Tuina Massage & Gua Sha",
   "cupping-therapy": "Cupping Therapy",
   "thai-oil-massage": "Thai Oil Massage",

@@ -3,7 +3,7 @@ import { getLocalSeoPageBySlug } from "@/data/local-seo";
 import { LocalSeoPageContent } from "@/components/sections/local-seo-page";
 import { pageMetadata } from "@/lib/metadata";
 
-const data = getLocalSeoPageBySlug("shiatsu-massage-east-york")!;
+const data = getLocalSeoPageBySlug("acupuncture-east-toronto")!;
 
 export const metadata: Metadata = pageMetadata({
   title: `${data.serviceLabel} ${data.area}`,

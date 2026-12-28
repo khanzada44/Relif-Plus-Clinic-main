@@ -42,7 +42,7 @@ const BLOG_LOCAL_SEO_LINKS: Record<string, string[]> = {
   // " y-east-toronto-first-visit": [" -therapy-east-toronto"],
   "acupuncture-east-toronto-first-visit": ["acupuncture-east-toronto"],
   "brazilian-lymphatic-drainage-what-to-know": ["brazilian-lymphatic-drainage-east-york"],
-  "aromatherapy-massage-toronto": ["shiatsu-massage-east-york"]
+  // "aromatherapy-massage-toronto": ["shiatsu-massage-east-york"]
 };
 
 function getRelatedLinksForPost(slug: string) {

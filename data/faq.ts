@@ -287,42 +287,42 @@ export const faqs: FaqItem[] = [
     "If you receive Gua Sha, avoid sun exposure until the marks have faded.",
   ],
 },
-{
-  category: "Shiatsu massage ( Japanese Acupressure )",
-  question: "What is Shiatsu massage ( Japanese Acupressure )?",
-  answer:
-    "Shiatsu is a traditional Japanese massage that uses finger pressure, palm pressure, gentle stretching, and joint mobilization along the body's energy pathways to promote relaxation and support overall wellness.",
-},
-{
-  category: "Shiatsu massage ( Japanese Acupressure )",
-  question: "Does Shiatsu massage ( Japanese Acupressure ) hurt?",
-  answer:
-    "Shiatsu is generally comfortable and relaxing. Pressure is adjusted to your comfort level, and your therapist will communicate with you throughout the session.",
-},
-{
-  category: "Shiatsu massage ( Japanese Acupressure )",
-  question: "Do I need to remove my clothing?",
-  answer:
-    "Shiatsu can be performed while wearing loose, comfortable clothing. Depending on your treatment plan, your practitioner will explain the most appropriate approach before your session.",
-},
-{
-  category: "Shiatsu massage ( Japanese Acupressure )",
-  question: "What should I wear?",
-  answer:
-    "Loose, comfortable clothing is recommended if the treatment is performed fully clothed. If massage oil is incorporated, appropriate draping will be provided to ensure your comfort and privacy.",
-},
-{
-  category: "Shiatsu massage ( Japanese Acupressure )",
-  question: "Who can benefit from Shiatsu massage ( Japanese Acupressure )",
-  answer:
-    "Shiatsu massage ( Japanese Acupressure ) may be suitable for individuals looking to reduce muscle tension, relax, improve flexibility, and support their overall wellness routine.",
-},
-{
-  category: "Shiatsu massage ( Japanese Acupressure )",
-  question: "Is Shiatsu massage ( Japanese Acupressure ) covered by insurance?",
-  answer:
-    "Coverage depends on your insurance plan. If the treatment is provided by a Registered Massage Therapist (RMT), it may be eligible for reimbursement. Please check with your insurance provider for details.",
-},
+// {
+//   category: "Shiatsu massage ( Japanese Acupressure )",
+//   question: "What is Shiatsu massage ( Japanese Acupressure )?",
+//   answer:
+//     "Shiatsu is a traditional Japanese massage that uses finger pressure, palm pressure, gentle stretching, and joint mobilization along the body's energy pathways to promote relaxation and support overall wellness.",
+// },
+// {
+//   category: "Shiatsu massage ( Japanese Acupressure )",
+//   question: "Does Shiatsu massage ( Japanese Acupressure ) hurt?",
+//   answer:
+//     "Shiatsu is generally comfortable and relaxing. Pressure is adjusted to your comfort level, and your therapist will communicate with you throughout the session.",
+// },
+// {
+//   category: "Shiatsu massage ( Japanese Acupressure )",
+//   question: "Do I need to remove my clothing?",
+//   answer:
+//     "Shiatsu can be performed while wearing loose, comfortable clothing. Depending on your treatment plan, your practitioner will explain the most appropriate approach before your session.",
+// },
+// {
+//   category: "Shiatsu massage ( Japanese Acupressure )",
+//   question: "What should I wear?",
+//   answer:
+//     "Loose, comfortable clothing is recommended if the treatment is performed fully clothed. If massage oil is incorporated, appropriate draping will be provided to ensure your comfort and privacy.",
+// },
+// {
+//   category: "Shiatsu massage ( Japanese Acupressure )",
+//   question: "Who can benefit from Shiatsu massage ( Japanese Acupressure )",
+//   answer:
+//     "Shiatsu massage ( Japanese Acupressure ) may be suitable for individuals looking to reduce muscle tension, relax, improve flexibility, and support their overall wellness routine.",
+// },
+// {
+//   category: "Shiatsu massage ( Japanese Acupressure )",
+//   question: "Is Shiatsu massage ( Japanese Acupressure ) covered by insurance?",
+//   answer:
+//     "Coverage depends on your insurance plan. If the treatment is provided by a Registered Massage Therapist (RMT), it may be eligible for reimbursement. Please check with your insurance provider for details.",
+// },
 // {
 //   category: "Aromatherapy Massage",
 //   question: "What is Aromatherapy Massage?",
